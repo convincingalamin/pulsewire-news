@@ -1,4 +1,4 @@
-name: Publish news
+name: Publish Trending News
 on:
   workflow_dispatch:
   schedule:
@@ -6,11 +6,11 @@ on:
   push:
     branches: [main]
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency:
-  group: pages
+  group: trending-news-pages
   cancel-in-progress: false
 jobs:
   publish:
@@ -20,12 +20,28 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Update headlines
-        run: python3 update_news.py
-      - name: Prepare site
+        with:
+          fetch-depth: 0
+      - name: Sync attributed news briefs
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_ENDPOINT: ${{ vars.AI_ENDPOINT }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
+        run: python3 newsroom.py
+      - name: Save new posts
         run: |
-          mkdir _site
-          cp index.html style.css app.js globe.svg news.json _site/
+          git config user.name "trending-news[bot]"
+          git config user.email "trending-news[bot]@users.noreply.github.com"
+          mkdir -p content/posts
+          touch content/posts/.gitkeep
+          git add content/posts
+          if ! git diff --cached --quiet; then
+            git commit -m "Sync trending news briefs"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Build pages
+        run: python3 build_site.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
