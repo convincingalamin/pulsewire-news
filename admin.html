@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer"><title>Newsroom Admin | Trending News</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self' https://api.github.com; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="stylesheet" href="../portal.css"><script defer src="admin.js"></script></head>
 <body><div class="utility"><div class="wrap"><span>TRENDING NEWS NETWORK</span><a href="../index.html">← সাইটে ফিরুন</a></div></div>
 <main class="admin-shell"><span class="kicker">NEWSROOM</span><h1>নিউজরুম অ্যাডমিন</h1>
@@ -8,7 +9,9 @@
 <section id="login"><label for="token">GitHub fine-grained token</label>
 <input id="token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
 <button id="connect" class="primary">সংযোগ করুন</button>
-<p><a id="token-help" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">GitHub-এ সীমিত token তৈরি করুন</a></p></section>
+<p><a id="token-help" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">GitHub-এ সীমিত token তৈরি করুন</a></p>
+<p>Repository access-এ শুধু pulsewire-news এবং Contents-এ Read and write নির্বাচন করুন। Token শেয়ার করবেন না।</p>
+<p>GitHub লগইন দিয়ে সরাসরি <a href="https://github.com/convincingalamin/pulsewire-news/tree/main/content/posts" target="_blank" rel="noopener noreferrer">পোস্টের ফাইলগুলোও সম্পাদনা</a> করতে পারবেন।</p></section>
 <div id="workspace" hidden>
 <button id="logout">সংযোগ বিচ্ছিন্ন করুন</button><h2>পোস্ট নির্বাচন</h2>
 <select id="posts"><option value="">নতুন পোস্ট</option></select>
