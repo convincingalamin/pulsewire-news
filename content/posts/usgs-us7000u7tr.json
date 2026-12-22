@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u7tr",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-22T02:20:41+00:00",
+  "updated": "2026-12-22T17:06:57+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tr",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 4.5 earthquake 53 km WSW of Carahue, Chile",
+      "summary": "USGS reports a magnitude 4.5 earthquake 53 km WSW of Carahue, Chile. The reported depth is 32.091 km. The event time was 2026-12-22T02:20:41+00:00.",
+      "body": "USGS reports a magnitude 4.5 earthquake 53 km WSW of Carahue, Chile. The reported depth is 32.091 km. The event time was 2026-12-22T02:20:41+00:00."
+    },
+    "bn": {
+      "title": "53 km WSW of Carahue, Chile এলাকায় 4.5 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 53 km WSW of Carahue, Chile এলাকায় 4.5 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 32.091 কিলোমিটার। ঘটনাটির সময় 2026-12-22T02:20:41+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 53 km WSW of Carahue, Chile এলাকায় 4.5 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 32.091 কিলোমিটার। ঘটনাটির সময় 2026-12-22T02:20:41+00:00।"
+    }
+  }
+}

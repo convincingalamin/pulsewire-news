@@ -1,0 +1,39 @@
+{
+  "id": "c226e114246e1655e765",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-22T16:40:00+00:00",
+  "updated": "2026-12-22T17:06:57+00:00",
+  "region": "US",
+  "trend_topic": "naman dhir",
+  "sources": [
+    {
+      "title": "The trend continues! Naman Dhir strikes right after a six",
+      "url": "https://www.bcci.tv/videos/s-the-trend-continues-naman-dhir-strikes-right-after-a-six-y0vqaq",
+      "name": "BCCI"
+    },
+    {
+      "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+      "url": "https://www.cricbuzz.com/player-match-performance/match/151646/player/10940/batting",
+      "name": "Cricbuzz"
+    },
+    {
+      "title": "Rajkot T20I: Kamindu Mendis hammers 24-ball half-century against India",
+      "url": "https://www.newsbytesapp.com/news/sports/kamindu-mendis-slams-his-fifth-t20i-half-century/story",
+      "name": "NewsBytes"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "naman dhir | Trending brief",
+      "body": "Google Trends lists “naman dhir” among trending searches in US. BCCI has a related report. Follow the source link for the full account.",
+      "summary": "Search interest in naman dhir is rising in US."
+    },
+    "bn": {
+      "title": "naman dhir | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “naman dhir” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BCCI-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে naman dhir নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

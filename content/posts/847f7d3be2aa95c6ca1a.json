@@ -1,0 +1,39 @@
+{
+  "id": "847f7d3be2aa95c6ca1a",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-22T16:30:00+00:00",
+  "updated": "2026-12-22T17:06:57+00:00",
+  "region": "US",
+  "trend_topic": "daniel jones",
+  "sources": [
+    {
+      "title": "Falcons to start Daniel Jones vs. Bucs, sources say",
+      "url": "https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say",
+      "name": "ESPN"
+    },
+    {
+      "title": "Daniel Jones to start for Falcons on Sunday vs. Buccaneers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/daniel-jones-to-start-for-falcons-on-sunday-vs-buccaneers",
+      "name": "NBC Sports"
+    },
+    {
+      "title": "Daniel Jones Reportedly Named Falcons' QB1 vs. Bucs Over Dalton, Team's 4th Starting QB of Season",
+      "url": "https://bleacherreport.com/articles/25548271-daniel-jones-reportedly-named-falcons-qb1-vs-bucs-over-dalton-teams-4th-starting-qb-season",
+      "name": "Bleacher Report"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "daniel jones | Trending brief",
+      "body": "Google Trends lists “daniel jones” among trending searches in US. ESPN has a related report. Follow the source link for the full account.",
+      "summary": "Search interest in daniel jones is rising in US."
+    },
+    "bn": {
+      "title": "daniel jones | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “daniel jones” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে ESPN-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে daniel jones নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

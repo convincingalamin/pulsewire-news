@@ -1,0 +1,39 @@
+{
+  "id": "648f42f0e49be125ee98",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-22T16:40:00+00:00",
+  "updated": "2026-12-22T17:06:57+00:00",
+  "region": "GB",
+  "trend_topic": "andrew mountbatten-windsor",
+  "sources": [
+    {
+      "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
+      "url": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o",
+      "name": "BBC"
+    },
+    {
+      "title": "Ex-prince Andrew tells court man who sprinted at Land Rover seemed like ‘hostile threat’",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/21/former-prince-andrew-tells-court-man-who-sprinted-at-land-rover-seemed-hostile-threat",
+      "name": "The Guardian"
+    },
+    {
+      "title": "Man found guilty of threatening Andrew Mountbatten-Windsor",
+      "url": "https://news.sky.com/story/man-found-guilty-of-threatening-andrew-mountbatten-windsor-13624531",
+      "name": "Sky News"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "andrew mountbatten-windsor | Trending brief",
+      "body": "Google Trends lists “andrew mountbatten-windsor” among trending searches in GB. BBC has a related report. Follow the source link for the full account.",
+      "summary": "Search interest in andrew mountbatten-windsor is rising in GB."
+    },
+    "bn": {
+      "title": "andrew mountbatten-windsor | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “andrew mountbatten-windsor” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।",
+      "summary": "যুক্তরাজ্য অঞ্চলে andrew mountbatten-windsor নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

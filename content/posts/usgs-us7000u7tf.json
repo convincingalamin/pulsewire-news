@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u7tf",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-22T01:16:19+00:00",
+  "updated": "2026-12-22T17:06:57+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tf",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 4.9 earthquake 176 km SE of Vilyuchinsk, Russia",
+      "summary": "USGS reports a magnitude 4.9 earthquake 176 km SE of Vilyuchinsk, Russia. The reported depth is 23.278 km. The event time was 2026-12-22T01:16:19+00:00.",
+      "body": "USGS reports a magnitude 4.9 earthquake 176 km SE of Vilyuchinsk, Russia. The reported depth is 23.278 km. The event time was 2026-12-22T01:16:19+00:00."
+    },
+    "bn": {
+      "title": "176 km SE of Vilyuchinsk, Russia এলাকায় 4.9 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 176 km SE of Vilyuchinsk, Russia এলাকায় 4.9 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 23.278 কিলোমিটার। ঘটনাটির সময় 2026-12-22T01:16:19+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 176 km SE of Vilyuchinsk, Russia এলাকায় 4.9 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 23.278 কিলোমিটার। ঘটনাটির সময় 2026-12-22T01:16:19+00:00।"
+    }
+  }
+}

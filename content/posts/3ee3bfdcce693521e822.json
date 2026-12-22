@@ -1,0 +1,39 @@
+{
+  "id": "3ee3bfdcce693521e822",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-22T16:40:00+00:00",
+  "updated": "2026-12-22T17:06:57+00:00",
+  "region": "IN",
+  "trend_topic": "અંબા",
+  "sources": [
+    {
+      "title": "ગુજરાતી ફિલ્મ 'અંબા' ટેલીગ્રામ પર લીક થઈ: ફિલ્મના પ્રોડક્શન હાઉસે સાયબર ક્રાઈમમાં ફરિયાદ નોંધાવી, 11 ડિસેમ્...",
+      "url": "https://www.divyabhaskar.co.in/local/gujarat/ahmedabad/news/gujarati-film-amba-leaked-telegram-cyber-crime-complaint-140001221.html",
+      "name": "Divya Bhaskar"
+    },
+    {
+      "title": "પહેલીવાર થિયેટરમાં પહોંચી માલધારી મહિલાઓ, ‘અંબા’ ફિલ્મ જોઈને થઈ ભાવવિભોર",
+      "url": "https://gujarati.news18.com/news/amreli/gir-maldhari-women-experience-theatre-for-the-first-time-get-emotional-watching-amba-film-on-lion-human-coexistence-hc-local18-2683919.html",
+      "name": "News18 Gujarati"
+    },
+    {
+      "title": "ગુજરાતી ફિલ્મ ‘અંબા’ની ગેરકાયદે નકલો ફેલાવવા સામે મનાઈહુકમ",
+      "url": "https://www.newindiaabroad.com/gujarati/local-gujarat/gujarati-film-ambani-gerkayde-nakalo-felavava-same-manaihukam",
+      "name": "New India Abroad"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "અંબા | Trending brief",
+      "body": "Google Trends lists “અંબા” among trending searches in IN. Divya Bhaskar has a related report. Follow the source link for the full account.",
+      "summary": "Search interest in અંબા is rising in IN."
+    },
+    "bn": {
+      "title": "અંબા | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “અંબા” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Divya Bhaskar-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।",
+      "summary": "ভারত অঞ্চলে અંબા নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

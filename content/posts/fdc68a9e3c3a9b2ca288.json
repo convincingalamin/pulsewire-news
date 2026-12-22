@@ -1,0 +1,39 @@
+{
+  "id": "fdc68a9e3c3a9b2ca288",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-22T16:40:00+00:00",
+  "updated": "2026-12-22T17:06:57+00:00",
+  "region": "GB",
+  "trend_topic": "bridge strikes before holiday truce",
+  "sources": [
+    {
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+      "name": "BBC"
+    },
+    {
+      "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+      "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+      "name": "The Guardian"
+    },
+    {
+      "title": "Ukrainian arms manufacturer releases footage it claims shows attack on Kerch Bridge",
+      "url": "https://news.sky.com/video/ukrainian-arms-manufacturer-releases-footage-it-claims-shows-attack-on-kerch-bridge-13626279",
+      "name": "Sky News"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "bridge strikes before holiday truce | Trending brief",
+      "body": "Google Trends lists “bridge strikes before holiday truce” among trending searches in GB. BBC has a related report. Follow the source link for the full account.",
+      "summary": "Search interest in bridge strikes before holiday truce is rising in GB."
+    },
+    "bn": {
+      "title": "bridge strikes before holiday truce | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “bridge strikes before holiday truce” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।",
+      "summary": "যুক্তরাজ্য অঞ্চলে bridge strikes before holiday truce নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
