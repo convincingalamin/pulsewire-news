@@ -1,0 +1,8 @@
+{
+  "name": "Trending News",
+  "owner": "convincingalamin",
+  "repository": "pulsewire-news",
+  "branch": "main",
+  "trend_regions": ["US", "GB", "IN", "BD"],
+  "max_new_per_run": 20
+}

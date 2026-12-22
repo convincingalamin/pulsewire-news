@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Newsroom Admin | Trending News</title>
+<link rel="stylesheet" href="../portal.css"><script defer src="admin.js"></script></head>
+<body><div class="utility"><div class="wrap"><span>TRENDING NEWS NETWORK</span><a href="../index.html">← সাইটে ফিরুন</a></div></div>
+<main class="admin-shell"><span class="kicker">NEWSROOM</span><h1>নিউজরুম অ্যাডমিন</h1>
+<p class="notice">GitHub-এর শুধু এই repository-তে অনুমতিপ্রাপ্ত fine-grained token দিয়ে সংযোগ করুন। টোকেন কেবল এই ট্যাবের মেমরিতে থাকে। প্রকাশ্য repository-তে Draft-ও দেখা যায়।</p>
+<section id="login"><label for="token">GitHub fine-grained token</label>
+<input id="token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+<button id="connect" class="primary">সংযোগ করুন</button>
+<p><a id="token-help" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">GitHub-এ সীমিত token তৈরি করুন</a></p></section>
+<div id="workspace" hidden>
+<button id="logout">সংযোগ বিচ্ছিন্ন করুন</button><h2>পোস্ট নির্বাচন</h2>
+<select id="posts"><option value="">নতুন পোস্ট</option></select>
+<button id="new-post">নতুন পোস্ট</button><button id="reload">তালিকা রিফ্রেশ</button>
+<form id="editor">
+<h2>English edition</h2><label for="en-title">শিরোনাম</label><input id="en-title" maxlength="240">
+<label for="en-summary">সংক্ষিপ্তসার</label><input id="en-summary" maxlength="400">
+<label for="en-body">বিস্তারিত</label><textarea id="en-body" maxlength="10000"></textarea>
+<h2>বাংলা সংস্করণ</h2><label for="bn-title">শিরোনাম</label><input id="bn-title" maxlength="240">
+<label for="bn-summary">সংক্ষিপ্তসার</label><input id="bn-summary" maxlength="400">
+<label for="bn-body">বিস্তারিত</label><textarea id="bn-body" maxlength="10000"></textarea>
+<label for="category">ক্যাটাগরি</label><select id="category"></select>
+<label for="sources">সূত্র</label><textarea id="sources" placeholder="প্রকাশকের নাম | https://example.com/story | শিরোনাম"></textarea>
+<p>প্রতি লাইনে একটি সূত্র লিখুন।</p>
+<h2>লাইসেন্সযুক্ত ছবি (ঐচ্ছিক)</h2>
+<label for="image-url">ছবির HTTPS URL</label><input id="image-url" type="url">
+<label for="image-credit">ছবির ক্রেডিট</label><input id="image-credit">
+<label for="image-license">লাইসেন্স</label><input id="image-license" placeholder="নিজস্ব / CC BY 4.0">
+<label for="image-source">লাইসেন্স বা মূল ছবির পেজ</label><input id="image-source" type="url">
+<label for="status">অবস্থা</label><select id="status"><option value="draft">Draft</option><option value="published">Published</option></select>
+<button type="submit" class="primary">GitHub-এ সংরক্ষণ করুন</button>
+</form></div>
+<p id="message" role="status" aria-live="polite"></p></main></body></html>
