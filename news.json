@@ -1,0 +1,13 @@
+{
+  "demo": true,
+  "updated": "",
+  "stories": [
+    {"title":"Explore the world’s leading headlines in one briefing","category":"World","source":"Demo preview","url":"https://www.bbc.com/news/world","published":""},
+    {"title":"Markets and the global economy","category":"Business","source":"Demo preview","url":"https://www.bbc.com/news/business","published":""},
+    {"title":"The latest developments in technology","category":"Technology","source":"Demo preview","url":"https://www.bbc.com/news/technology","published":""},
+    {"title":"New discoveries in science and environment","category":"Science","source":"Demo preview","url":"https://www.bbc.com/news/science_and_environment","published":""},
+    {"title":"Stories shaping arts and culture","category":"Culture","source":"Demo preview","url":"https://www.bbc.com/news/entertainment_and_arts","published":""},
+    {"title":"Follow international affairs and diplomacy","category":"World","source":"Demo preview","url":"https://www.bbc.com/news/world","published":""},
+    {"title":"Track business and financial headlines","category":"Business","source":"Demo preview","url":"https://www.bbc.com/news/business","published":""}
+  ]
+}
