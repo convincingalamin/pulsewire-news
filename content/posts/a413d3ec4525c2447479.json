@@ -1,0 +1,39 @@
+{
+  "id": "a413d3ec4525c2447479",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-22T16:30:00+00:00",
+  "updated": "2026-12-22T17:10:09+00:00",
+  "region": "IN",
+  "trend_topic": "green card",
+  "sources": [
+    {
+      "title": "Statement from Assistant Secretary Dylan Johnson on the Trump Administration’s Actions to Protect Public Safety and the National Interests of the United States",
+      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/statement-from-assistant-secretary-dylan-johnson-on-the-trump-administrations-actions-to-protect-public-safety-and-the-national-interests-of-the-united-states",
+      "name": "U.S. Department of State (.gov)"
+    },
+    {
+      "title": "Somali Refugees Feel Fresh Fear After Rubio Deportation Threat",
+      "url": "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html",
+      "name": "The New York Times"
+    },
+    {
+      "title": "No Conceivable Legal Basis: White House Targeting of Somali Refugees",
+      "url": "https://www.justsecurity.org/179988/rubio-somali-mass-deportation-law/",
+      "name": "Just Security"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Statement from Assistant Secretary Dylan Johnson on the Trump Administration’s Actions to Protect Public Safety and the National Interests of the United States",
+      "body": "Google Trends lists “green card” among trending searches in IN. U.S. Department of State (.gov) has a related report. Follow the source link for the full account.\nU.S. Department of State (.gov) headlines its report: “Statement from Assistant Secretary Dylan Johnson on the Trump Administration’s Actions to Protect Public Safety and the National Interests of the United States”.",
+      "summary": "Search interest in green card is rising in IN."
+    },
+    "bn": {
+      "title": "green card | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “green card” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে U.S. Department of State (.gov)-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nU.S. Department of State (.gov)-এর প্রতিবেদনের মূল শিরোনাম “Statement from Assistant Secretary Dylan Johnson on the Trump Administration’s Actions to Protect Public Safety and the National Interests of the United States”।",
+      "summary": "ভারত অঞ্চলে green card নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

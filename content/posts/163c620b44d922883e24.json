@@ -1,0 +1,39 @@
+{
+  "id": "163c620b44d922883e24",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-22T16:20:00+00:00",
+  "updated": "2026-12-22T17:10:09+00:00",
+  "region": "IN",
+  "trend_topic": "northern lights",
+  "sources": [
+    {
+      "title": "Will we ever be able to accurately predict the northern lights?",
+      "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
+      "name": "Space"
+    },
+    {
+      "title": "G1 Watch for 20-21 December UTC-Days",
+      "url": "http://www.spaceweather.gov/news/g1-watch-20-21-december-utc-days",
+      "name": "NOAA Space Weather Prediction Center (.gov)"
+    },
+    {
+      "title": "Northern Lights Forecast: Want to spot the aurora across the US tonight? Find out where to look, when to s",
+      "url": "https://m.economictimes.com/news/international/world-news/northern-lights-forecast-want-to-spot-the-aurora-across-the-us-find-out-where-to-look-when-to-step-outside-how-to-improve-your-chances/articleshow/136921216.cms",
+      "name": "The Economic Times"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Will we ever be able to accurately predict the northern lights?",
+      "body": "Google Trends lists “northern lights” among trending searches in IN. Space has a related report. Follow the source link for the full account.\nSpace headlines its report: “Will we ever be able to accurately predict the northern lights?”.",
+      "summary": "Search interest in northern lights is rising in IN."
+    },
+    "bn": {
+      "title": "northern lights | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “northern lights” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Space-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nSpace-এর প্রতিবেদনের মূল শিরোনাম “Will we ever be able to accurately predict the northern lights?”।",
+      "summary": "ভারত অঞ্চলে northern lights নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

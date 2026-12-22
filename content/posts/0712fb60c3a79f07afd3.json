@@ -1,0 +1,39 @@
+{
+  "id": "0712fb60c3a79f07afd3",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-22T16:20:00+00:00",
+  "updated": "2026-12-22T17:10:09+00:00",
+  "region": "US",
+  "trend_topic": "maradona",
+  "sources": [
+    {
+      "title": "Argentine court convicts members of Maradona's medical team in homicide trial",
+      "url": "https://www.reuters.com/world/argentine-court-convicts-members-maradonas-medical-team-homicide-trial-2026-12-22/",
+      "name": "Reuters"
+    },
+    {
+      "title": "Diego Maradona's Doctors and Caregivers Receive 3-10 Years in Prison for Soccer Icon's Death",
+      "url": "https://bleacherreport.com/articles/25548258-diego-maradonas-doctors-and-caregivers-receive-3-10-years-prison-soccer-icons-death",
+      "name": "Bleacher Report"
+    },
+    {
+      "title": "Judges to deliver verdict in trial over Maradona's death",
+      "url": "https://www.yahoo.com/news/world/articles/judges-deliver-verdict-trial-over-152337189.html",
+      "name": "Yahoo"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Argentine court convicts members of Maradona's medical team in homicide trial",
+      "body": "Google Trends lists “maradona” among trending searches in US. Reuters has a related report. Follow the source link for the full account.\nReuters headlines its report: “Argentine court convicts members of Maradona's medical team in homicide trial”.",
+      "summary": "Search interest in maradona is rising in US."
+    },
+    "bn": {
+      "title": "maradona | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “maradona” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Reuters-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nReuters-এর প্রতিবেদনের মূল শিরোনাম “Argentine court convicts members of Maradona's medical team in homicide trial”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে maradona নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "d5b481fee7f4d378b8e3",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-22T16:30:00+00:00",
+  "updated": "2026-12-22T17:10:09+00:00",
+  "region": "GB",
+  "trend_topic": "king charles andy burnham",
+  "sources": [
+    {
+      "title": "PM vows to take action after anonymous briefings against the King",
+      "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o",
+      "name": "BBC"
+    },
+    {
+      "title": "Peers have every right to block this flawed plan",
+      "url": "https://www.thetimes.com/comment/columnists/article/peers-block-flawed-plan-lords-86zhvkpvx",
+      "name": "The Times"
+    },
+    {
+      "title": "Ben Jennings on King Charles’s reaction to Andy Burnham’s plan to abolish the House of Lords – cartoon",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/21/ben-jennings-king-charles-andy-burnham-abolish-house-of-lords-cartoon",
+      "name": "The Guardian"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "PM vows to take action after anonymous briefings against the King",
+      "body": "Google Trends lists “king charles andy burnham” among trending searches in GB. BBC has a related report. Follow the source link for the full account.\nBBC headlines its report: “PM vows to take action after anonymous briefings against the King”.",
+      "summary": "Search interest in king charles andy burnham is rising in GB."
+    },
+    "bn": {
+      "title": "king charles andy burnham | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “king charles andy burnham” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBBC-এর প্রতিবেদনের মূল শিরোনাম “PM vows to take action after anonymous briefings against the King”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে king charles andy burnham নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
