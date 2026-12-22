@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14233c">
+  <title>PulseWire — Global News Brief</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="topline"><div class="wrap"><span>GLOBAL NEWS BRIEF</span><span id="date"></span></div></div>
+  <header class="mast wrap">
+    <a class="brand" href="./" aria-label="PulseWire home"><span class="brandmark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 22h8l4-13 6 23 4-10h8" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Pulse<span class="accent">Wire</span><small>NEWSROOM</small></span></a>
+    <div class="edition"><span class="dot"></span><span>Global edition</span></div>
+  </header>
+  <nav class="nav" aria-label="News sections"><div class="wrap navinner">
+    <div id="tabs" class="tabs"></div>
+    <button id="searchToggle" class="searchbtn" aria-label="Search news" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button>
+  </div></nav>
+  <main class="wrap">
+    <div id="searchBox" hidden><label for="search">Search headlines</label><input id="search" type="search" placeholder="Search by topic or source…"></div>
+    <div class="sectionhead"><div><div class="eyebrow"><i></i> THE DAILY BRIEF</div><h1 id="sectionTitle">Today’s briefing</h1></div><div id="status" class="status"></div></div>
+    <section id="leadArea" class="leadArea" aria-label="Featured headlines"></section>
+    <section class="latest"><div class="latesthead"><div><div class="eyebrow"><i></i> NEWSWIRE</div><h2>Latest stories</h2></div><span id="count"></span></div><div id="grid" class="grid"></div></section>
+  </main>
+  <footer><div class="wrap"><strong>PulseWire</strong><span>Headlines from linked publishers · Independent news reader</span></div></footer>
+</body>
+</html>
