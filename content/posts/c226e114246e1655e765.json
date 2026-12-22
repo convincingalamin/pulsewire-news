@@ -3,7 +3,7 @@
   "status": "published",
   "category": "World",
   "published": "2026-12-22T16:40:00+00:00",
-  "updated": "2026-12-22T17:10:08+00:00",
+  "updated": "2026-12-22T17:13:28+00:00",
   "region": "US",
   "trend_topic": "naman dhir",
   "sources": [
@@ -11,16 +11,6 @@
       "title": "The trend continues! Naman Dhir strikes right after a six",
       "url": "https://www.bcci.tv/videos/s-the-trend-continues-naman-dhir-strikes-right-after-a-six-y0vqaq",
       "name": "BCCI"
-    },
-    {
-      "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-      "url": "https://www.cricbuzz.com/player-match-performance/match/151646/player/10940/batting",
-      "name": "Cricbuzz"
-    },
-    {
-      "title": "Rajkot T20I: Kamindu Mendis hammers 24-ball half-century against India",
-      "url": "https://www.newsbytesapp.com/news/sports/kamindu-mendis-slams-his-fifth-t20i-half-century/story",
-      "name": "NewsBytes"
     }
   ],
   "ai_assisted": false,

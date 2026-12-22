@@ -1,0 +1,29 @@
+{
+  "id": "a2c2969da3311371a498",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-22T16:30:00+00:00",
+  "updated": "2026-12-22T17:13:29+00:00",
+  "region": "US",
+  "trend_topic": "nvidia news",
+  "sources": [
+    {
+      "title": "Congress passes AI chip export controls amid fallout from Nvidia scandal",
+      "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
+      "name": "Yahoo"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Congress passes AI chip export controls amid fallout from Nvidia scandal",
+      "body": "Google Trends lists “nvidia news” among trending searches in US. Yahoo has a related report. Follow the source link for the full account.\nYahoo headlines its report: “Congress passes AI chip export controls amid fallout from Nvidia scandal”.",
+      "summary": "Search interest in nvidia news is rising in US."
+    },
+    "bn": {
+      "title": "nvidia news | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “nvidia news” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Yahoo-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nYahoo-এর প্রতিবেদনের মূল শিরোনাম “Congress passes AI chip export controls amid fallout from Nvidia scandal”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে nvidia news নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

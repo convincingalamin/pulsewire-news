@@ -3,7 +3,7 @@
   "status": "published",
   "category": "Bangladesh",
   "published": "2026-12-22T16:40:00+00:00",
-  "updated": "2026-12-22T17:10:08+00:00",
+  "updated": "2026-12-22T17:13:28+00:00",
   "region": "BD",
   "trend_topic": "আবহাওয়া বার্তা",
   "sources": [
@@ -11,16 +11,6 @@
       "title": "আকাশ মেঘলা থাকলেও শুষ্ক থাকবে আবহাওয়া",
       "url": "https://www.bd-pratidin.com/national/2026/12/22/1342275",
       "name": "bd-pratidin.com"
-    },
-    {
-      "title": "ঘন কুয়াশা ও শীতের তীব্রতা নিয়ে ৫ দিনের পূর্বাভাসে যা জানা গেল",
-      "url": "https://www.ntvbd.com/bangladesh/news-1855913",
-      "name": "Ntvbd"
-    },
-    {
-      "title": "তাপমাত্রা দিনে কমে রাতে বাড়ার পূর্বাভাস",
-      "url": "https://www.jugantor.com/tp-lastpage/1202358",
-      "name": "Jugantor"
     }
   ],
   "ai_assisted": false,

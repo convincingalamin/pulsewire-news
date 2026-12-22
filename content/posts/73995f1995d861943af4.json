@@ -3,7 +3,7 @@
   "status": "published",
   "category": "World",
   "published": "2026-12-22T16:30:00+00:00",
-  "updated": "2026-12-22T17:10:08+00:00",
+  "updated": "2026-12-22T17:13:28+00:00",
   "region": "US",
   "trend_topic": "mario craver",
   "sources": [
@@ -16,11 +16,6 @@
       "title": "Texas A&M WR Mario Craver enters NCAA transfer portal",
       "url": "https://sports.yahoo.com/college-football/articles/texas-m-wr-mario-craver-162227920.html",
       "name": "Yahoo Sports"
-    },
-    {
-      "title": "Texas A&M Football WR Depth Chart: Where the Room Stands Entering Offseason",
-      "url": "https://247sports.com/college/texas-am/article/texas-am-aggies-football-mario-craver-aaron-gregory-wide-receiver-sec-cfb-cfp-294373627/",
-      "name": "247Sports"
     }
   ],
   "ai_assisted": false,

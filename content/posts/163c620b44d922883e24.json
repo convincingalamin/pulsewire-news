@@ -3,7 +3,7 @@
   "status": "published",
   "category": "World",
   "published": "2026-12-22T16:20:00+00:00",
-  "updated": "2026-12-22T17:10:09+00:00",
+  "updated": "2026-12-22T17:13:28+00:00",
   "region": "IN",
   "trend_topic": "northern lights",
   "sources": [
@@ -11,11 +11,6 @@
       "title": "Will we ever be able to accurately predict the northern lights?",
       "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
       "name": "Space"
-    },
-    {
-      "title": "G1 Watch for 20-21 December UTC-Days",
-      "url": "http://www.spaceweather.gov/news/g1-watch-20-21-december-utc-days",
-      "name": "NOAA Space Weather Prediction Center (.gov)"
     },
     {
       "title": "Northern Lights Forecast: Want to spot the aurora across the US tonight? Find out where to look, when to s",

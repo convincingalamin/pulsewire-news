@@ -3,7 +3,7 @@
   "status": "published",
   "category": "World",
   "published": "2026-12-22T16:20:00+00:00",
-  "updated": "2026-12-22T17:10:09+00:00",
+  "updated": "2026-12-22T17:13:28+00:00",
   "region": "US",
   "trend_topic": "diego maradona",
   "sources": [
@@ -16,11 +16,6 @@
       "title": "Juicio por la muerte de Maradona llega a su fin en Argentina con pedidos de hasta 16 años de prisión",
       "url": "https://apnews.com/article/maradona-muerte-juicio-medicos-imputados-veredicto-6f188981f774eb8da3f037e0e37a66a8",
       "name": "AP News"
-    },
-    {
-      "title": "\"No sabíamos nada de él\", dice la madre del inmigrante muerto bajo custodia de ICE",
-      "url": "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/video/no-sabiamos-nada-de-el-dice-la-madre-del-inmigrante-muerto-bajo-custodia-de-ice-tmvo13256973",
-      "name": "Telemundo"
     }
   ],
   "ai_assisted": false,
