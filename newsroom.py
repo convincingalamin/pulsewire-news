@@ -58,6 +58,14 @@ def category_for(text, region):
             return name
     return "Bangladesh" if region == "BD" else "World"
 
+def relevant_sources(topic, sources):
+    """Exclude unrelated headlines occasionally attached to trend feeds."""
+    words = [w.strip(".,:;!?()[]\"'").casefold() for w in topic.split()]
+    words = [w for w in words if len(w) >= 4]
+    if not words:
+        words = [topic.casefold()]
+    return [s for s in sources if any(w in s["title"].casefold() for w in words)]
+
 def parse_trends(raw, region):
     root = ET.fromstring(raw)
     out = []
@@ -72,6 +80,7 @@ def parse_trends(raw, region):
             source = (news.findtext(HT + "news_item_source") or "").strip()[:100]
             if title and valid_url(url) and source:
                 related.append({"title": title, "url": url, "name": source})
+        related = relevant_sources(topic, related)
         if not related:
             continue
         out.append({"topic": topic, "region": region, "sources": related[:3],
@@ -111,9 +120,20 @@ def upgrade_untouched_briefs():
             if post.get("ai_assisted") is not False or not post.get("trend_topic"):
                 continue
             item = {"topic": post["trend_topic"], "region": post["region"], "sources": post["sources"]}
-            if post.get("translations") != legacy_brief(item):
+            if post.get("translations") not in (legacy_brief(item), make_brief(item)):
                 continue
-            post["translations"] = make_brief(item)
+            matched = relevant_sources(item["topic"], item["sources"])
+            if not matched:
+                if post.get("status") != "published":
+                    continue
+                post["status"] = "draft"
+            else:
+                item["sources"] = matched
+                updated = make_brief(item)
+                if post.get("translations") == updated and post["sources"] == matched:
+                    continue
+                post["sources"] = matched
+                post["translations"] = updated
             post["updated"] = now()
             path.write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         except (OSError, ValueError, KeyError, TypeError, IndexError):
