@@ -1,0 +1,39 @@
+{
+  "id": "3a2fdb241dbebccc4be3",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-22T23:00:00+00:00",
+  "updated": "2026-12-22T23:13:32+00:00",
+  "region": "US",
+  "trend_topic": "kyiv",
+  "sources": [
+    {
+      "title": "Damage from ballistic missile attack reported in Kyiv, mayor says",
+      "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856",
+      "name": "ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes",
+      "url": "https://www.reuters.com/world/russian-attacks-kyiv-hit-apartment-buildings-injure-two-2026-12-22/",
+      "name": "Reuters"
+    },
+    {
+      "title": "Russian evening drone attack on Kyiv injures 3, residents rescued from building",
+      "url": "https://kyivindependent.com/russian-evening-drone-attack-on-kyiv-injures-3-residents-rescued-from-building/",
+      "name": "The Kyiv Independent"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Damage from ballistic missile attack reported in Kyiv, mayor says",
+      "body": "Google Trends lists “kyiv” among trending searches in US. ABC News - Breaking News, Latest News and Videos has a related report. Follow the source link for the full account.\nABC News - Breaking News, Latest News and Videos headlines its report: “Damage from ballistic missile attack reported in Kyiv, mayor says”.",
+      "summary": "Search interest in kyiv is rising in US."
+    },
+    "bn": {
+      "title": "kyiv | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “kyiv” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে ABC News - Breaking News, Latest News and Videos-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nABC News - Breaking News, Latest News and Videos-এর প্রতিবেদনের মূল শিরোনাম “Damage from ballistic missile attack reported in Kyiv, mayor says”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে kyiv নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

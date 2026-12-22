@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u7xj",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-22T17:43:31+00:00",
+  "updated": "2026-12-22T23:13:31+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 5.4 earthquake 120 km S of Akureyri, Iceland",
+      "summary": "USGS reports a magnitude 5.4 earthquake 120 km S of Akureyri, Iceland. The reported depth is 10 km. The event time was 2026-12-22T17:43:31+00:00.",
+      "body": "USGS reports a magnitude 5.4 earthquake 120 km S of Akureyri, Iceland. The reported depth is 10 km. The event time was 2026-12-22T17:43:31+00:00."
+    },
+    "bn": {
+      "title": "120 km S of Akureyri, Iceland এলাকায় 5.4 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 120 km S of Akureyri, Iceland এলাকায় 5.4 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 10 কিলোমিটার। ঘটনাটির সময় 2026-12-22T17:43:31+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 120 km S of Akureyri, Iceland এলাকায় 5.4 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 10 কিলোমিটার। ঘটনাটির সময় 2026-12-22T17:43:31+00:00।"
+    }
+  }
+}
