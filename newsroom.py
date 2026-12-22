@@ -79,7 +79,7 @@ def parse_trends(raw, region):
                     "traffic": (item.findtext(HT + "approx_traffic") or "")[:30]})
     return out
 
-def make_brief(item):
+def legacy_brief(item):
     source = item["sources"][0]
     topic, region = item["topic"], item["region"]
     region_bn = {"US": "যুক্তরাষ্ট্র", "GB": "যুক্তরাজ্য", "IN": "ভারত", "BD": "বাংলাদেশ"}.get(region, region)
@@ -94,6 +94,30 @@ def make_brief(item):
                        f"এ বিষয়ে {source['name']}-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।",
                "summary": f"{region_bn} অঞ্চলে {topic} নিয়ে অনুসন্ধান বেড়েছে।"}
     }
+
+def make_brief(item):
+    brief = legacy_brief(item)
+    source = item["sources"][0]
+    brief["en"]["title"] = source["title"]
+    brief["en"]["body"] += f"\n{source['name']} headlines its report: “{source['title']}”."
+    brief["bn"]["body"] += f"\n{source['name']}-এর প্রতিবেদনের মূল শিরোনাম “{source['title']}”।"
+    return brief
+
+def upgrade_untouched_briefs():
+    """Improve older automatic briefs without replacing editorial changes."""
+    for path in POSTS.glob("*.json"):
+        try:
+            post = json.loads(path.read_text(encoding="utf-8"))
+            if post.get("ai_assisted") is not False or not post.get("trend_topic"):
+                continue
+            item = {"topic": post["trend_topic"], "region": post["region"], "sources": post["sources"]}
+            if post.get("translations") != legacy_brief(item):
+                continue
+            post["translations"] = make_brief(item)
+            post["updated"] = now()
+            path.write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        except (OSError, ValueError, KeyError, TypeError, IndexError):
+            continue
 
 def ai_brief(item, fallback):
     """Optional OpenAI-compatible JSON endpoint. Credentials stay in Actions secrets."""
@@ -162,6 +186,7 @@ def earthquake_posts():
 def main():
     config = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
     POSTS.mkdir(parents=True, exist_ok=True)
+    upgrade_untouched_briefs()
     science_count = earthquake_posts()
     collected = []
     for region in config["trend_regions"]:
