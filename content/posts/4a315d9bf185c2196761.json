@@ -1,0 +1,34 @@
+{
+  "id": "4a315d9bf185c2196761",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-23T13:10:00+00:00",
+  "updated": "2026-12-23T13:56:16+00:00",
+  "region": "GB",
+  "trend_topic": "cardiff city f.c.",
+  "sources": [
+    {
+      "title": "Cardiff vs Millwall Championship Match Centre",
+      "url": "https://dave.sport/football/efl-championship/2026-27/match/cardiff-vs-millwall/",
+      "name": "Dave.Sport"
+    },
+    {
+      "title": "Cardiff vs Millwall – Match Preview & Live Updates",
+      "url": "https://fanbanter.co.uk/cardiff-vs-millwall-match-preview-live-updates/",
+      "name": "Fan Banter"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Cardiff vs Millwall Championship Match Centre",
+      "body": "Google Trends lists “cardiff city f.c.” among trending searches in GB. Dave.Sport has a related report. Follow the source link for the full account.\nDave.Sport headlines its report: “Cardiff vs Millwall Championship Match Centre”.",
+      "summary": "Search interest in cardiff city f.c. is rising in GB."
+    },
+    "bn": {
+      "title": "cardiff city f.c. | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “cardiff city f.c.” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Dave.Sport-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nDave.Sport-এর প্রতিবেদনের মূল শিরোনাম “Cardiff vs Millwall Championship Match Centre”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে cardiff city f.c. নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

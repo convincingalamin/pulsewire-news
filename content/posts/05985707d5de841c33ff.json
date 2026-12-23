@@ -1,0 +1,29 @@
+{
+  "id": "05985707d5de841c33ff",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-23T13:30:00+00:00",
+  "updated": "2026-12-23T13:56:16+00:00",
+  "region": "US",
+  "trend_topic": "nashville weather",
+  "sources": [
+    {
+      "title": "First Alert Weather Day: Gusty winds, rain, strong storm threats begin tonight",
+      "url": "https://www.wsmv.com/2026/12/22/first-alert-weather-day-gusty-winds-rain-strong-storm-threats-begin-tonight/",
+      "name": "WSMV"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "First Alert Weather Day: Gusty winds, rain, strong storm threats begin tonight",
+      "body": "Google Trends lists “nashville weather” among trending searches in US. WSMV has a related report. Follow the source link for the full account.\nWSMV headlines its report: “First Alert Weather Day: Gusty winds, rain, strong storm threats begin tonight”.",
+      "summary": "Search interest in nashville weather is rising in US."
+    },
+    "bn": {
+      "title": "nashville weather | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “nashville weather” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে WSMV-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nWSMV-এর প্রতিবেদনের মূল শিরোনাম “First Alert Weather Day: Gusty winds, rain, strong storm threats begin tonight”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে nashville weather নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

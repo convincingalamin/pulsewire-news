@@ -1,0 +1,39 @@
+{
+  "id": "9e293b2ee6f9126b4113",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-23T13:40:00+00:00",
+  "updated": "2026-12-23T13:56:16+00:00",
+  "region": "US",
+  "trend_topic": "weather chicago",
+  "sources": [
+    {
+      "title": "Chicago weather forecast: Severe storms possible Wednesday afternoon, including tornado risk",
+      "url": "https://abc7chicago.com/post/chicago-weather-forecast-severe-storms-possible-wednesday-afternoon-including-tornado-risk/20190286/",
+      "name": "ABC7 Chicago"
+    },
+    {
+      "title": "Tornadoes, damaging winds threaten Chicago area on one of busiest holiday travel days",
+      "url": "https://www.nbcchicago.com/weather/tornadoes-damaging-winds-threaten-chicago-area-on-one-of-busiest-holiday-travel-days/4032387/",
+      "name": "NBC 5 Chicago"
+    },
+    {
+      "title": "Wednesday: More unseasonable warmth ahead of severe weather threat, dramatic temperature crash",
+      "url": "https://wgntv.com/weather/chicago-weather-wednesday-12232026/",
+      "name": "WGN-TV"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Chicago weather forecast: Severe storms possible Wednesday afternoon, including tornado risk",
+      "body": "Google Trends lists “weather chicago” among trending searches in US. ABC7 Chicago has a related report. Follow the source link for the full account.\nABC7 Chicago headlines its report: “Chicago weather forecast: Severe storms possible Wednesday afternoon, including tornado risk”.",
+      "summary": "Search interest in weather chicago is rising in US."
+    },
+    "bn": {
+      "title": "weather chicago | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “weather chicago” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে ABC7 Chicago-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nABC7 Chicago-এর প্রতিবেদনের মূল শিরোনাম “Chicago weather forecast: Severe storms possible Wednesday afternoon, including tornado risk”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে weather chicago নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
