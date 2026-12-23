@@ -1,0 +1,39 @@
+{
+  "id": "e302a5dcecbbf6ea51b2",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-23T05:20:00+00:00",
+  "updated": "2026-12-23T06:09:04+00:00",
+  "region": "US",
+  "trend_topic": "weather tornado watch",
+  "sources": [
+    {
+      "title": "LIVE COVERAGE: North Texas severe weather threat",
+      "url": "https://www.fox4news.com/live-blog/weather/live-updates-tornado-watch-issued-north-texas",
+      "name": "FOX 4 News Dallas-Fort Worth"
+    },
+    {
+      "title": "Dallas weather: Strong storms move through North Texas",
+      "url": "https://www.dallasnews.com/news/weather/article/north-texas-see-hail-damaging-winds-tuesday-see-22592165.php",
+      "name": "Dallas News"
+    },
+    {
+      "title": "Severe weather complicates holiday travel at DFW Airport",
+      "url": "https://www.cbsnews.com/texas/video/severe-weather-complicates-holiday-travel-at-dfw-airport/",
+      "name": "CBS News"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "LIVE COVERAGE: North Texas severe weather threat",
+      "body": "Google Trends lists “weather tornado watch” among trending searches in US. FOX 4 News Dallas-Fort Worth has a related report. Follow the source link for the full account.\nFOX 4 News Dallas-Fort Worth headlines its report: “LIVE COVERAGE: North Texas severe weather threat”.",
+      "summary": "Search interest in weather tornado watch is rising in US."
+    },
+    "bn": {
+      "title": "weather tornado watch | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “weather tornado watch” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে FOX 4 News Dallas-Fort Worth-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nFOX 4 News Dallas-Fort Worth-এর প্রতিবেদনের মূল শিরোনাম “LIVE COVERAGE: North Texas severe weather threat”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে weather tornado watch নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

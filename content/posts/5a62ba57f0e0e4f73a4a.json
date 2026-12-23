@@ -1,0 +1,34 @@
+{
+  "id": "5a62ba57f0e0e4f73a4a",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-23T05:50:00+00:00",
+  "updated": "2026-12-23T06:09:04+00:00",
+  "region": "US",
+  "trend_topic": "san antonio weather",
+  "sources": [
+    {
+      "title": "Houston weather: FOX 26 Storm Alert continues ahead of second round of storms",
+      "url": "https://www.fox26houston.com/weather/houston-weather-fox-26-storm-alert-continues-ahead-second-round-storms",
+      "name": "FOX 26 Houston"
+    },
+    {
+      "title": "Weather Impact Alert: Another round of storms expected overnight in Southeast Texas",
+      "url": "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-2e186796-0369-457c-acbe-b7141480fec7",
+      "name": "KHOU"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Houston weather: FOX 26 Storm Alert continues ahead of second round of storms",
+      "body": "Google Trends lists “san antonio weather” among trending searches in US. FOX 26 Houston has a related report. Follow the source link for the full account.\nFOX 26 Houston headlines its report: “Houston weather: FOX 26 Storm Alert continues ahead of second round of storms”.",
+      "summary": "Search interest in san antonio weather is rising in US."
+    },
+    "bn": {
+      "title": "san antonio weather | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “san antonio weather” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে FOX 26 Houston-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nFOX 26 Houston-এর প্রতিবেদনের মূল শিরোনাম “Houston weather: FOX 26 Storm Alert continues ahead of second round of storms”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে san antonio weather নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

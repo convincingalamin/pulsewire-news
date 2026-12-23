@@ -1,0 +1,34 @@
+{
+  "id": "0f1c668ecb0ffe34f30e",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-23T05:10:00+00:00",
+  "updated": "2026-12-23T06:09:04+00:00",
+  "region": "GB",
+  "trend_topic": "darts results",
+  "sources": [
+    {
+      "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+      "url": "https://www.pdc.tv/news/2026/december/21/Self-shines-as-Humphries-rolls-on-at-Ally-Pally",
+      "name": "PDC"
+    },
+    {
+      "title": "‘Next Luke Littler’ Archie Self wows world darts championship crowd with comeback",
+      "url": "https://www.theguardian.com/sport/2026/dec/21/pdc-world-darts-luke-littler-manchester-united-second-round",
+      "name": "The Guardian"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+      "body": "Google Trends lists “darts results” among trending searches in GB. PDC has a related report. Follow the source link for the full account.\nPDC headlines its report: “PDC Darts | Darts Live Scores, Darts Results & Darts Tickets”.",
+      "summary": "Search interest in darts results is rising in GB."
+    },
+    "bn": {
+      "title": "darts results | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “darts results” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে PDC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nPDC-এর প্রতিবেদনের মূল শিরোনাম “PDC Darts | Darts Live Scores, Darts Results & Darts Tickets”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে darts results নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

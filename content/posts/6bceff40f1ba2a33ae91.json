@@ -1,0 +1,34 @@
+{
+  "id": "6bceff40f1ba2a33ae91",
+  "status": "published",
+  "category": "Bangladesh",
+  "published": "2026-12-23T04:00:00+00:00",
+  "updated": "2026-12-23T06:09:04+00:00",
+  "region": "BD",
+  "trend_topic": "শেখ হাসিনার",
+  "sources": [
+    {
+      "title": "শেখ হাসিনার ফেরার ঘোষণায় আশা দেখছেন লীগের নেতাকর্মীরা, বাস্তবতা আসলে কী?",
+      "url": "https://www.bbc.com/bengali/articles/cmwyyex0zr24o",
+      "name": "BBC"
+    },
+    {
+      "title": "পেট্রাপোল দিয়ে হাসিনার দেশে ফেরার চেষ্টা! রুখল বিজিবি, সমাজমাধ্যমে দাবি বাংলাদেশের প্রধানমন্ত্রী তারেকের সহযোগীর",
+      "url": "https://www.anandabazar.com/world/bangladesh-pms-aide-claims-hasina-tried-to-enter-bangladesh-but-attempt-turned-out-unsuccessful-dgtl/cid/1734888",
+      "name": "Anandabazar Patrika"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "শেখ হাসিনার ফেরার ঘোষণায় আশা দেখছেন লীগের নেতাকর্মীরা, বাস্তবতা আসলে কী?",
+      "body": "Google Trends lists “শেখ হাসিনার” among trending searches in BD. BBC has a related report. Follow the source link for the full account.\nBBC headlines its report: “শেখ হাসিনার ফেরার ঘোষণায় আশা দেখছেন লীগের নেতাকর্মীরা, বাস্তবতা আসলে কী?”.",
+      "summary": "Search interest in শেখ হাসিনার is rising in BD."
+    },
+    "bn": {
+      "title": "শেখ হাসিনার | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় বাংলাদেশ অঞ্চলে “শেখ হাসিনার” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBBC-এর প্রতিবেদনের মূল শিরোনাম “শেখ হাসিনার ফেরার ঘোষণায় আশা দেখছেন লীগের নেতাকর্মীরা, বাস্তবতা আসলে কী?”।",
+      "summary": "বাংলাদেশ অঞ্চলে শেখ হাসিনার নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

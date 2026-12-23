@@ -1,0 +1,39 @@
+{
+  "id": "4bfff8969e0d51c6118f",
+  "status": "published",
+  "category": "Technology",
+  "published": "2026-12-23T05:50:00+00:00",
+  "updated": "2026-12-23T06:09:04+00:00",
+  "region": "GB",
+  "trend_topic": "apple",
+  "sources": [
+    {
+      "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+      "url": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/",
+      "name": "Reuters"
+    },
+    {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "name": "The Hacker News"
+    },
+    {
+      "title": "'Extremely sophisticated attack': Apple urges iPhone users to update",
+      "url": "https://www.nzherald.co.nz/lifestyle/apple-iphone-update-fixes-flaw-possibly-exploited-in-targeted-attack/HFQNOYCDCRG5ZMCGMN4NDA5ELU/",
+      "name": "NZ Herald"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+      "body": "Google Trends lists “apple” among trending searches in GB. Reuters has a related report. Follow the source link for the full account.\nReuters headlines its report: “Apple says security flaw exploited in 'extremely sophisticated attack'”.",
+      "summary": "Search interest in apple is rising in GB."
+    },
+    "bn": {
+      "title": "apple | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “apple” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Reuters-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nReuters-এর প্রতিবেদনের মূল শিরোনাম “Apple says security flaw exploited in 'extremely sophisticated attack'”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে apple নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
