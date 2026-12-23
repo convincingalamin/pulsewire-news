@@ -1,0 +1,39 @@
+{
+  "id": "16fd8863036ddc84c387",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-23T20:30:00+00:00",
+  "updated": "2026-12-23T20:44:44+00:00",
+  "region": "GB",
+  "trend_topic": "lotto results",
+  "sources": [
+    {
+      "title": "National Lottery results: Winning Lotto and Thunderball numbers for Wednesday 23 December",
+      "url": "https://www.independent.co.uk/bulletin/news/national-lottery-results-winning-numbers-wednesday-23-december-b3107831.html",
+      "name": "The Independent"
+    },
+    {
+      "title": "Three Lotto winners scoop £2.8m each",
+      "url": "https://www.telegraph.co.uk/news/2026/12/20/three-lotto-winners-scoop-28m-each/",
+      "name": "The Telegraph"
+    },
+    {
+      "title": "Full Lotto results with Thunderball on December 19 as £8.4m jackpot ‘must be won’",
+      "url": "https://www.express.co.uk/news/uk/2275614/national-lottery-winning-numbers-december-19-live",
+      "name": "Daily Express"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "National Lottery results: Winning Lotto and Thunderball numbers for Wednesday 23 December",
+      "body": "Google Trends lists “lotto results” among trending searches in GB. The Independent has a related report. Follow the source link for the full account.\nThe Independent headlines its report: “National Lottery results: Winning Lotto and Thunderball numbers for Wednesday 23 December”.",
+      "summary": "Search interest in lotto results is rising in GB."
+    },
+    "bn": {
+      "title": "lotto results | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “lotto results” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে The Independent-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nThe Independent-এর প্রতিবেদনের মূল শিরোনাম “National Lottery results: Winning Lotto and Thunderball numbers for Wednesday 23 December”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে lotto results নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

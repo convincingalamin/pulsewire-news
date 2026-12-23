@@ -1,0 +1,39 @@
+{
+  "id": "7fab0a7a0485a0369d1d",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-23T20:30:00+00:00",
+  "updated": "2026-12-23T20:44:44+00:00",
+  "region": "US",
+  "trend_topic": "uconn men's basketball",
+  "sources": [
+    {
+      "title": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50866480/uconn-silas-demary-jr-suffers-hand-injury-practice",
+      "name": "ESPN"
+    },
+    {
+      "title": "UConn All-American PG Silas Demary Jr. out with broken left hand: Injuries piling up for No. 21 Huskies",
+      "url": "https://www.cbssports.com/college-basketball/news/uconn-silas-demary-jr-out-broken-left-hand-injury/",
+      "name": "CBS Sports"
+    },
+    {
+      "title": "UConn men’s basketball senior Silas Demary Jr. suffers hand injury",
+      "url": "https://www.wtnh.com/sports/uconn-huskies/uconn-mens-basketball-senior-silas-demary-jr-suffers-hand-injury/",
+      "name": "WTNH.com"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks",
+      "body": "Google Trends lists “uconn men's basketball” among trending searches in US. ESPN has a related report. Follow the source link for the full account.\nESPN headlines its report: “UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks”.",
+      "summary": "Search interest in uconn men's basketball is rising in US."
+    },
+    "bn": {
+      "title": "uconn men's basketball | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “uconn men's basketball” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে ESPN-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nESPN-এর প্রতিবেদনের মূল শিরোনাম “UConn's Silas Demary Jr. set for hand surgery, out at least 4-6 weeks”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে uconn men's basketball নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

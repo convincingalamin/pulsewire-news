@@ -1,0 +1,34 @@
+{
+  "id": "28c3fdc9c4db46c8d1c5",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-23T20:00:00+00:00",
+  "updated": "2026-12-23T20:44:44+00:00",
+  "region": "US",
+  "trend_topic": "news leak",
+  "sources": [
+    {
+      "title": "Firefighters evacuate buildings for reported gas leak in Seattle's First Hill area",
+      "url": "https://komonews.com/news/local/firefighters-evacuate-buildings-for-reported-gas-leak-in-seattles-first-hill-area",
+      "name": "KOMO"
+    },
+    {
+      "title": "Seattle Fire evacuates buildings after natural gas leak near First Hill hospital",
+      "url": "https://www.yahoo.com/news/weather-news/articles/seattle-fire-evacuates-buildings-natural-181432115.html",
+      "name": "Yahoo"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Firefighters evacuate buildings for reported gas leak in Seattle's First Hill area",
+      "body": "Google Trends lists “news leak” among trending searches in US. KOMO has a related report. Follow the source link for the full account.\nKOMO headlines its report: “Firefighters evacuate buildings for reported gas leak in Seattle's First Hill area”.",
+      "summary": "Search interest in news leak is rising in US."
+    },
+    "bn": {
+      "title": "news leak | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “news leak” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে KOMO-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nKOMO-এর প্রতিবেদনের মূল শিরোনাম “Firefighters evacuate buildings for reported gas leak in Seattle's First Hill area”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে news leak নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
