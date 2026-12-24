@@ -1,0 +1,39 @@
+{
+  "id": "999456ef365fdf3fd656",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-24T08:40:00+00:00",
+  "updated": "2026-12-24T10:32:11+00:00",
+  "region": "US",
+  "trend_topic": "power outage near me",
+  "sources": [
+    {
+      "title": "Mylar balloon hits power lines, ignites pole and causes outage on Spring Mountain Road",
+      "url": "https://www.fox5vegas.com/2026/12/21/mylar-balloon-hits-power-lines-ignites-pole-causes-outage-spring-mountain-road/",
+      "name": "FOX5 Vegas"
+    },
+    {
+      "title": "Mylar balloon blamed for outage that left 1,500 customers, Fashion Show Mall without power",
+      "url": "https://www.ktnv.com/news/mylar-balloon-blamed-for-outage-that-left-1-500-customers-fashion-show-mall-without-power",
+      "name": "KTNV Las Vegas"
+    },
+    {
+      "title": "Balloon causes outage near Las Vegas Strip, more than 1,500 affected",
+      "url": "https://www.8newsnow.com/news/local-news/balloon-hits-power-line-causes-outage-near-las-vegas-strip-more-than-1500-affected/",
+      "name": "KLAS 8 News Now"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Mylar balloon hits power lines, ignites pole and causes outage on Spring Mountain Road",
+      "body": "Google Trends lists “power outage near me” among trending searches in US. FOX5 Vegas has a related report. Follow the source link for the full account.\nFOX5 Vegas headlines its report: “Mylar balloon hits power lines, ignites pole and causes outage on Spring Mountain Road”.",
+      "summary": "Search interest in power outage near me is rising in US."
+    },
+    "bn": {
+      "title": "power outage near me | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “power outage near me” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে FOX5 Vegas-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nFOX5 Vegas-এর প্রতিবেদনের মূল শিরোনাম “Mylar balloon hits power lines, ignites pole and causes outage on Spring Mountain Road”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে power outage near me নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

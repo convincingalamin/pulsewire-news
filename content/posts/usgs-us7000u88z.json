@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u88z",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-24T01:55:45+00:00",
+  "updated": "2026-12-24T10:32:10+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u88z",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 4.5 earthquake 9 km WNW of Ōzu, Japan",
+      "summary": "USGS reports a magnitude 4.5 earthquake 9 km WNW of Ōzu, Japan. The reported depth is 48.282 km. The event time was 2026-12-24T01:55:45+00:00.",
+      "body": "USGS reports a magnitude 4.5 earthquake 9 km WNW of Ōzu, Japan. The reported depth is 48.282 km. The event time was 2026-12-24T01:55:45+00:00."
+    },
+    "bn": {
+      "title": "9 km WNW of Ōzu, Japan এলাকায় 4.5 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 9 km WNW of Ōzu, Japan এলাকায় 4.5 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 48.282 কিলোমিটার। ঘটনাটির সময় 2026-12-24T01:55:45+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 9 km WNW of Ōzu, Japan এলাকায় 4.5 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 48.282 কিলোমিটার। ঘটনাটির সময় 2026-12-24T01:55:45+00:00।"
+    }
+  }
+}

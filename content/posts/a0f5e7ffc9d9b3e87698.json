@@ -1,0 +1,29 @@
+{
+  "id": "a0f5e7ffc9d9b3e87698",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-24T10:10:00+00:00",
+  "updated": "2026-12-24T10:32:11+00:00",
+  "region": "IN",
+  "trend_topic": "melbourne weather",
+  "sources": [
+    {
+      "title": "Weather report for Caufield",
+      "url": "https://www.heraldsun.com.au/leader/inner-south/hyperlocal/heres-what-you-can-expect-with-todays-caufield-weather/news-story/6bec8b9fb2651921e3d6c32d9c534815",
+      "name": "Herald Sun"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Weather report for Caufield",
+      "body": "Google Trends lists “melbourne weather” among trending searches in IN. Herald Sun has a related report. Follow the source link for the full account.\nHerald Sun headlines its report: “Weather report for Caufield”.",
+      "summary": "Search interest in melbourne weather is rising in IN."
+    },
+    "bn": {
+      "title": "melbourne weather | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “melbourne weather” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Herald Sun-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nHerald Sun-এর প্রতিবেদনের মূল শিরোনাম “Weather report for Caufield”।",
+      "summary": "ভারত অঞ্চলে melbourne weather নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

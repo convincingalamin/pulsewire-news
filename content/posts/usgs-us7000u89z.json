@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u89z",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-24T05:55:15+00:00",
+  "updated": "2026-12-24T10:32:10+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89z",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 5.4 earthquake Pacific-Antarctic Ridge",
+      "summary": "USGS reports a magnitude 5.4 earthquake Pacific-Antarctic Ridge. The reported depth is 10 km. The event time was 2026-12-24T05:55:15+00:00.",
+      "body": "USGS reports a magnitude 5.4 earthquake Pacific-Antarctic Ridge. The reported depth is 10 km. The event time was 2026-12-24T05:55:15+00:00."
+    },
+    "bn": {
+      "title": "Pacific-Antarctic Ridge এলাকায় 5.4 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, Pacific-Antarctic Ridge এলাকায় 5.4 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 10 কিলোমিটার। ঘটনাটির সময় 2026-12-24T05:55:15+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, Pacific-Antarctic Ridge এলাকায় 5.4 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 10 কিলোমিটার। ঘটনাটির সময় 2026-12-24T05:55:15+00:00।"
+    }
+  }
+}

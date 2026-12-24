@@ -1,0 +1,29 @@
+{
+  "id": "f7e610c460201066a74a",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-24T09:50:00+00:00",
+  "updated": "2026-12-24T10:32:11+00:00",
+  "region": "GB",
+  "trend_topic": "dividend",
+  "sources": [
+    {
+      "title": "Is Kimberly-Clark Stock's Dividend Safe?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/kimberly-clark-stocks-dividend-safe-205004320.html",
+      "name": "Yahoo Finance"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Is Kimberly-Clark Stock's Dividend Safe?",
+      "body": "Google Trends lists “dividend” among trending searches in GB. Yahoo Finance has a related report. Follow the source link for the full account.\nYahoo Finance headlines its report: “Is Kimberly-Clark Stock's Dividend Safe?”.",
+      "summary": "Search interest in dividend is rising in GB."
+    },
+    "bn": {
+      "title": "dividend | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “dividend” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Yahoo Finance-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nYahoo Finance-এর প্রতিবেদনের মূল শিরোনাম “Is Kimberly-Clark Stock's Dividend Safe?”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে dividend নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

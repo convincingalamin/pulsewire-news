@@ -1,0 +1,29 @@
+{
+  "id": "2724e7f518b2d8fe28c1",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-24T10:00:00+00:00",
+  "updated": "2026-12-24T10:32:11+00:00",
+  "region": "GB",
+  "trend_topic": "joe willock",
+  "sources": [
+    {
+      "title": "Liverpool eye Newcastle's Willock - Wednesday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmpdwgznex4lo",
+      "name": "BBC"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Liverpool eye Newcastle's Willock - Wednesday's gossip",
+      "body": "Google Trends lists “joe willock” among trending searches in GB. BBC has a related report. Follow the source link for the full account.\nBBC headlines its report: “Liverpool eye Newcastle's Willock - Wednesday's gossip”.",
+      "summary": "Search interest in joe willock is rising in GB."
+    },
+    "bn": {
+      "title": "joe willock | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “joe willock” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBBC-এর প্রতিবেদনের মূল শিরোনাম “Liverpool eye Newcastle's Willock - Wednesday's gossip”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে joe willock নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u89g",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-24T04:06:29+00:00",
+  "updated": "2026-12-24T10:32:10+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89g",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 5.1 earthquake 88 km SE of Shinmachi, Japan",
+      "summary": "USGS reports a magnitude 5.1 earthquake 88 km SE of Shinmachi, Japan. The reported depth is 42.351 km. The event time was 2026-12-24T04:06:29+00:00.",
+      "body": "USGS reports a magnitude 5.1 earthquake 88 km SE of Shinmachi, Japan. The reported depth is 42.351 km. The event time was 2026-12-24T04:06:29+00:00."
+    },
+    "bn": {
+      "title": "88 km SE of Shinmachi, Japan এলাকায় 5.1 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 88 km SE of Shinmachi, Japan এলাকায় 5.1 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 42.351 কিলোমিটার। ঘটনাটির সময় 2026-12-24T04:06:29+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 88 km SE of Shinmachi, Japan এলাকায় 5.1 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 42.351 কিলোমিটার। ঘটনাটির সময় 2026-12-24T04:06:29+00:00।"
+    }
+  }
+}
