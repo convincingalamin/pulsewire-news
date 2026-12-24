@@ -1,0 +1,39 @@
+{
+  "id": "bced03c0e5dfa0aa6197",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-24T18:20:00+00:00",
+  "updated": "2026-12-24T18:50:27+00:00",
+  "region": "IN",
+  "trend_topic": "happy christmas day",
+  "sources": [
+    {
+      "title": "Why the King's Christmas message is coming from Highgrove this year",
+      "url": "https://www.bbc.com/news/articles/c3x22ller1dno",
+      "name": "BBC"
+    },
+    {
+      "title": "King Charles Stars in New Photo from Private Home Before Key Christmas Speech",
+      "url": "https://people.com/king-charles-stars-new-photo-private-home-christmas-speech-12410665",
+      "name": "People.com"
+    },
+    {
+      "title": "Details of King Charles's Christmas broadcast revealed - as he offers rare glimpse into his private home",
+      "url": "https://news.sky.com/story/details-of-king-charless-christmas-broadcast-revealed-as-he-offers-rare-glimpse-into-his-private-home-13627115",
+      "name": "Sky News"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Why the King's Christmas message is coming from Highgrove this year",
+      "body": "Google Trends lists “happy christmas day” among trending searches in IN. BBC has a related report. Follow the source link for the full account.\nBBC headlines its report: “Why the King's Christmas message is coming from Highgrove this year”.",
+      "summary": "Search interest in happy christmas day is rising in IN."
+    },
+    "bn": {
+      "title": "happy christmas day | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “happy christmas day” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBBC-এর প্রতিবেদনের মূল শিরোনাম “Why the King's Christmas message is coming from Highgrove this year”।",
+      "summary": "ভারত অঞ্চলে happy christmas day নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u8bk",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-24T14:37:12+00:00",
+  "updated": "2026-12-24T18:50:25+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 5.3 earthquake 76 km SSE of Pondaguitan, Philippines",
+      "summary": "USGS reports a magnitude 5.3 earthquake 76 km SSE of Pondaguitan, Philippines. The reported depth is 114.925 km. The event time was 2026-12-24T14:37:12+00:00.",
+      "body": "USGS reports a magnitude 5.3 earthquake 76 km SSE of Pondaguitan, Philippines. The reported depth is 114.925 km. The event time was 2026-12-24T14:37:12+00:00."
+    },
+    "bn": {
+      "title": "76 km SSE of Pondaguitan, Philippines এলাকায় 5.3 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 76 km SSE of Pondaguitan, Philippines এলাকায় 5.3 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 114.925 কিলোমিটার। ঘটনাটির সময় 2026-12-24T14:37:12+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 76 km SSE of Pondaguitan, Philippines এলাকায় 5.3 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 114.925 কিলোমিটার। ঘটনাটির সময় 2026-12-24T14:37:12+00:00।"
+    }
+  }
+}

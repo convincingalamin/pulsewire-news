@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u8b6",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-24T12:47:37+00:00",
+  "updated": "2026-12-24T18:50:25+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8b6",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 5.0 earthquake south of the Fiji Islands",
+      "summary": "USGS reports a magnitude 5.0 earthquake south of the Fiji Islands. The reported depth is 530.803 km. The event time was 2026-12-24T12:47:37+00:00.",
+      "body": "USGS reports a magnitude 5.0 earthquake south of the Fiji Islands. The reported depth is 530.803 km. The event time was 2026-12-24T12:47:37+00:00."
+    },
+    "bn": {
+      "title": "south of the Fiji Islands এলাকায় 5.0 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, south of the Fiji Islands এলাকায় 5.0 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 530.803 কিলোমিটার। ঘটনাটির সময় 2026-12-24T12:47:37+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, south of the Fiji Islands এলাকায় 5.0 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 530.803 কিলোমিটার। ঘটনাটির সময় 2026-12-24T12:47:37+00:00।"
+    }
+  }
+}
