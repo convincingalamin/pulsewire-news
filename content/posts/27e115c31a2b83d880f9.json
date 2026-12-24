@@ -1,0 +1,39 @@
+{
+  "id": "27e115c31a2b83d880f9",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-24T00:50:00+00:00",
+  "updated": "2026-12-24T01:30:42+00:00",
+  "region": "IN",
+  "trend_topic": "தங்கம்",
+  "sources": [
+    {
+      "title": "தொடர்ந்து குறையும் தங்கம் விலை! இன்றைய நிலவரம்! (டிச. 22)",
+      "url": "https://www.dinamani.com/trade/2026/Dec/22/gold-price-continues-to-fall",
+      "name": "DinaMani"
+    },
+    {
+      "title": "Gold Rate | மக்களே ஷாக் கொடுத்த தங்கம் விலை.. இன்றைய நிலவரம்",
+      "url": "https://www.thanthitv.com/news/breaking/gold-price-gives-a-shock-to-the-public-todays-status",
+      "name": "Thanthi TV"
+    },
+    {
+      "title": "Gold: தங்கம் விலை குறைந்து வருவதற்கு என்ன காரணம்? மீண்டும் ஏறுமா?",
+      "url": "https://www.vikatan.com/personal-finance/gold/gold-price-outlook-five-factors-weighing-on-bullion-prices",
+      "name": "Vikatan"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "தொடர்ந்து குறையும் தங்கம் விலை! இன்றைய நிலவரம்! (டிச. 22)",
+      "body": "Google Trends lists “தங்கம்” among trending searches in IN. DinaMani has a related report. Follow the source link for the full account.\nDinaMani headlines its report: “தொடர்ந்து குறையும் தங்கம் விலை! இன்றைய நிலவரம்! (டிச. 22)”.",
+      "summary": "Search interest in தங்கம் is rising in IN."
+    },
+    "bn": {
+      "title": "தங்கம் | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “தங்கம்” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে DinaMani-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nDinaMani-এর প্রতিবেদনের মূল শিরোনাম “தொடர்ந்து குறையும் தங்கம் விலை! இன்றைய நிலவரம்! (டிச. 22)”।",
+      "summary": "ভারত অঞ্চলে தங்கம் নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

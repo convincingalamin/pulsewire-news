@@ -1,0 +1,39 @@
+{
+  "id": "264efeeab74e45bb1fd7",
+  "status": "published",
+  "category": "Bangladesh",
+  "published": "2026-12-23T23:20:00+00:00",
+  "updated": "2026-12-24T01:30:42+00:00",
+  "region": "BD",
+  "trend_topic": "নামাজের সময়সূচি",
+  "sources": [
+    {
+      "title": "জেনে নিন আজকের নামাজের সময়সূচি",
+      "url": "https://banglanews24.com/islam/news/bd/1701576.details",
+      "name": "Banglanews24"
+    },
+    {
+      "title": "আজকের নামাজের সময়সূচি, ২৩ ডিসেম্বর ২০২৬",
+      "url": "https://www.bd-pratidin.com/islam/2026/12/23/1342435",
+      "name": "bd-pratidin.com"
+    },
+    {
+      "title": "নামাজের সময়সূচি মঙ্গলবার, ২২ ডিসেম্বর ২০২৬ - ভিডিও | জাগোনিউজ২৪.কম",
+      "url": "https://www.jagonews24.com/video/national-news/101310",
+      "name": "Jagonews24"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "জেনে নিন আজকের নামাজের সময়সূচি",
+      "body": "Google Trends lists “নামাজের সময়সূচি” among trending searches in BD. Banglanews24 has a related report. Follow the source link for the full account.\nBanglanews24 headlines its report: “জেনে নিন আজকের নামাজের সময়সূচি”.",
+      "summary": "Search interest in নামাজের সময়সূচি is rising in BD."
+    },
+    "bn": {
+      "title": "নামাজের সময়সূচি | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় বাংলাদেশ অঞ্চলে “নামাজের সময়সূচি” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Banglanews24-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBanglanews24-এর প্রতিবেদনের মূল শিরোনাম “জেনে নিন আজকের নামাজের সময়সূচি”।",
+      "summary": "বাংলাদেশ অঞ্চলে নামাজের সময়সূচি নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

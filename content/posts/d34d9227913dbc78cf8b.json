@@ -1,0 +1,39 @@
+{
+  "id": "d34d9227913dbc78cf8b",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-24T01:10:00+00:00",
+  "updated": "2026-12-24T01:30:42+00:00",
+  "region": "IN",
+  "trend_topic": "हिमाचल प्रदेश",
+  "sources": [
+    {
+      "title": "कहीं जमी बर्फ तो कहीं जीरो डिग्री पहुंचा तापमान... हिमाचल में ठंड का कहर",
+      "url": "https://www.aajtak.in/india/himachal-pradesh/story/kullu-extreme-cold-grips-himachal-pradesh-hills-as-rivers-and-natural-water-sources-start-freezing-weather-update-lcly-strc-2728538-2026-12-23",
+      "name": "AajTak"
+    },
+    {
+      "title": "Himachal Weather: हिमाचल में 4 दिन बर्फबारी का ऑरेंज अलर्ट, 10 डिग्री सेल्सियस तक गिरेगा तापमान",
+      "url": "https://www.jagran.com/himachal-pradesh/shimla-himachal-weather-24th-december-aaj-ka-mausam-christmas-snowfall-alert-40478622.html",
+      "name": "Jagran"
+    },
+    {
+      "title": "कल का मौसम, 24 दिसंबर 2026: दिल्ली में बादल बरसेंगे, हिमाचल-उत्तराखंड में कल बर्फबारी का अलर्ट, जानिए यूपी-बिहार का मौसम",
+      "url": "https://www.livemint.com/hindi/trends/tomorrow-weather-rain-alert-in-delhi-snowfall-in-himachal-uttarakhand-24-december-2026-check-weather-for-up-and-bihar-241798037535908.html",
+      "name": "Livemint"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "कहीं जमी बर्फ तो कहीं जीरो डिग्री पहुंचा तापमान... हिमाचल में ठंड का कहर",
+      "body": "Google Trends lists “हिमाचल प्रदेश” among trending searches in IN. AajTak has a related report. Follow the source link for the full account.\nAajTak headlines its report: “कहीं जमी बर्फ तो कहीं जीरो डिग्री पहुंचा तापमान... हिमाचल में ठंड का कहर”.",
+      "summary": "Search interest in हिमाचल प्रदेश is rising in IN."
+    },
+    "bn": {
+      "title": "हिमाचल प्रदेश | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “हिमाचल प्रदेश” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে AajTak-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nAajTak-এর প্রতিবেদনের মূল শিরোনাম “कहीं जमी बर्फ तो कहीं जीरो डिग्री पहुंचा तापमान... हिमाचल में ठंड का कहर”।",
+      "summary": "ভারত অঞ্চলে हिमाचल प्रदेश নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
