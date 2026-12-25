@@ -1,0 +1,39 @@
+{
+  "id": "92fb424080546e9f824a",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-25T18:30:00+00:00",
+  "updated": "2026-12-25T18:45:53+00:00",
+  "region": "US",
+  "trend_topic": "heat vs celtics",
+  "sources": [
+    {
+      "title": "Miami Heat (20-10) at Boston Celtics (22-8) Game #31 12/25/26",
+      "url": "https://sports.yahoo.com/nba/articles/miami-heat-20-10-boston-163000548.html",
+      "name": "Yahoo Sports"
+    },
+    {
+      "title": "12/25 Game Preview: Heat at Celtics",
+      "url": "https://www.nba.com/celtics/news/gamepreview-20261225-miabos",
+      "name": "NBA.com"
+    },
+    {
+      "title": "Miami Heat vs. Boston Celtics Live NBA Updates, Scores and Highlights",
+      "url": "https://bleacherreport.com/liveblogs/25548838-miami-heat-vs-boston-celtics-live-nba-updates-scores-and-highlights",
+      "name": "Bleacher Report"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Miami Heat (20-10) at Boston Celtics (22-8) Game #31 12/25/26",
+      "body": "Google Trends lists “heat vs celtics” among trending searches in US. Yahoo Sports has a related report. Follow the source link for the full account.\nYahoo Sports headlines its report: “Miami Heat (20-10) at Boston Celtics (22-8) Game #31 12/25/26”.",
+      "summary": "Search interest in heat vs celtics is rising in US."
+    },
+    "bn": {
+      "title": "heat vs celtics | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “heat vs celtics” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Yahoo Sports-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nYahoo Sports-এর প্রতিবেদনের মূল শিরোনাম “Miami Heat (20-10) at Boston Celtics (22-8) Game #31 12/25/26”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে heat vs celtics নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
