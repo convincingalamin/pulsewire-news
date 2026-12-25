@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u8bl",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-24T14:41:51+00:00",
+  "updated": "2026-12-25T01:24:31+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bl",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 4.5 earthquake 17 km ENE of San Clemente, Chile",
+      "summary": "USGS reports a magnitude 4.5 earthquake 17 km ENE of San Clemente, Chile. The reported depth is 93.186 km. The event time was 2026-12-24T14:41:51+00:00.",
+      "body": "USGS reports a magnitude 4.5 earthquake 17 km ENE of San Clemente, Chile. The reported depth is 93.186 km. The event time was 2026-12-24T14:41:51+00:00."
+    },
+    "bn": {
+      "title": "17 km ENE of San Clemente, Chile এলাকায় 4.5 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 17 km ENE of San Clemente, Chile এলাকায় 4.5 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 93.186 কিলোমিটার। ঘটনাটির সময় 2026-12-24T14:41:51+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 17 km ENE of San Clemente, Chile এলাকায় 4.5 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 93.186 কিলোমিটার। ঘটনাটির সময় 2026-12-24T14:41:51+00:00।"
+    }
+  }
+}

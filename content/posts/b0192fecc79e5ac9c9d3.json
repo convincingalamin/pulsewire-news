@@ -1,0 +1,39 @@
+{
+  "id": "b0192fecc79e5ac9c9d3",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-25T00:10:00+00:00",
+  "updated": "2026-12-25T01:24:33+00:00",
+  "region": "GB",
+  "trend_topic": "christmas",
+  "sources": [
+    {
+      "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o",
+      "name": "BBC"
+    },
+    {
+      "title": "'Illness doesn't take a holiday': Meet the staff putting patients first on Christmas Day",
+      "url": "https://www.belfastlive.co.uk/news/northern-ireland/illness-doesnt-take-holiday-meet-35099287",
+      "name": "Belfast Live"
+    },
+    {
+      "title": "Meet the Warrington NHS heroes working on Christmas Day",
+      "url": "https://www.warringtonguardian.co.uk/news/26830276.warrington-hospital-staff-working-christmas-day-care-patients/",
+      "name": "Warrington Guardian"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+      "body": "Google Trends lists “christmas” among trending searches in GB. BBC has a related report. Follow the source link for the full account.\nBBC headlines its report: “What it's like to work the Christmas shift - by those on the NHS front line”.",
+      "summary": "Search interest in christmas is rising in GB."
+    },
+    "bn": {
+      "title": "christmas | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “christmas” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBBC-এর প্রতিবেদনের মূল শিরোনাম “What it's like to work the Christmas shift - by those on the NHS front line”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে christmas নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
