@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u8ep",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-25T03:29:13+00:00",
+  "updated": "2026-12-25T10:42:00+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 4.5 earthquake 93 km SSW of Atocha, Bolivia",
+      "summary": "USGS reports a magnitude 4.5 earthquake 93 km SSW of Atocha, Bolivia. The reported depth is 236.364 km. The event time was 2026-12-25T03:29:13+00:00.",
+      "body": "USGS reports a magnitude 4.5 earthquake 93 km SSW of Atocha, Bolivia. The reported depth is 236.364 km. The event time was 2026-12-25T03:29:13+00:00."
+    },
+    "bn": {
+      "title": "93 km SSW of Atocha, Bolivia এলাকায় 4.5 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 93 km SSW of Atocha, Bolivia এলাকায় 4.5 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 236.364 কিলোমিটার। ঘটনাটির সময় 2026-12-25T03:29:13+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 93 km SSW of Atocha, Bolivia এলাকায় 4.5 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 236.364 কিলোমিটার। ঘটনাটির সময় 2026-12-25T03:29:13+00:00।"
+    }
+  }
+}

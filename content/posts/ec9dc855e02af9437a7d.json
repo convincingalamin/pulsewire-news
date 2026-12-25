@@ -1,0 +1,34 @@
+{
+  "id": "ec9dc855e02af9437a7d",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-25T08:40:00+00:00",
+  "updated": "2026-12-25T10:42:01+00:00",
+  "region": "US",
+  "trend_topic": "terremoto",
+  "sources": [
+    {
+      "title": "Terremoto de magnitud 3.9 cerca de Anchor Point (península de Kenai, Alaska)",
+      "url": "https://www.volcanodiscovery.com/es/sismos/noticias/456959/terremoto-de-magnitud-3-9-cerca-de-anchor-point-peninsula-de-kenai-alaska.html",
+      "name": "Volcano Discovery"
+    },
+    {
+      "title": "Terremoto moderado mag. 4.0 - 42 km al oeste de Anchor Point, Borough de Península de Kenai, Alaska, Estados Unidos, Thursday 24 Dec 2026 a las 22:12 (GMT -9)",
+      "url": "https://www.volcanodiscovery.com/es/sismos/informe-sismo/23884189/mag3quake-Dec-25-2026-Southern-Alaska.html",
+      "name": "Volcano Discovery"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Terremoto de magnitud 3.9 cerca de Anchor Point (península de Kenai, Alaska)",
+      "body": "Google Trends lists “terremoto” among trending searches in US. Volcano Discovery has a related report. Follow the source link for the full account.\nVolcano Discovery headlines its report: “Terremoto de magnitud 3.9 cerca de Anchor Point (península de Kenai, Alaska)”.",
+      "summary": "Search interest in terremoto is rising in US."
+    },
+    "bn": {
+      "title": "terremoto | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “terremoto” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Volcano Discovery-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nVolcano Discovery-এর প্রতিবেদনের মূল শিরোনাম “Terremoto de magnitud 3.9 cerca de Anchor Point (península de Kenai, Alaska)”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে terremoto নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

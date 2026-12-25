@@ -1,0 +1,39 @@
+{
+  "id": "1ad546ffe05ff87a4cf2",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-25T09:50:00+00:00",
+  "updated": "2026-12-25T10:42:01+00:00",
+  "region": "US",
+  "trend_topic": "red",
+  "sources": [
+    {
+      "title": "Red Wings trade candidates increasing their value",
+      "url": "https://octopusthrower.com/red-wings-trade-candidates-increasing-their-value-01machjdzj8b",
+      "name": "Octopus Thrower"
+    },
+    {
+      "title": "Michal Postava's Meteoric Rise Could Result In Major Goaltending Changes For The Red Wings",
+      "url": "https://thehockeynews.com/news/latest-news/michal-postavas-meteoric-rise-could-result-in-major-goaltending-changes-for-the-red-wings",
+      "name": "The Hockey News"
+    },
+    {
+      "title": "The Daily: Could Mammoth Want Another Red Wings Goalie? Montembeault Among Trade Rumors",
+      "url": "https://detroithockeynow.com/red-wings-sam-montembeault-nhl-trade-rumors-ottawa-senators-utah-mammoth/",
+      "name": "Detroit Hockey Now"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Red Wings trade candidates increasing their value",
+      "body": "Google Trends lists “red” among trending searches in US. Octopus Thrower has a related report. Follow the source link for the full account.\nOctopus Thrower headlines its report: “Red Wings trade candidates increasing their value”.",
+      "summary": "Search interest in red is rising in US."
+    },
+    "bn": {
+      "title": "red | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “red” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Octopus Thrower-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nOctopus Thrower-এর প্রতিবেদনের মূল শিরোনাম “Red Wings trade candidates increasing their value”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে red নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

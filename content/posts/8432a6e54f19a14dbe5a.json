@@ -1,0 +1,39 @@
+{
+  "id": "8432a6e54f19a14dbe5a",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-25T10:10:00+00:00",
+  "updated": "2026-12-25T10:42:01+00:00",
+  "region": "GB",
+  "trend_topic": "queen camilla",
+  "sources": [
+    {
+      "title": "Queen misses annual Christmas Day service to recover from flu",
+      "url": "https://www.telegraph.co.uk/royal-family/2026/12/25/king-royal-family-christmas-day-church-speech/",
+      "name": "The Telegraph"
+    },
+    {
+      "title": "Queen to miss church service after coming down with flu",
+      "url": "https://www.thetimes.com/uk/royal-family/article/queen-camilla-miss-church-service-flu-vv9gpdcr0",
+      "name": "The Times"
+    },
+    {
+      "title": "Queen Camilla 'recovering from seasonal flu virus'",
+      "url": "https://news.sky.com/video/queen-camilla-recovering-from-seasonal-flu-virus-13627365",
+      "name": "Sky News"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Queen misses annual Christmas Day service to recover from flu",
+      "body": "Google Trends lists “queen camilla” among trending searches in GB. The Telegraph has a related report. Follow the source link for the full account.\nThe Telegraph headlines its report: “Queen misses annual Christmas Day service to recover from flu”.",
+      "summary": "Search interest in queen camilla is rising in GB."
+    },
+    "bn": {
+      "title": "queen camilla | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “queen camilla” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে The Telegraph-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nThe Telegraph-এর প্রতিবেদনের মূল শিরোনাম “Queen misses annual Christmas Day service to recover from flu”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে queen camilla নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
