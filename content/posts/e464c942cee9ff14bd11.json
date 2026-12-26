@@ -1,0 +1,34 @@
+{
+  "id": "e464c942cee9ff14bd11",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-26T09:40:00+00:00",
+  "updated": "2026-12-26T10:10:36+00:00",
+  "region": "US",
+  "trend_topic": "nor easter bomb cyclone",
+  "sources": [
+    {
+      "title": "‘Nasty Nor’easter’ may become a bomb cyclone, delivering a second jolt to Northeast after Christmas storm",
+      "url": "https://www.accuweather.com/en/winter-weather/nasty-noreaster-may-become-a-bomb-cyclone-delivering-a-second-jolt-to-northeast-after-christmas-storm/1980356",
+      "name": "AccuWeather"
+    },
+    {
+      "title": "Potential East Coast bomb cyclone to hit Northeast Monday",
+      "url": "https://weather.com/2026/12/25/sports-recreation/ski/east-coast-bomb-cyclone-winds-flooding-northeast",
+      "name": "The Weather Channel"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "‘Nasty Nor’easter’ may become a bomb cyclone, delivering a second jolt to Northeast after Christmas storm",
+      "body": "Google Trends lists “nor easter bomb cyclone” among trending searches in US. AccuWeather has a related report. Follow the source link for the full account.\nAccuWeather headlines its report: “‘Nasty Nor’easter’ may become a bomb cyclone, delivering a second jolt to Northeast after Christmas storm”.",
+      "summary": "Search interest in nor easter bomb cyclone is rising in US."
+    },
+    "bn": {
+      "title": "nor easter bomb cyclone | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “nor easter bomb cyclone” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে AccuWeather-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nAccuWeather-এর প্রতিবেদনের মূল শিরোনাম “‘Nasty Nor’easter’ may become a bomb cyclone, delivering a second jolt to Northeast after Christmas storm”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে nor easter bomb cyclone নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

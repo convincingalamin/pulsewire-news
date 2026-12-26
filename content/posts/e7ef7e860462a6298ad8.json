@@ -1,0 +1,39 @@
+{
+  "id": "e7ef7e860462a6298ad8",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-26T09:30:00+00:00",
+  "updated": "2026-12-26T10:10:36+00:00",
+  "region": "GB",
+  "trend_topic": "ceasefire ukraine",
+  "sources": [
+    {
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+      "name": "BBC"
+    },
+    {
+      "title": "Russia launched missiles an hour after ceasefire ended, says Kyiv MP",
+      "url": "https://news.sky.com/video/russia-launched-missiles-an-hour-after-ceasefire-ended-says-kyiv-mp-13627455",
+      "name": "Sky News"
+    },
+    {
+      "title": "Russian missiles and drones pummel Ukraine as Christmas truce ends",
+      "url": "https://www.cnn.com/2026/12/25/europe/russia-ukraine-attacks-ceasefire-ends-intl-hnk",
+      "name": "CNN"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "body": "Google Trends lists “ceasefire ukraine” among trending searches in GB. BBC has a related report. Follow the source link for the full account.\nBBC headlines its report: “Russia resumes strikes across Ukraine after ceasefire ends”.",
+      "summary": "Search interest in ceasefire ukraine is rising in GB."
+    },
+    "bn": {
+      "title": "ceasefire ukraine | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “ceasefire ukraine” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBBC-এর প্রতিবেদনের মূল শিরোনাম “Russia resumes strikes across Ukraine after ceasefire ends”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে ceasefire ukraine নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

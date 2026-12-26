@@ -1,0 +1,29 @@
+{
+  "id": "6da809d9e1812821ae37",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-26T07:40:00+00:00",
+  "updated": "2026-12-26T10:10:36+00:00",
+  "region": "US",
+  "trend_topic": "sa vs eng",
+  "sources": [
+    {
+      "title": "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test",
+      "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/ball-by-ball-commentary",
+      "name": "Cricinfo"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test",
+      "body": "Google Trends lists “sa vs eng” among trending searches in US. Cricinfo has a related report. Follow the source link for the full account.\nCricinfo headlines its report: “Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test”.",
+      "summary": "Search interest in sa vs eng is rising in US."
+    },
+    "bn": {
+      "title": "sa vs eng | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “sa vs eng” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Cricinfo-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nCricinfo-এর প্রতিবেদনের মূল শিরোনাম “Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে sa vs eng নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

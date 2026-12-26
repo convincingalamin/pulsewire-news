@@ -1,0 +1,29 @@
+{
+  "id": "655b6c9a26cb42da0878",
+  "status": "published",
+  "category": "Technology",
+  "published": "2026-12-26T09:30:00+00:00",
+  "updated": "2026-12-26T10:10:36+00:00",
+  "region": "IN",
+  "trend_topic": "open ai",
+  "sources": [
+    {
+      "title": "OpenAI CEO Sam Altman urges federal AI regulation, says models surpass humans in key areas",
+      "url": "https://www.telegraphindia.com/business/openai-ceo-sam-altman-urges-federal-ai-regulation-says-models-surpass-humans-in-key-areas/cid/2196086",
+      "name": "Telegraph India"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "OpenAI CEO Sam Altman urges federal AI regulation, says models surpass humans in key areas",
+      "body": "Google Trends lists “open ai” among trending searches in IN. Telegraph India has a related report. Follow the source link for the full account.\nTelegraph India headlines its report: “OpenAI CEO Sam Altman urges federal AI regulation, says models surpass humans in key areas”.",
+      "summary": "Search interest in open ai is rising in IN."
+    },
+    "bn": {
+      "title": "open ai | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “open ai” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Telegraph India-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nTelegraph India-এর প্রতিবেদনের মূল শিরোনাম “OpenAI CEO Sam Altman urges federal AI regulation, says models surpass humans in key areas”।",
+      "summary": "ভারত অঞ্চলে open ai নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

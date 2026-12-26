@@ -1,0 +1,39 @@
+{
+  "id": "09ba22a83d2e7f628037",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-26T09:30:00+00:00",
+  "updated": "2026-12-26T10:10:36+00:00",
+  "region": "GB",
+  "trend_topic": "rightmove",
+  "sources": [
+    {
+      "title": "TV doer-upper is Rightmove’s most-viewed home of 2026",
+      "url": "https://www.thetimes.com/life-style/property-home/article/rightmoves-most-viewed-homes-of-2026-66psvhtj2",
+      "name": "The Times"
+    },
+    {
+      "title": "Lancashire Farmhouse Joins Rightmove Most Viewed Homes of 2026",
+      "url": "https://beritajejaring.co.id/en/lancashire-farmhouse-most-viewed-homes",
+      "name": "BeritaJejaring.co.id"
+    },
+    {
+      "title": "Rightmove’s most viewed homes of 2026",
+      "url": "https://propertyindustryeye.com/rightmoves-most-viewed-homes-of-2026/",
+      "name": "Property Industry Eye"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "TV doer-upper is Rightmove’s most-viewed home of 2026",
+      "body": "Google Trends lists “rightmove” among trending searches in GB. The Times has a related report. Follow the source link for the full account.\nThe Times headlines its report: “TV doer-upper is Rightmove’s most-viewed home of 2026”.",
+      "summary": "Search interest in rightmove is rising in GB."
+    },
+    "bn": {
+      "title": "rightmove | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “rightmove” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে The Times-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nThe Times-এর প্রতিবেদনের মূল শিরোনাম “TV doer-upper is Rightmove’s most-viewed home of 2026”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে rightmove নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

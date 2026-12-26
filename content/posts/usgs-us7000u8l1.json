@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u8l1",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-26T01:53:56+00:00",
+  "updated": "2026-12-26T10:10:35+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 4.6 earthquake 23 km SE of Kushima, Japan",
+      "summary": "USGS reports a magnitude 4.6 earthquake 23 km SE of Kushima, Japan. The reported depth is 48.744 km. The event time was 2026-12-26T01:53:56+00:00.",
+      "body": "USGS reports a magnitude 4.6 earthquake 23 km SE of Kushima, Japan. The reported depth is 48.744 km. The event time was 2026-12-26T01:53:56+00:00."
+    },
+    "bn": {
+      "title": "23 km SE of Kushima, Japan এলাকায় 4.6 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 23 km SE of Kushima, Japan এলাকায় 4.6 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 48.744 কিলোমিটার। ঘটনাটির সময় 2026-12-26T01:53:56+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 23 km SE of Kushima, Japan এলাকায় 4.6 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 48.744 কিলোমিটার। ঘটনাটির সময় 2026-12-26T01:53:56+00:00।"
+    }
+  }
+}

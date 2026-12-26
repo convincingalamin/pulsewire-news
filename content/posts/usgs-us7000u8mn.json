@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u8mn",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-26T08:56:05+00:00",
+  "updated": "2026-12-26T10:10:35+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mn",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 4.6 earthquake 49 km NNE of Chamba, India",
+      "summary": "USGS reports a magnitude 4.6 earthquake 49 km NNE of Chamba, India. The reported depth is 21.843 km. The event time was 2026-12-26T08:56:05+00:00.",
+      "body": "USGS reports a magnitude 4.6 earthquake 49 km NNE of Chamba, India. The reported depth is 21.843 km. The event time was 2026-12-26T08:56:05+00:00."
+    },
+    "bn": {
+      "title": "49 km NNE of Chamba, India এলাকায় 4.6 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 49 km NNE of Chamba, India এলাকায় 4.6 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 21.843 কিলোমিটার। ঘটনাটির সময় 2026-12-26T08:56:05+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 49 km NNE of Chamba, India এলাকায় 4.6 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 21.843 কিলোমিটার। ঘটনাটির সময় 2026-12-26T08:56:05+00:00।"
+    }
+  }
+}
