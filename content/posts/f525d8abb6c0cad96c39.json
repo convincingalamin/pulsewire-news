@@ -1,0 +1,34 @@
+{
+  "id": "f525d8abb6c0cad96c39",
+  "status": "published",
+  "category": "Technology",
+  "published": "2026-12-26T20:40:00+00:00",
+  "updated": "2026-12-26T21:57:13+00:00",
+  "region": "IN",
+  "trend_topic": "banks cyber attacks",
+  "sources": [
+    {
+      "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
+      "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
+      "name": "The Hindu"
+    },
+    {
+      "title": "India's Banks Under Cyberattack: How Hackers Are Targeting Your Money",
+      "url": "https://www.ndtv.com/business-news/indias-banks-under-cyberattack-how-hackers-are-targeting-your-money-12511945",
+      "name": "NDTV"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
+      "body": "Google Trends lists “banks cyber attacks” among trending searches in IN. The Hindu has a related report. Follow the source link for the full account.\nThe Hindu headlines its report: “Banking cyberattacks mount as BoI, CSB Bank report security breaches”.",
+      "summary": "Search interest in banks cyber attacks is rising in IN."
+    },
+    "bn": {
+      "title": "banks cyber attacks | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “banks cyber attacks” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে The Hindu-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nThe Hindu-এর প্রতিবেদনের মূল শিরোনাম “Banking cyberattacks mount as BoI, CSB Bank report security breaches”।",
+      "summary": "ভারত অঞ্চলে banks cyber attacks নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

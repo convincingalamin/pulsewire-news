@@ -1,0 +1,39 @@
+{
+  "id": "dfccb73276177c9788c4",
+  "status": "published",
+  "category": "Bangladesh",
+  "published": "2026-12-26T19:20:00+00:00",
+  "updated": "2026-12-26T21:57:13+00:00",
+  "region": "BD",
+  "trend_topic": "newcastle vs man city",
+  "sources": [
+    {
+      "title": "Newcastle United v Manchester City: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+      "name": "The Guardian"
+    },
+    {
+      "title": "Newcastle vs. Man City LIVE: Premier League updates, score and commentary",
+      "url": "https://www.espn.com/soccer/story/_/id/50885478/newcastle-vs-man-city-live-premier-league-updates-score",
+      "name": "ESPN"
+    },
+    {
+      "title": "Newcastle vs Manchester City live updates: Premier League latest score, goals as hosts chase late leveller",
+      "url": "https://www.nytimes.com/athletic/live-blogs/newcastle-vs-manchester-city-live-updates-premier-league-score-result/5kWohoI6bFIq/",
+      "name": "The New York Times"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Newcastle United v Manchester City: Premier League – live",
+      "body": "Google Trends lists “newcastle vs man city” among trending searches in BD. The Guardian has a related report. Follow the source link for the full account.\nThe Guardian headlines its report: “Newcastle United v Manchester City: Premier League – live”.",
+      "summary": "Search interest in newcastle vs man city is rising in BD."
+    },
+    "bn": {
+      "title": "newcastle vs man city | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় বাংলাদেশ অঞ্চলে “newcastle vs man city” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে The Guardian-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nThe Guardian-এর প্রতিবেদনের মূল শিরোনাম “Newcastle United v Manchester City: Premier League – live”।",
+      "summary": "বাংলাদেশ অঞ্চলে newcastle vs man city নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
