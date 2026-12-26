@@ -1,0 +1,39 @@
+{
+  "id": "5432079ee9de56e9f555",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-26T17:10:00+00:00",
+  "updated": "2026-12-26T17:43:13+00:00",
+  "region": "GB",
+  "trend_topic": "chesterfield f.c. vs northampton town f.c. standings",
+  "sources": [
+    {
+      "title": "Chesterfield v Northampton Town: League Two stats & head-to-head",
+      "url": "https://www.bbc.co.uk/sport/football/live/c8933ypv7nk3t",
+      "name": "BBC"
+    },
+    {
+      "title": "Northampton Town Football Club",
+      "url": "https://www.ntfc.co.uk/news/2026/december/24/stuart-maynard-24-12-26/",
+      "name": "Northampton Town FC"
+    },
+    {
+      "title": "Cobblers warned they are set to face ‘the best team in the league’ in Chesterfield",
+      "url": "https://www.northamptonchron.co.uk/sport/football/cobblers-warned-they-are-set-to-face-the-best-team-in-the-league-in-chesterfield-9518992",
+      "name": "Northampton Chronicle and Echo"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Chesterfield v Northampton Town: League Two stats & head-to-head",
+      "body": "Google Trends lists “chesterfield f.c. vs northampton town f.c. standings” among trending searches in GB. BBC has a related report. Follow the source link for the full account.\nBBC headlines its report: “Chesterfield v Northampton Town: League Two stats & head-to-head”.",
+      "summary": "Search interest in chesterfield f.c. vs northampton town f.c. standings is rising in GB."
+    },
+    "bn": {
+      "title": "chesterfield f.c. vs northampton town f.c. standings | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “chesterfield f.c. vs northampton town f.c. standings” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBBC-এর প্রতিবেদনের মূল শিরোনাম “Chesterfield v Northampton Town: League Two stats & head-to-head”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে chesterfield f.c. vs northampton town f.c. standings নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

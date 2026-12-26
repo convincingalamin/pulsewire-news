@@ -1,0 +1,39 @@
+{
+  "id": "7492f136b5a9c3f3f815",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-26T17:30:00+00:00",
+  "updated": "2026-12-26T17:43:13+00:00",
+  "region": "IN",
+  "trend_topic": "gulmarg weather",
+  "sources": [
+    {
+      "title": "Gondola services in Gulmarg suspended for second day amid snowfall",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/gondola-services-in-gulmarg-suspended-for-second-day-amid-snowfall/article71858493.ece",
+      "name": "The Hindu"
+    },
+    {
+      "title": "Snowfall sparks winter tourism boost; Gulmarg sold out for Christmas & New Year",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/26/snowfall-sparks-winter-tourism-boost-gulmarg-sold-out-for-christmas-new-year",
+      "name": "The New Indian Express"
+    },
+    {
+      "title": "Christmas snowfall draws tourists to Kashmir resorts, Gulmarg sees rush",
+      "url": "https://www.thehindubusinessline.com/news/national/christmas-snowfall-draws-tourists-to-kashmir-resorts-gulmarg-sees-rush/article71856500.ece",
+      "name": "BusinessLine"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Gondola services in Gulmarg suspended for second day amid snowfall",
+      "body": "Google Trends lists “gulmarg weather” among trending searches in IN. The Hindu has a related report. Follow the source link for the full account.\nThe Hindu headlines its report: “Gondola services in Gulmarg suspended for second day amid snowfall”.",
+      "summary": "Search interest in gulmarg weather is rising in IN."
+    },
+    "bn": {
+      "title": "gulmarg weather | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “gulmarg weather” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে The Hindu-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nThe Hindu-এর প্রতিবেদনের মূল শিরোনাম “Gondola services in Gulmarg suspended for second day amid snowfall”।",
+      "summary": "ভারত অঞ্চলে gulmarg weather নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

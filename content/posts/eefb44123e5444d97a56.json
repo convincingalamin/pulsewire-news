@@ -1,0 +1,29 @@
+{
+  "id": "eefb44123e5444d97a56",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-26T17:00:00+00:00",
+  "updated": "2026-12-26T17:43:13+00:00",
+  "region": "GB",
+  "trend_topic": "ospreys vs scarlets",
+  "sources": [
+    {
+      "title": "Ospreys and Scarlets aim to prove who is best in the west",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6lyylrz8112o",
+      "name": "BBC"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Ospreys and Scarlets aim to prove who is best in the west",
+      "body": "Google Trends lists “ospreys vs scarlets” among trending searches in GB. BBC has a related report. Follow the source link for the full account.\nBBC headlines its report: “Ospreys and Scarlets aim to prove who is best in the west”.",
+      "summary": "Search interest in ospreys vs scarlets is rising in GB."
+    },
+    "bn": {
+      "title": "ospreys vs scarlets | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “ospreys vs scarlets” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBBC-এর প্রতিবেদনের মূল শিরোনাম “Ospreys and Scarlets aim to prove who is best in the west”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে ospreys vs scarlets নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
