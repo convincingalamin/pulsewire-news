@@ -1,0 +1,29 @@
+{
+  "id": "41e90e3140857c6b4d34",
+  "status": "published",
+  "category": "Culture",
+  "published": "2026-12-27T12:50:00+00:00",
+  "updated": "2026-12-27T13:27:59+00:00",
+  "region": "US",
+  "trend_topic": "musician",
+  "sources": [
+    {
+      "title": "Rock musician, iconic band’s founding member dies at 74. Here’s the latest",
+      "url": "https://www.pennlive.com/entertainment/2026/12/rock-musician-iconic-bands-founding-member-dies-at-74-heres-the-latest.html",
+      "name": "PennLive.com"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Rock musician, iconic band’s founding member dies at 74. Here’s the latest",
+      "body": "Google Trends lists “musician” among trending searches in US. PennLive.com has a related report. Follow the source link for the full account.\nPennLive.com headlines its report: “Rock musician, iconic band’s founding member dies at 74. Here’s the latest”.",
+      "summary": "Search interest in musician is rising in US."
+    },
+    "bn": {
+      "title": "musician | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “musician” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে PennLive.com-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nPennLive.com-এর প্রতিবেদনের মূল শিরোনাম “Rock musician, iconic band’s founding member dies at 74. Here’s the latest”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে musician নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

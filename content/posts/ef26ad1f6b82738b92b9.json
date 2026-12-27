@@ -1,0 +1,34 @@
+{
+  "id": "ef26ad1f6b82738b92b9",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-27T12:50:00+00:00",
+  "updated": "2026-12-27T13:27:59+00:00",
+  "region": "GB",
+  "trend_topic": "winter storm warning",
+  "sources": [
+    {
+      "title": "Winter Storm Warnings: Up to 15 Inches of Snow and 60 MPH Gusts Into Monday",
+      "url": "https://www.autoblog.com/news/winter-storm-warnings-up-to-15-inches-of-snow-and-60-mph-gusts-into-monday",
+      "name": "Autoblog"
+    },
+    {
+      "title": "Winter weather expected Sunday night and Monday morning",
+      "url": "https://wset.com/weather/weather-extra/winter-weather-expected-sunday-night-and-monday-morning-december-2026",
+      "name": "WSET"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Winter Storm Warnings: Up to 15 Inches of Snow and 60 MPH Gusts Into Monday",
+      "body": "Google Trends lists “winter storm warning” among trending searches in GB. Autoblog has a related report. Follow the source link for the full account.\nAutoblog headlines its report: “Winter Storm Warnings: Up to 15 Inches of Snow and 60 MPH Gusts Into Monday”.",
+      "summary": "Search interest in winter storm warning is rising in GB."
+    },
+    "bn": {
+      "title": "winter storm warning | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “winter storm warning” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Autoblog-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nAutoblog-এর প্রতিবেদনের মূল শিরোনাম “Winter Storm Warnings: Up to 15 Inches of Snow and 60 MPH Gusts Into Monday”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে winter storm warning নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

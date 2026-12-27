@@ -1,0 +1,39 @@
+{
+  "id": "720067940dd4f319c17f",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-27T13:10:00+00:00",
+  "updated": "2026-12-27T13:27:59+00:00",
+  "region": "US",
+  "trend_topic": "al jazeera",
+  "sources": [
+    {
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "url": "https://www.bbc.com/news/articles/cqz00rxr929lo",
+      "name": "BBC"
+    },
+    {
+      "title": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+      "url": "https://www.reuters.com/business/media-telecom/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage-2026-12-26/",
+      "name": "Reuters"
+    },
+    {
+      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+      "name": "The New York Times"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "body": "Google Trends lists “al jazeera” among trending searches in US. BBC has a related report. Follow the source link for the full account.\nBBC headlines its report: “Al Jazeera network banned from operating in Pakistan”.",
+      "summary": "Search interest in al jazeera is rising in US."
+    },
+    "bn": {
+      "title": "al jazeera | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “al jazeera” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBBC-এর প্রতিবেদনের মূল শিরোনাম “Al Jazeera network banned from operating in Pakistan”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে al jazeera নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
