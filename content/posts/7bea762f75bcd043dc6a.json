@@ -1,0 +1,29 @@
+{
+  "id": "7bea762f75bcd043dc6a",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-27T18:40:00+00:00",
+  "updated": "2026-12-27T19:50:46+00:00",
+  "region": "IN",
+  "trend_topic": "premier league stats",
+  "sources": [
+    {
+      "title": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
+      "url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
+      "name": "BBC"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
+      "body": "Google Trends lists “premier league stats” among trending searches in IN. BBC has a related report. Follow the source link for the full account.\nBBC headlines its report: “Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford”.",
+      "summary": "Search interest in premier league stats is rising in IN."
+    },
+    "bn": {
+      "title": "premier league stats | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “premier league stats” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBBC-এর প্রতিবেদনের মূল শিরোনাম “Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford”।",
+      "summary": "ভারত অঞ্চলে premier league stats নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

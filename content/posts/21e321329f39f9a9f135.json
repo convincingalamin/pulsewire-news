@@ -1,0 +1,39 @@
+{
+  "id": "21e321329f39f9a9f135",
+  "status": "published",
+  "category": "Bangladesh",
+  "published": "2026-12-27T18:50:00+00:00",
+  "updated": "2026-12-27T19:50:46+00:00",
+  "region": "BD",
+  "trend_topic": "maldives",
+  "sources": [
+    {
+      "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism",
+      "url": "https://www.reuters.com/world/asia-pacific/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism-2026-12-26/",
+      "name": "Reuters"
+    },
+    {
+      "title": "US backlash: Maldives reverses Christmas ban",
+      "url": "https://www.thedailystar.net/news/world/news/us-backlash-maldives-reverses-christmas-ban-4371246",
+      "name": "The Daily Star"
+    },
+    {
+      "title": "Maldives Backtracks On Christmas Ban After Global Backlash, Says Order Was Issued Without Approval",
+      "url": "https://swarajyamag.com/world/maldives-backtracks-on-christmas-ban-after-global-backlash-says-order-was-issued-without-approval",
+      "name": "Swarajya"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism",
+      "body": "Google Trends lists “maldives” among trending searches in BD. Reuters has a related report. Follow the source link for the full account.\nReuters headlines its report: “Maldives reassures tourists over Christmas celebrations after ban drew criticism”.",
+      "summary": "Search interest in maldives is rising in BD."
+    },
+    "bn": {
+      "title": "maldives | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় বাংলাদেশ অঞ্চলে “maldives” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Reuters-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nReuters-এর প্রতিবেদনের মূল শিরোনাম “Maldives reassures tourists over Christmas celebrations after ban drew criticism”।",
+      "summary": "বাংলাদেশ অঞ্চলে maldives নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

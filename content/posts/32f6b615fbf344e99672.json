@@ -1,0 +1,39 @@
+{
+  "id": "32f6b615fbf344e99672",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-27T19:30:00+00:00",
+  "updated": "2026-12-27T19:50:46+00:00",
+  "region": "GB",
+  "trend_topic": "munster vs leinster",
+  "sources": [
+    {
+      "title": "Live: United Rugby Championship: Munster v Leinster updates",
+      "url": "https://www.rte.ie/sport/rugby/2026/1227/1604101-united-rugby-championship-munster-v-leinster-updates/",
+      "name": "RTE.ie"
+    },
+    {
+      "title": "Team News | Munster Side To Face Leinster",
+      "url": "https://www.munsterrugby.ie/news/team-news-munster-side-face-leinster",
+      "name": "Munster Rugby"
+    },
+    {
+      "title": "Munster vs Leinster rugby union predictions, team news, betting tips and odds",
+      "url": "https://www.racingpost.com/sport/rugby-union-tips/munster-vs-leinster-rugby-union-predictions-aXESS0Q4AmSe/",
+      "name": "Racing Post"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Live: United Rugby Championship: Munster v Leinster updates",
+      "body": "Google Trends lists “munster vs leinster” among trending searches in GB. RTE.ie has a related report. Follow the source link for the full account.\nRTE.ie headlines its report: “Live: United Rugby Championship: Munster v Leinster updates”.",
+      "summary": "Search interest in munster vs leinster is rising in GB."
+    },
+    "bn": {
+      "title": "munster vs leinster | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “munster vs leinster” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে RTE.ie-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nRTE.ie-এর প্রতিবেদনের মূল শিরোনাম “Live: United Rugby Championship: Munster v Leinster updates”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে munster vs leinster নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

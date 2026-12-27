@@ -1,0 +1,34 @@
+{
+  "id": "cd631512e253d4e2008a",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-27T19:20:00+00:00",
+  "updated": "2026-12-27T19:50:46+00:00",
+  "region": "GB",
+  "trend_topic": "olivia wilde",
+  "sources": [
+    {
+      "title": "Interview: Olivia Wilde – The Invite",
+      "url": "https://www.imdb.com/news/ni66166670/?ref_=ttnw_art_perm",
+      "name": "IMDb"
+    },
+    {
+      "title": "How Olivia Wilde Staged Her Comeback Year",
+      "url": "https://www.vulture.com/article/olivia-wilde-comeback-year-invite-behemoth.html",
+      "name": "Vulture"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Interview: Olivia Wilde – The Invite",
+      "body": "Google Trends lists “olivia wilde” among trending searches in GB. IMDb has a related report. Follow the source link for the full account.\nIMDb headlines its report: “Interview: Olivia Wilde – The Invite”.",
+      "summary": "Search interest in olivia wilde is rising in GB."
+    },
+    "bn": {
+      "title": "olivia wilde | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “olivia wilde” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে IMDb-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nIMDb-এর প্রতিবেদনের মূল শিরোনাম “Interview: Olivia Wilde – The Invite”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে olivia wilde নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
