@@ -1,0 +1,39 @@
+{
+  "id": "1c9f2a14f517a3120d3f",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-27T05:30:00+00:00",
+  "updated": "2026-12-27T05:53:18+00:00",
+  "region": "IN",
+  "trend_topic": "बस",
+  "sources": [
+    {
+      "title": "बिहार में हर 6 महीने में होगी बस ड्राइवरों की आंखों की जांच, सालाना मेडिकल चेकअप भी होगा",
+      "url": "https://www.jagran.com/bihar/patna-city-bus-drivers-eye-checks-every-6-months-annual-medical-in-bihar-40482634.html",
+      "name": "Jagran"
+    },
+    {
+      "title": "साल में दो बार होगी बस ड्राइवर्स के आंखों की जांच, स्वास्थ्य जांच भी होगी",
+      "url": "https://www.patnanow.com/bus-stand-inspection/",
+      "name": "Patna Now"
+    },
+    {
+      "title": "जयपुर में भीषण सड़क हादसा, बस और कार की टक्कर के बाद आग लगने से 3 लोग जिंदा जले",
+      "url": "https://www.aajtak.in/india/news/video/three-burnt-alive-after-bus-collides-with-car-in-jaipur-road-accident-ytvd-2731460-2026-12-26",
+      "name": "AajTak"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "बिहार में हर 6 महीने में होगी बस ड्राइवरों की आंखों की जांच, सालाना मेडिकल चेकअप भी होगा",
+      "body": "Google Trends lists “बस” among trending searches in IN. Jagran has a related report. Follow the source link for the full account.\nJagran headlines its report: “बिहार में हर 6 महीने में होगी बस ड्राइवरों की आंखों की जांच, सालाना मेडिकल चेकअप भी होगा”.",
+      "summary": "Search interest in बस is rising in IN."
+    },
+    "bn": {
+      "title": "बस | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “बस” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Jagran-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nJagran-এর প্রতিবেদনের মূল শিরোনাম “बिहार में हर 6 महीने में होगी बस ड्राइवरों की आंखों की जांच, सालाना मेडिकल चेकअप भी होगा”।",
+      "summary": "ভারত অঞ্চলে बस নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

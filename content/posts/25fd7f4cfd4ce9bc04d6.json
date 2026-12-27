@@ -1,0 +1,39 @@
+{
+  "id": "25fd7f4cfd4ce9bc04d6",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-27T05:40:00+00:00",
+  "updated": "2026-12-27T05:53:18+00:00",
+  "region": "US",
+  "trend_topic": "will smith",
+  "sources": [
+    {
+      "title": "Nearly 30 Years Later, Will Smith’s Beloved Sci-Fi Franchise Is Coming to Netflix",
+      "url": "https://www.yahoo.com/entertainment/movies/articles/nearly-30-years-later-smith-104512172.html",
+      "name": "Yahoo"
+    },
+    {
+      "title": "Nearly 30 Years Later, Will Smith’s Beloved Sci-Fi Franchise Is Coming to Netflix",
+      "url": "https://collider.com/men-in-black-franchise-streaming-update/",
+      "name": "Collider"
+    },
+    {
+      "title": "Will Smith says relationship with Jada Pinkett Smith ‘hasn’t been easy by any stretch of the imagination’",
+      "url": "https://ew.com/will-smith-jada-pinkett-smith-relationship-has-not-been-easy-12393101",
+      "name": "Entertainment Weekly"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Nearly 30 Years Later, Will Smith’s Beloved Sci-Fi Franchise Is Coming to Netflix",
+      "body": "Google Trends lists “will smith” among trending searches in US. Yahoo has a related report. Follow the source link for the full account.\nYahoo headlines its report: “Nearly 30 Years Later, Will Smith’s Beloved Sci-Fi Franchise Is Coming to Netflix”.",
+      "summary": "Search interest in will smith is rising in US."
+    },
+    "bn": {
+      "title": "will smith | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “will smith” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Yahoo-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nYahoo-এর প্রতিবেদনের মূল শিরোনাম “Nearly 30 Years Later, Will Smith’s Beloved Sci-Fi Franchise Is Coming to Netflix”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে will smith নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
