@@ -1,0 +1,39 @@
+{
+  "id": "e547c66fd90af366fad9",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-28T22:00:00+00:00",
+  "updated": "2026-12-28T22:34:59+00:00",
+  "region": "GB",
+  "trend_topic": "parkinson",
+  "sources": [
+    {
+      "title": "IISc discovers enzyme that tags proteins to help clean up toxic clumps in Parkinson’s disease",
+      "url": "https://www.biospectrumindia.com/news/16/29091/iisc-discovers-enzyme-that-tags-proteins-to-help-clean-up-toxic-clumps-in-parkinsons-disease.html",
+      "name": "BioSpectrum India"
+    },
+    {
+      "title": "Animal study ties protein clumps to brain signaling in Parkinson’s",
+      "url": "https://parkinsonsnewstoday.com/news/animal-study-ties-protein-clumps-brain-signaling-parkinsons/",
+      "name": "Parkinson's News Today"
+    },
+    {
+      "title": "IISc Researchers Identify Enzymes That Clear Parkinson’s-Linked Protein Clumps",
+      "url": "https://www.gktoday.in/iisc-researchers-identify-enzymes-that-clear-parkinsons-linked-protein-clumps/",
+      "name": "GK Today"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "IISc discovers enzyme that tags proteins to help clean up toxic clumps in Parkinson’s disease",
+      "body": "Google Trends lists “parkinson” among trending searches in GB. BioSpectrum India has a related report. Follow the source link for the full account.\nBioSpectrum India headlines its report: “IISc discovers enzyme that tags proteins to help clean up toxic clumps in Parkinson’s disease”.",
+      "summary": "Search interest in parkinson is rising in GB."
+    },
+    "bn": {
+      "title": "parkinson | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “parkinson” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BioSpectrum India-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBioSpectrum India-এর প্রতিবেদনের মূল শিরোনাম “IISc discovers enzyme that tags proteins to help clean up toxic clumps in Parkinson’s disease”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে parkinson নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "61b809f2c68ef9327916",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-28T22:10:00+00:00",
+  "updated": "2026-12-28T22:34:59+00:00",
+  "region": "US",
+  "trend_topic": "world juniors",
+  "sources": [
+    {
+      "title": "On Tap: Day 3 of 2027 World Junior Championship",
+      "url": "https://www.nhl.com/news/topic/world-junior-championship/on-tap-world-junior-championship-news-and-notes-december-28-2026",
+      "name": "NHL.com"
+    },
+    {
+      "title": "GAME DAY | Team USA Faces Slovakia in World Juniors Prelim Tilt",
+      "url": "https://teamusa.usahockey.com/news_article/show/1372687",
+      "name": "Team USA Hockey"
+    },
+    {
+      "title": "Red Wings prospect breaks out at World Juniors at expense of another",
+      "url": "https://www.mlive.com/redwings/2026/12/red-wings-prospect-breaks-out-at-world-juniors-at-expense-of-another.html",
+      "name": "MLive.com"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "On Tap: Day 3 of 2027 World Junior Championship",
+      "body": "Google Trends lists “world juniors” among trending searches in US. NHL.com has a related report. Follow the source link for the full account.\nNHL.com headlines its report: “On Tap: Day 3 of 2027 World Junior Championship”.",
+      "summary": "Search interest in world juniors is rising in US."
+    },
+    "bn": {
+      "title": "world juniors | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “world juniors” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে NHL.com-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nNHL.com-এর প্রতিবেদনের মূল শিরোনাম “On Tap: Day 3 of 2027 World Junior Championship”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে world juniors নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
