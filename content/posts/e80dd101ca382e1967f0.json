@@ -1,0 +1,29 @@
+{
+  "id": "e80dd101ca382e1967f0",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-28T10:10:00+00:00",
+  "updated": "2026-12-28T11:42:00+00:00",
+  "region": "US",
+  "trend_topic": "prison",
+  "sources": [
+    {
+      "title": "Elizabeth Holmes dropped by longtime lawyers ahead of bid to leave prison",
+      "url": "https://www.kron4.com/news/bay-area/elizabeth-holmes-dropped-by-longtime-lawyers-ahead-of-bid-to-leave-prison/",
+      "name": "KRON4"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Elizabeth Holmes dropped by longtime lawyers ahead of bid to leave prison",
+      "body": "Google Trends lists “prison” among trending searches in US. KRON4 has a related report. Follow the source link for the full account.\nKRON4 headlines its report: “Elizabeth Holmes dropped by longtime lawyers ahead of bid to leave prison”.",
+      "summary": "Search interest in prison is rising in US."
+    },
+    "bn": {
+      "title": "prison | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “prison” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে KRON4-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nKRON4-এর প্রতিবেদনের মূল শিরোনাম “Elizabeth Holmes dropped by longtime lawyers ahead of bid to leave prison”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে prison নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

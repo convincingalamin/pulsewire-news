@@ -1,0 +1,39 @@
+{
+  "id": "298b99f6a53ccc65d14d",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-28T11:20:00+00:00",
+  "updated": "2026-12-28T11:42:00+00:00",
+  "region": "GB",
+  "trend_topic": "meteor shower",
+  "sources": [
+    {
+      "title": "A Major Meteor Shower Opens 2027: The Night Sky This Week",
+      "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/28/a-major-meteor-shower-opens-2027-the-night-sky-this-week/",
+      "name": "Forbes"
+    },
+    {
+      "title": "Spectacular meteor shower to bring up to 40 shooting stars an hour to Norfolk",
+      "url": "https://www.edp24.co.uk/news/26839522.quadrantid-meteor-shower-light-norfolk-skies-2027/",
+      "name": "EDP24"
+    },
+    {
+      "title": "Sky Diary January 2027 - Quadrantid Meteors, Jupiter, Brilliant Morning Venus and a Returning Comet",
+      "url": "https://www.astronomyedinburgh.org/2026/12/17/sky-diary-january-2027/",
+      "name": "Astronomical Society of Edinburgh"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "A Major Meteor Shower Opens 2027: The Night Sky This Week",
+      "body": "Google Trends lists “meteor shower” among trending searches in GB. Forbes has a related report. Follow the source link for the full account.\nForbes headlines its report: “A Major Meteor Shower Opens 2027: The Night Sky This Week”.",
+      "summary": "Search interest in meteor shower is rising in GB."
+    },
+    "bn": {
+      "title": "meteor shower | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “meteor shower” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Forbes-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nForbes-এর প্রতিবেদনের মূল শিরোনাম “A Major Meteor Shower Opens 2027: The Night Sky This Week”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে meteor shower নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

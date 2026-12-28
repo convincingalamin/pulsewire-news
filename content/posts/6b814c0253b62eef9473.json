@@ -1,0 +1,39 @@
+{
+  "id": "6b814c0253b62eef9473",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-28T11:10:00+00:00",
+  "updated": "2026-12-28T11:42:00+00:00",
+  "region": "US",
+  "trend_topic": "tell me about the latest news on the deadly snowfall and avalanches in kashmir.",
+  "sources": [
+    {
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.com/news/articles/cq788x74yjz2o",
+      "name": "BBC"
+    },
+    {
+      "title": "Extreme snowfall kills at least nine in Kashmir region",
+      "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+      "name": "The Guardian"
+    },
+    {
+      "title": "Kashmir: Srinagar sees heaviest snowfall in decades",
+      "url": "https://www.dw.com/en/kashmir-srinagar-sees-heaviest-snowfall-in-decades/a-80300816",
+      "name": "DW.com"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "body": "Google Trends lists “tell me about the latest news on the deadly snowfall and avalanches in kashmir.” among trending searches in US. BBC has a related report. Follow the source link for the full account.\nBBC headlines its report: “Record Himalayan snow and rain raises threat of avalanches and landslides”.",
+      "summary": "Search interest in tell me about the latest news on the deadly snowfall and avalanches in kashmir. is rising in US."
+    },
+    "bn": {
+      "title": "tell me about the latest news on the deadly snowfall and avalanches in kashmir. | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “tell me about the latest news on the deadly snowfall and avalanches in kashmir.” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBBC-এর প্রতিবেদনের মূল শিরোনাম “Record Himalayan snow and rain raises threat of avalanches and landslides”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে tell me about the latest news on the deadly snowfall and avalanches in kashmir. নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

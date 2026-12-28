@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u8y8",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-28T02:10:39+00:00",
+  "updated": "2026-12-28T11:41:59+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y8",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 4.6 earthquake 24 km WSW of Apongo, Peru",
+      "summary": "USGS reports a magnitude 4.6 earthquake 24 km WSW of Apongo, Peru. The reported depth is 84.579 km. The event time was 2026-12-28T02:10:39+00:00.",
+      "body": "USGS reports a magnitude 4.6 earthquake 24 km WSW of Apongo, Peru. The reported depth is 84.579 km. The event time was 2026-12-28T02:10:39+00:00."
+    },
+    "bn": {
+      "title": "24 km WSW of Apongo, Peru এলাকায় 4.6 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 24 km WSW of Apongo, Peru এলাকায় 4.6 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 84.579 কিলোমিটার। ঘটনাটির সময় 2026-12-28T02:10:39+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 24 km WSW of Apongo, Peru এলাকায় 4.6 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 84.579 কিলোমিটার। ঘটনাটির সময় 2026-12-28T02:10:39+00:00।"
+    }
+  }
+}

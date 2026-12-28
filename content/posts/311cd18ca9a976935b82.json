@@ -1,0 +1,39 @@
+{
+  "id": "311cd18ca9a976935b82",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-28T11:00:00+00:00",
+  "updated": "2026-12-28T11:42:00+00:00",
+  "region": "US",
+  "trend_topic": "power outage near me",
+  "sources": [
+    {
+      "title": "Christmas storm leaves more than 4,000 without power on Cape Cod",
+      "url": "https://www.capecodtimes.com/story/news/local/cape-cod/2026/12/25/electric-power-cape-cod-storm-eversource/93375696007/",
+      "name": "Cape Cod Times"
+    },
+    {
+      "title": "Thousands of Mass. customers without power on Christmas Day after storm",
+      "url": "https://www.masslive.com/news/2026/12/thousands-of-mass-customers-without-power-on-christmas-day-after-storm.html",
+      "name": "MassLive"
+    },
+    {
+      "title": "Licensable video: MOTION GRAPHICS - Winter storms leave more than 200,000 without power across US",
+      "url": "https://www.reutersconnect.com/item/motion-graphics-winter-storms-leave-more-than-200000-without-power-across-us/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIyMjQzNDI0OTIw",
+      "name": "Reuters Connect"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Christmas storm leaves more than 4,000 without power on Cape Cod",
+      "body": "Google Trends lists “power outage near me” among trending searches in US. Cape Cod Times has a related report. Follow the source link for the full account.\nCape Cod Times headlines its report: “Christmas storm leaves more than 4,000 without power on Cape Cod”.",
+      "summary": "Search interest in power outage near me is rising in US."
+    },
+    "bn": {
+      "title": "power outage near me | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “power outage near me” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Cape Cod Times-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nCape Cod Times-এর প্রতিবেদনের মূল শিরোনাম “Christmas storm leaves more than 4,000 without power on Cape Cod”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে power outage near me নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
