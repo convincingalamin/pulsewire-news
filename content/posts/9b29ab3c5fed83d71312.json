@@ -1,0 +1,39 @@
+{
+  "id": "9b29ab3c5fed83d71312",
+  "status": "published",
+  "category": "Bangladesh",
+  "published": "2026-12-27T18:50:00+00:00",
+  "updated": "2026-12-28T01:16:05+00:00",
+  "region": "BD",
+  "trend_topic": "maldives",
+  "sources": [
+    {
+      "title": "US backlash: Maldives reverses Christmas ban",
+      "url": "https://www.thedailystar.net/news/world/news/us-backlash-maldives-reverses-christmas-ban-4371246",
+      "name": "The Daily Star"
+    },
+    {
+      "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism",
+      "url": "https://www.reuters.com/world/asia-pacific/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism-2026-12-26/",
+      "name": "Reuters"
+    },
+    {
+      "title": "Maldives clarifies no change in tourism policy, festive celebrations to continue at resorts",
+      "url": "https://traveltradejournal.com/maldives-clarifies-no-change-in-tourism-policy-festive-celebrations-to-continue-at-resorts/",
+      "name": "Travel Trade Journal"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "US backlash: Maldives reverses Christmas ban",
+      "body": "Google Trends lists “maldives” among trending searches in BD. The Daily Star has a related report. Follow the source link for the full account.\nThe Daily Star headlines its report: “US backlash: Maldives reverses Christmas ban”.",
+      "summary": "Search interest in maldives is rising in BD."
+    },
+    "bn": {
+      "title": "maldives | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় বাংলাদেশ অঞ্চলে “maldives” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে The Daily Star-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nThe Daily Star-এর প্রতিবেদনের মূল শিরোনাম “US backlash: Maldives reverses Christmas ban”।",
+      "summary": "বাংলাদেশ অঞ্চলে maldives নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

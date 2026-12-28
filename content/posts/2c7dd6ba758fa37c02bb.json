@@ -1,0 +1,29 @@
+{
+  "id": "2c7dd6ba758fa37c02bb",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-28T01:00:00+00:00",
+  "updated": "2026-12-28T01:16:05+00:00",
+  "region": "IN",
+  "trend_topic": "मौसम",
+  "sources": [
+    {
+      "title": "दिल्ली- NCR में बारिश, यूपी-बिहार में कोहरा, जानें अपने शहर का मौसम",
+      "url": "https://www.aajtak.in/india/news/story/delhi-ncr-north-india-weather-rain-hailstorm-snowfall-dense-fog-alert-ntc-apdy-dskc-2732045-2026-12-27",
+      "name": "AajTak"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "दिल्ली- NCR में बारिश, यूपी-बिहार में कोहरा, जानें अपने शहर का मौसम",
+      "body": "Google Trends lists “मौसम” among trending searches in IN. AajTak has a related report. Follow the source link for the full account.\nAajTak headlines its report: “दिल्ली- NCR में बारिश, यूपी-बिहार में कोहरा, जानें अपने शहर का मौसम”.",
+      "summary": "Search interest in मौसम is rising in IN."
+    },
+    "bn": {
+      "title": "मौसम | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “मौसम” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে AajTak-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nAajTak-এর প্রতিবেদনের মূল শিরোনাম “दिल्ली- NCR में बारिश, यूपी-बिहार में कोहरा, जानें अपने शहर का मौसम”।",
+      "summary": "ভারত অঞ্চলে मौसम নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

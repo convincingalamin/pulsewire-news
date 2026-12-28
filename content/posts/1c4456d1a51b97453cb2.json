@@ -1,0 +1,29 @@
+{
+  "id": "1c4456d1a51b97453cb2",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-28T00:50:00+00:00",
+  "updated": "2026-12-28T01:16:05+00:00",
+  "region": "GB",
+  "trend_topic": "kick",
+  "sources": [
+    {
+      "title": "Welsh rugby derby called off 10 minutes before kick-off as clubs issue statements",
+      "url": "https://www.walesonline.co.uk/sport/rugby/rugby-news/welsh-rugby-derby-called-10-35109221",
+      "name": "Wales Online"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Welsh rugby derby called off 10 minutes before kick-off as clubs issue statements",
+      "body": "Google Trends lists “kick” among trending searches in GB. Wales Online has a related report. Follow the source link for the full account.\nWales Online headlines its report: “Welsh rugby derby called off 10 minutes before kick-off as clubs issue statements”.",
+      "summary": "Search interest in kick is rising in GB."
+    },
+    "bn": {
+      "title": "kick | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “kick” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Wales Online-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nWales Online-এর প্রতিবেদনের মূল শিরোনাম “Welsh rugby derby called off 10 minutes before kick-off as clubs issue statements”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে kick নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
