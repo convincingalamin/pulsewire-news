@@ -1,0 +1,34 @@
+{
+  "id": "0497b34e40cc16adbc67",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-29T16:30:00+00:00",
+  "updated": "2026-12-29T17:20:39+00:00",
+  "region": "US",
+  "trend_topic": "blizzard warnings heavy snow gusts",
+  "sources": [
+    {
+      "title": "Sierra storm could bring 'largest snowfall forecasts of the 21st century'",
+      "url": "https://www.sfgate.com/weather/article/sierra-snowstorm-new-year-22600291.php",
+      "name": "SFGATE"
+    },
+    {
+      "title": "Winter Storm Watches: Up to 11 Feet of Snow and 100 MPH Gusts Starting Tuesday",
+      "url": "https://www.autoblog.com/news/winter-storm-watches-up-to-11-feet-of-snow-and-100-mph-gusts-starting-tuesday",
+      "name": "Autoblog"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Sierra storm could bring 'largest snowfall forecasts of the 21st century'",
+      "body": "Google Trends lists “blizzard warnings heavy snow gusts” among trending searches in US. SFGATE has a related report. Follow the source link for the full account.\nSFGATE headlines its report: “Sierra storm could bring 'largest snowfall forecasts of the 21st century'”.",
+      "summary": "Search interest in blizzard warnings heavy snow gusts is rising in US."
+    },
+    "bn": {
+      "title": "blizzard warnings heavy snow gusts | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “blizzard warnings heavy snow gusts” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে SFGATE-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nSFGATE-এর প্রতিবেদনের মূল শিরোনাম “Sierra storm could bring 'largest snowfall forecasts of the 21st century'”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে blizzard warnings heavy snow gusts নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

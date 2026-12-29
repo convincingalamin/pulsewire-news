@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u96g",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-29T08:50:21+00:00",
+  "updated": "2026-12-29T17:20:38+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96g",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 4.6 earthquake 6 km NNW of Cepitá, Colombia",
+      "summary": "USGS reports a magnitude 4.6 earthquake 6 km NNW of Cepitá, Colombia. The reported depth is 142.952 km. The event time was 2026-12-29T08:50:21+00:00.",
+      "body": "USGS reports a magnitude 4.6 earthquake 6 km NNW of Cepitá, Colombia. The reported depth is 142.952 km. The event time was 2026-12-29T08:50:21+00:00."
+    },
+    "bn": {
+      "title": "6 km NNW of Cepitá, Colombia এলাকায় 4.6 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 6 km NNW of Cepitá, Colombia এলাকায় 4.6 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 142.952 কিলোমিটার। ঘটনাটির সময় 2026-12-29T08:50:21+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 6 km NNW of Cepitá, Colombia এলাকায় 4.6 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 142.952 কিলোমিটার। ঘটনাটির সময় 2026-12-29T08:50:21+00:00।"
+    }
+  }
+}
