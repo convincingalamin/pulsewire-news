@@ -1,0 +1,34 @@
+{
+  "id": "11c0548a7679d71d825e",
+  "status": "published",
+  "category": "Bangladesh",
+  "published": "2026-12-29T05:40:00+00:00",
+  "updated": "2026-12-29T07:16:49+00:00",
+  "region": "BD",
+  "trend_topic": "11",
+  "sources": [
+    {
+      "title": "11 jolly ways to spend it in January",
+      "url": "https://www.ft.com/content/187ad699-4f37-43ce-b040-dabdf8b261c0",
+      "name": "Financial Times"
+    },
+    {
+      "title": "Jacksonville District 11 Councilman Raul Arias won’t seek re-election",
+      "url": "https://www.news4jax.com/news/local/2026/12/29/jacksonville-district-11-councilman-raul-arias-wont-seek-re-election/",
+      "name": "News4JAX"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "11 jolly ways to spend it in January",
+      "body": "Google Trends lists “11” among trending searches in BD. Financial Times has a related report. Follow the source link for the full account.\nFinancial Times headlines its report: “11 jolly ways to spend it in January”.",
+      "summary": "Search interest in 11 is rising in BD."
+    },
+    "bn": {
+      "title": "11 | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় বাংলাদেশ অঞ্চলে “11” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Financial Times-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nFinancial Times-এর প্রতিবেদনের মূল শিরোনাম “11 jolly ways to spend it in January”।",
+      "summary": "বাংলাদেশ অঞ্চলে 11 নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ccb3d5c6a192959554bd",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-29T06:20:00+00:00",
+  "updated": "2026-12-29T07:16:49+00:00",
+  "region": "US",
+  "trend_topic": "weather san diego",
+  "sources": [
+    {
+      "title": "El Niño Could Bring Heavy Rain, Flooding to San Diego County",
+      "url": "https://www.countynewscenter.com/el-nino-could-bring-heavy-rain-flooding-to-san-diego-county/",
+      "name": "San Diego County News Center"
+    },
+    {
+      "title": "Storm brings rain to San Diego County week of New Year's Eve",
+      "url": "https://www.nbcsandiego.com/news/local/rain-high-surf-expected-this-week-in-san-diego-county/4118648/",
+      "name": "NBC 7 San Diego"
+    },
+    {
+      "title": "NWS San Diego & City's Office of Emergency Services discuss the impact of upcoming weather systems",
+      "url": "https://www.10news.com/news/local-news/nws-san-diego-citys-office-of-emergency-services-discuss-the-impact-of-upcoming-weather-systems",
+      "name": "10News.com"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "El Niño Could Bring Heavy Rain, Flooding to San Diego County",
+      "body": "Google Trends lists “weather san diego” among trending searches in US. San Diego County News Center has a related report. Follow the source link for the full account.\nSan Diego County News Center headlines its report: “El Niño Could Bring Heavy Rain, Flooding to San Diego County”.",
+      "summary": "Search interest in weather san diego is rising in US."
+    },
+    "bn": {
+      "title": "weather san diego | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “weather san diego” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে San Diego County News Center-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nSan Diego County News Center-এর প্রতিবেদনের মূল শিরোনাম “El Niño Could Bring Heavy Rain, Flooding to San Diego County”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে weather san diego নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

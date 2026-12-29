@@ -1,0 +1,39 @@
+{
+  "id": "f20d07f85713409eaafd",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-29T06:50:00+00:00",
+  "updated": "2026-12-29T07:16:49+00:00",
+  "region": "IN",
+  "trend_topic": "కుక్క",
+  "sources": [
+    {
+      "title": "Kurnool: నెలరోజుల శిశువును లాక్కెళ్లిన కుక్కలు",
+      "url": "https://www.eenadu.net/telugu-news/crime/dogs-dragged-away-a-one-month-old-infant/0399/126236980",
+      "name": "Eenadu"
+    },
+    {
+      "title": "కర్నూలు బస్టాండ్‌లో విషాదం.. పసికందును లాక్కెళ్లిన కుక్కలు",
+      "url": "https://janamsakshi.org/dogs-take-away-newborn-baby-at-kurnool-bus-stand",
+      "name": "JANAM SAKSHI"
+    },
+    {
+      "title": "కర్నూలులో నెల రోజుల పసికందును లాక్కెళ్లిన వీధికుక్కలు",
+      "url": "https://telugu.getlokalapp.com/telangana-news/stray-dogs-snatch-month-old-baby-in-kurnool-17585322",
+      "name": "Lokal Telugu"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Kurnool: నెలరోజుల శిశువును లాక్కెళ్లిన కుక్కలు",
+      "body": "Google Trends lists “కుక్క” among trending searches in IN. Eenadu has a related report. Follow the source link for the full account.\nEenadu headlines its report: “Kurnool: నెలరోజుల శిశువును లాక్కెళ్లిన కుక్కలు”.",
+      "summary": "Search interest in కుక్క is rising in IN."
+    },
+    "bn": {
+      "title": "కుక్క | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “కుక్క” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Eenadu-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nEenadu-এর প্রতিবেদনের মূল শিরোনাম “Kurnool: నెలరోజుల శిశువును లాక్కెళ్లిన కుక్కలు”।",
+      "summary": "ভারত অঞ্চলে కుక్క নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
