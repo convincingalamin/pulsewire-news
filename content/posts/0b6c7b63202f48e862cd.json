@@ -1,0 +1,29 @@
+{
+  "id": "0b6c7b63202f48e862cd",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-29T23:10:00+00:00",
+  "updated": "2026-12-29T23:44:01+00:00",
+  "region": "GB",
+  "trend_topic": "match of the day",
+  "sources": [
+    {
+      "title": "Matchday Guide: Leeds United (H)",
+      "url": "https://www.wearehullcity.co.uk/news/2026/december/28/matchday-guide-leeds-united-h/",
+      "name": "www.wearehullcity.co.uk"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Matchday Guide: Leeds United (H)",
+      "body": "Google Trends lists “match of the day” among trending searches in GB. www.wearehullcity.co.uk has a related report. Follow the source link for the full account.\nwww.wearehullcity.co.uk headlines its report: “Matchday Guide: Leeds United (H)”.",
+      "summary": "Search interest in match of the day is rising in GB."
+    },
+    "bn": {
+      "title": "match of the day | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “match of the day” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে www.wearehullcity.co.uk-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nwww.wearehullcity.co.uk-এর প্রতিবেদনের মূল শিরোনাম “Matchday Guide: Leeds United (H)”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে match of the day নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

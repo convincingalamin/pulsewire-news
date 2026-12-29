@@ -1,0 +1,39 @@
+{
+  "id": "6301ce63ed0974d1bd76",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-29T23:30:00+00:00",
+  "updated": "2026-12-29T23:44:01+00:00",
+  "region": "US",
+  "trend_topic": "fireworks",
+  "sources": [
+    {
+      "title": "Fireworks safety: What’s legal in Bexar County this New Year’s Eve",
+      "url": "https://www.ksat.com/news/local/2026/12/28/fireworks-safety-whats-legal-in-bexar-county-this-new-years-eve/",
+      "name": "KSAT"
+    },
+    {
+      "title": "Lighting fireworks this New Year’s Eve? Here’s where they’re illegal in the Houston area",
+      "url": "https://www.click2houston.com/news/local/2026/12/28/lighting-fireworks-this-new-years-eve-heres-where-theyre-illegal-in-the-houston-area/",
+      "name": "Click2Houston"
+    },
+    {
+      "title": "Where can you legally shoot off fireworks in D-FW? What to know ahead of New Year’s Eve",
+      "url": "https://www.yahoo.com/news/articles/where-legally-shoot-off-fireworks-181148904.html",
+      "name": "Yahoo"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Fireworks safety: What’s legal in Bexar County this New Year’s Eve",
+      "body": "Google Trends lists “fireworks” among trending searches in US. KSAT has a related report. Follow the source link for the full account.\nKSAT headlines its report: “Fireworks safety: What’s legal in Bexar County this New Year’s Eve”.",
+      "summary": "Search interest in fireworks is rising in US."
+    },
+    "bn": {
+      "title": "fireworks | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “fireworks” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে KSAT-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nKSAT-এর প্রতিবেদনের মূল শিরোনাম “Fireworks safety: What’s legal in Bexar County this New Year’s Eve”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে fireworks নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

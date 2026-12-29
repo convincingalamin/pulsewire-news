@@ -1,0 +1,39 @@
+{
+  "id": "3e2eaa000b05c6dbe1bc",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-29T21:20:00+00:00",
+  "updated": "2026-12-29T23:44:01+00:00",
+  "region": "IN",
+  "trend_topic": "southampton vs west ham",
+  "sources": [
+    {
+      "title": "Southampton vs West Ham United: Championship stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/c6399nenzn13t",
+      "name": "BBC"
+    },
+    {
+      "title": "Watch Southampton vs West Ham United live today: Who is broadcasting the match on TV and via live stream?",
+      "url": "https://www.goal.com/en-in/news/live-stream-online-tv-where-to-watch-southampton-v-west-ham-united/blt23e6c9b623b36682",
+      "name": "Goal.com"
+    },
+    {
+      "title": "Southampton 0-3 West Ham: Tomas Soucek scores twice in Hammers win",
+      "url": "https://www.skysports.com/football/news/13621983/southampton-vs-west-ham-tomas-soucek-scores-twice-in-hammers-win",
+      "name": "Sky Sports"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Southampton vs West Ham United: Championship stats & head-to-head",
+      "body": "Google Trends lists “southampton vs west ham” among trending searches in IN. BBC has a related report. Follow the source link for the full account.\nBBC headlines its report: “Southampton vs West Ham United: Championship stats & head-to-head”.",
+      "summary": "Search interest in southampton vs west ham is rising in IN."
+    },
+    "bn": {
+      "title": "southampton vs west ham | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “southampton vs west ham” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBBC-এর প্রতিবেদনের মূল শিরোনাম “Southampton vs West Ham United: Championship stats & head-to-head”।",
+      "summary": "ভারত অঞ্চলে southampton vs west ham নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

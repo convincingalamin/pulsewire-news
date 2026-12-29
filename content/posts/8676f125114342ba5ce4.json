@@ -1,0 +1,39 @@
+{
+  "id": "8676f125114342ba5ce4",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-29T23:10:00+00:00",
+  "updated": "2026-12-29T23:44:01+00:00",
+  "region": "GB",
+  "trend_topic": "darts rankings",
+  "sources": [
+    {
+      "title": "Chisnall blames Emmerdale for horror form as he vows to treat darts like a job",
+      "url": "https://www.thesun.co.uk/sport/41543819/dave-chisnall-blames-emmerdale-darts-slump-world-championship/",
+      "name": "The Sun"
+    },
+    {
+      "title": "World Darts Championship: Luke Littler reaches fourth round after Beau Greaves' historic win and Martin Schindler's nine-darter",
+      "url": "https://www.skysports.com/darts/news/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter",
+      "name": "Sky Sports"
+    },
+    {
+      "title": "Martin Schindler hits first World Darts Championship nine-darter for two years",
+      "url": "https://www.espn.co.uk/darts/story/_/id/50893639/martin-schindler-nine-darter-world-darts-championship",
+      "name": "ESPN"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Chisnall blames Emmerdale for horror form as he vows to treat darts like a job",
+      "body": "Google Trends lists “darts rankings” among trending searches in GB. The Sun has a related report. Follow the source link for the full account.\nThe Sun headlines its report: “Chisnall blames Emmerdale for horror form as he vows to treat darts like a job”.",
+      "summary": "Search interest in darts rankings is rising in GB."
+    },
+    "bn": {
+      "title": "darts rankings | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “darts rankings” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে The Sun-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nThe Sun-এর প্রতিবেদনের মূল শিরোনাম “Chisnall blames Emmerdale for horror form as he vows to treat darts like a job”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে darts rankings নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

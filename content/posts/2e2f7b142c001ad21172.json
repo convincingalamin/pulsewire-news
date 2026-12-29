@@ -1,0 +1,29 @@
+{
+  "id": "2e2f7b142c001ad21172",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-29T21:50:00+00:00",
+  "updated": "2026-12-29T23:44:01+00:00",
+  "region": "IN",
+  "trend_topic": "premier league standings",
+  "sources": [
+    {
+      "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+      "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+      "name": "The Guardian"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+      "body": "Google Trends lists “premier league standings” among trending searches in IN. The Guardian has a related report. Follow the source link for the full account.\nThe Guardian headlines its report: “Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table”.",
+      "summary": "Search interest in premier league standings is rising in IN."
+    },
+    "bn": {
+      "title": "premier league standings | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “premier league standings” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে The Guardian-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nThe Guardian-এর প্রতিবেদনের মূল শিরোনাম “Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table”।",
+      "summary": "ভারত অঞ্চলে premier league standings নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
