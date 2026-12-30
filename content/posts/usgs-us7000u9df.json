@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u9df",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-30T15:26:58+00:00",
+  "updated": "2026-12-30T17:04:48+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9df",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 4.6 earthquake 28 km S of Palaióchora, Greece",
+      "summary": "USGS reports a magnitude 4.6 earthquake 28 km S of Palaióchora, Greece. The reported depth is 52.553 km. The event time was 2026-12-30T15:26:58+00:00.",
+      "body": "USGS reports a magnitude 4.6 earthquake 28 km S of Palaióchora, Greece. The reported depth is 52.553 km. The event time was 2026-12-30T15:26:58+00:00."
+    },
+    "bn": {
+      "title": "28 km S of Palaióchora, Greece এলাকায় 4.6 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 28 km S of Palaióchora, Greece এলাকায় 4.6 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 52.553 কিলোমিটার। ঘটনাটির সময় 2026-12-30T15:26:58+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 28 km S of Palaióchora, Greece এলাকায় 4.6 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 52.553 কিলোমিটার। ঘটনাটির সময় 2026-12-30T15:26:58+00:00।"
+    }
+  }
+}

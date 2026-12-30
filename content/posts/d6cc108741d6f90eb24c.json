@@ -1,0 +1,34 @@
+{
+  "id": "d6cc108741d6f90eb24c",
+  "status": "published",
+  "category": "Bangladesh",
+  "published": "2026-12-30T16:40:00+00:00",
+  "updated": "2026-12-30T17:04:49+00:00",
+  "region": "BD",
+  "trend_topic": "পুলিশ সুপার",
+  "sources": [
+    {
+      "title": "প্রত্যাহারের পর যশোরের সেই পুলিশ সুপার এবার সাময়িক বরখাস্ত",
+      "url": "https://www.bbc.com/bengali/live/c6x22gwen2vjt",
+      "name": "BBC"
+    },
+    {
+      "title": "‘৪ ঘণ্টা ফোন ধরেননি যশোরের এসপি’, পুলিশ সদর দপ্তরের রুদ্ধদ্বার বৈঠকে আলোচনা",
+      "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994841",
+      "name": "দ্য ডেইলি স্টার বাংলা"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "প্রত্যাহারের পর যশোরের সেই পুলিশ সুপার এবার সাময়িক বরখাস্ত",
+      "body": "Google Trends lists “পুলিশ সুপার” among trending searches in BD. BBC has a related report. Follow the source link for the full account.\nBBC headlines its report: “প্রত্যাহারের পর যশোরের সেই পুলিশ সুপার এবার সাময়িক বরখাস্ত”.",
+      "summary": "Search interest in পুলিশ সুপার is rising in BD."
+    },
+    "bn": {
+      "title": "পুলিশ সুপার | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় বাংলাদেশ অঞ্চলে “পুলিশ সুপার” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBBC-এর প্রতিবেদনের মূল শিরোনাম “প্রত্যাহারের পর যশোরের সেই পুলিশ সুপার এবার সাময়িক বরখাস্ত”।",
+      "summary": "বাংলাদেশ অঞ্চলে পুলিশ সুপার নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

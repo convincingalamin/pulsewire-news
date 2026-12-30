@@ -1,0 +1,39 @@
+{
+  "id": "0efe35830af19e272545",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-30T16:20:00+00:00",
+  "updated": "2026-12-30T17:04:49+00:00",
+  "region": "GB",
+  "trend_topic": "fireworks",
+  "sources": [
+    {
+      "title": "A quieter countdown: Why Europe is ditching fireworks in 2027",
+      "url": "https://www.euronews.com/2026/12/30/animal-panic-and-air-pollution-why-switzerland-is-set-to-vote-on-a-nationwide-firework-ban",
+      "name": "Euronews.com"
+    },
+    {
+      "title": "New Year’s fireworks can spook many pets. Some European airports and hotels offer a helping paw",
+      "url": "https://apnews.com/article/new-year-fireworks-pets-sweden-germany-30d425444f690b3a42cb6371093dd80d",
+      "name": "AP News"
+    },
+    {
+      "title": "Munich Airport and other German hubs offer dogs refuge from New Year’s fireworks",
+      "url": "https://www.aerotime.aero/articles/munich-airport-and-other-german-hubs-offer-dogs-refuge-from-new-years-fireworks",
+      "name": "AeroTime"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "A quieter countdown: Why Europe is ditching fireworks in 2027",
+      "body": "Google Trends lists “fireworks” among trending searches in GB. Euronews.com has a related report. Follow the source link for the full account.\nEuronews.com headlines its report: “A quieter countdown: Why Europe is ditching fireworks in 2027”.",
+      "summary": "Search interest in fireworks is rising in GB."
+    },
+    "bn": {
+      "title": "fireworks | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “fireworks” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Euronews.com-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nEuronews.com-এর প্রতিবেদনের মূল শিরোনাম “A quieter countdown: Why Europe is ditching fireworks in 2027”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে fireworks নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
