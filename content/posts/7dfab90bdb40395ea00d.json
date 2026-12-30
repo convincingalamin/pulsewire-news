@@ -1,0 +1,39 @@
+{
+  "id": "7dfab90bdb40395ea00d",
+  "status": "published",
+  "category": "Bangladesh",
+  "published": "2026-12-30T05:40:00+00:00",
+  "updated": "2026-12-30T06:40:19+00:00",
+  "region": "BD",
+  "trend_topic": "income tax return",
+  "sources": [
+    {
+      "title": "NBR mulls one-month extension of tax return submission deadline amid server glitches",
+      "url": "https://www.tbsnews.net/nbr/nbr-mulls-one-month-extension-tax-return-submission-deadline-amid-server-glitches-1644966",
+      "name": "The Business Standard"
+    },
+    {
+      "title": "Taxpayers face return filing hassles over server, banking glitches",
+      "url": "https://www.dhakatribune.com/business/428886/taxpayers-face-return-filing-hassles-over-server",
+      "name": "Dhaka Tribune"
+    },
+    {
+      "title": "Income tax return submission deadline extended",
+      "url": "https://en.bd-pratidin.com/economy/2026/12/29/75485",
+      "name": "en.bd-pratidin.com"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "NBR mulls one-month extension of tax return submission deadline amid server glitches",
+      "body": "Google Trends lists “income tax return” among trending searches in BD. The Business Standard has a related report. Follow the source link for the full account.\nThe Business Standard headlines its report: “NBR mulls one-month extension of tax return submission deadline amid server glitches”.",
+      "summary": "Search interest in income tax return is rising in BD."
+    },
+    "bn": {
+      "title": "income tax return | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় বাংলাদেশ অঞ্চলে “income tax return” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে The Business Standard-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nThe Business Standard-এর প্রতিবেদনের মূল শিরোনাম “NBR mulls one-month extension of tax return submission deadline amid server glitches”।",
+      "summary": "বাংলাদেশ অঞ্চলে income tax return নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

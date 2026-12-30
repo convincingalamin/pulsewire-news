@@ -1,0 +1,29 @@
+{
+  "id": "f6139224a1dc132d0abd",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-30T06:00:00+00:00",
+  "updated": "2026-12-30T06:40:19+00:00",
+  "region": "US",
+  "trend_topic": "lakers schedule",
+  "sources": [
+    {
+      "title": "Austin Reaves sheds fever, authors 'gutsy performance' in Lakers' victory",
+      "url": "https://www.espn.com/nba/story/_/id/50898420/austin-reaves-sheds-fever-sparks-lakers-win-grizzlies",
+      "name": "ESPN"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Austin Reaves sheds fever, authors 'gutsy performance' in Lakers' victory",
+      "body": "Google Trends lists “lakers schedule” among trending searches in US. ESPN has a related report. Follow the source link for the full account.\nESPN headlines its report: “Austin Reaves sheds fever, authors 'gutsy performance' in Lakers' victory”.",
+      "summary": "Search interest in lakers schedule is rising in US."
+    },
+    "bn": {
+      "title": "lakers schedule | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “lakers schedule” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে ESPN-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nESPN-এর প্রতিবেদনের মূল শিরোনাম “Austin Reaves sheds fever, authors 'gutsy performance' in Lakers' victory”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে lakers schedule নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
