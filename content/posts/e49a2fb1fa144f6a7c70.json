@@ -1,0 +1,39 @@
+{
+  "id": "e49a2fb1fa144f6a7c70",
+  "status": "published",
+  "category": "Bangladesh",
+  "published": "2026-12-30T22:20:00+00:00",
+  "updated": "2026-12-30T23:41:17+00:00",
+  "region": "BD",
+  "trend_topic": "liverpool",
+  "sources": [
+    {
+      "title": "Aston Villa vs Liverpool: Visitors storm back to win 5-2",
+      "url": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt",
+      "name": "BBC"
+    },
+    {
+      "title": "Aston Villa player ratings as Tyrone Mings red card seals their fate against Liverpool",
+      "url": "https://www.astonvillareview.com/p/aston-villa-player-ratings-liverpool-tyrone-mings-premier-league",
+      "name": "Aston Villa Review"
+    },
+    {
+      "title": "Federico Chiesa scores for Liverpool after almost 11 months",
+      "url": "https://www.tufutbolero.com/en/news/federico-chiesa-scores-for-liverpool-after-almost-11-months-72bf4c",
+      "name": "Tu Futbolero"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Aston Villa vs Liverpool: Visitors storm back to win 5-2",
+      "body": "Google Trends lists “liverpool” among trending searches in BD. BBC has a related report. Follow the source link for the full account.\nBBC headlines its report: “Aston Villa vs Liverpool: Visitors storm back to win 5-2”.",
+      "summary": "Search interest in liverpool is rising in BD."
+    },
+    "bn": {
+      "title": "liverpool | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় বাংলাদেশ অঞ্চলে “liverpool” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBBC-এর প্রতিবেদনের মূল শিরোনাম “Aston Villa vs Liverpool: Visitors storm back to win 5-2”।",
+      "summary": "বাংলাদেশ অঞ্চলে liverpool নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

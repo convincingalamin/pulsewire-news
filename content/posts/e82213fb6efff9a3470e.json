@@ -1,0 +1,39 @@
+{
+  "id": "e82213fb6efff9a3470e",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-30T21:50:00+00:00",
+  "updated": "2026-12-30T23:41:17+00:00",
+  "region": "IN",
+  "trend_topic": "fpl",
+  "sources": [
+    {
+      "title": "Best FPL Players for Gameweek 19: Top Five Picks",
+      "url": "https://www.fantasyfootballfix.com/blog-index/fpl-gw19-top-5-players-2026-27/",
+      "name": "Fantasy Football Fix"
+    },
+    {
+      "title": "FPL GW19 Wildcard Draft: Haaland, Barnes and Gomez Before the New Year Deadline",
+      "url": "https://thefalse9.com/2026/12/fpl-gw19-wildcard-draft.html",
+      "name": "The False 9"
+    },
+    {
+      "title": "FPL GW19 Chips: Last Chance for Triple Captain, Free Hit and Bench Boost",
+      "url": "https://thefalse9.com/2026/12/fpl-gw19-chips-last-chance-triple-captain-free-hit-bench-boost.html",
+      "name": "The False 9"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Best FPL Players for Gameweek 19: Top Five Picks",
+      "body": "Google Trends lists “fpl” among trending searches in IN. Fantasy Football Fix has a related report. Follow the source link for the full account.\nFantasy Football Fix headlines its report: “Best FPL Players for Gameweek 19: Top Five Picks”.",
+      "summary": "Search interest in fpl is rising in IN."
+    },
+    "bn": {
+      "title": "fpl | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “fpl” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Fantasy Football Fix-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nFantasy Football Fix-এর প্রতিবেদনের মূল শিরোনাম “Best FPL Players for Gameweek 19: Top Five Picks”।",
+      "summary": "ভারত অঞ্চলে fpl নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

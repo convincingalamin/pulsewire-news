@@ -1,0 +1,39 @@
+{
+  "id": "4ed34d051679cbf875b7",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-30T23:20:00+00:00",
+  "updated": "2026-12-30T23:41:17+00:00",
+  "region": "US",
+  "trend_topic": "flooding death valley",
+  "sources": [
+    {
+      "title": "Death Valley National Park is warning visitors to leave",
+      "url": "https://www.sfgate.com/national-parks/article/death-valley-warning-visitors-22603039.php",
+      "name": "SFGATE"
+    },
+    {
+      "title": "Death Valley National Park issues ominous winter storm warning",
+      "url": "https://www.yahoo.com/news/weather-news/articles/death-valley-national-park-issues-165117666.html",
+      "name": "Yahoo"
+    },
+    {
+      "title": "Flash flooding could hit Death Valley again as storm nears",
+      "url": "https://www.reviewjournal.com/local/weather/flash-flooding-could-hit-death-valley-again-as-storm-nears-3932323/",
+      "name": "Las Vegas Review-Journal"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Death Valley National Park is warning visitors to leave",
+      "body": "Google Trends lists “flooding death valley” among trending searches in US. SFGATE has a related report. Follow the source link for the full account.\nSFGATE headlines its report: “Death Valley National Park is warning visitors to leave”.",
+      "summary": "Search interest in flooding death valley is rising in US."
+    },
+    "bn": {
+      "title": "flooding death valley | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “flooding death valley” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে SFGATE-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nSFGATE-এর প্রতিবেদনের মূল শিরোনাম “Death Valley National Park is warning visitors to leave”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে flooding death valley নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
