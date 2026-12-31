@@ -1,0 +1,34 @@
+{
+  "id": "abca1992491b879f1d1b",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-31T17:00:00+00:00",
+  "updated": "2026-12-31T17:17:09+00:00",
+  "region": "GB",
+  "trend_topic": "thailand",
+  "sources": [
+    {
+      "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
+      "url": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
+      "name": "Fox News"
+    },
+    {
+      "title": "US claims to strand vacationing members of Iran’s Revolutionary Guard in Thailand",
+      "url": "https://www.timesofisrael.com/us-claims-to-strand-vacationing-members-of-irans-revolutionary-guard-in-thailand/",
+      "name": "The Times of Israel"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
+      "body": "Google Trends lists “thailand” among trending searches in GB. Fox News has a related report. Follow the source link for the full account.\nFox News headlines its report: “Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers”.",
+      "summary": "Search interest in thailand is rising in GB."
+    },
+    "bn": {
+      "title": "thailand | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “thailand” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Fox News-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nFox News-এর প্রতিবেদনের মূল শিরোনাম “Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে thailand নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
