@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u9hn",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-31T00:36:12+00:00",
+  "updated": "2026-12-31T06:35:44+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hn",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 4.6 earthquake 273 km E of Levuka, Fiji",
+      "summary": "USGS reports a magnitude 4.6 earthquake 273 km E of Levuka, Fiji. The reported depth is 626.047 km. The event time was 2026-12-31T00:36:12+00:00.",
+      "body": "USGS reports a magnitude 4.6 earthquake 273 km E of Levuka, Fiji. The reported depth is 626.047 km. The event time was 2026-12-31T00:36:12+00:00."
+    },
+    "bn": {
+      "title": "273 km E of Levuka, Fiji এলাকায় 4.6 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 273 km E of Levuka, Fiji এলাকায় 4.6 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 626.047 কিলোমিটার। ঘটনাটির সময় 2026-12-31T00:36:12+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 273 km E of Levuka, Fiji এলাকায় 4.6 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 626.047 কিলোমিটার। ঘটনাটির সময় 2026-12-31T00:36:12+00:00।"
+    }
+  }
+}

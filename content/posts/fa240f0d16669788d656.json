@@ -1,0 +1,29 @@
+{
+  "id": "fa240f0d16669788d656",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-31T05:30:00+00:00",
+  "updated": "2026-12-31T06:35:45+00:00",
+  "region": "GB",
+  "trend_topic": "catherine, princess of wales",
+  "sources": [
+    {
+      "title": "Body language expert analyses royal newbie's Princess Kate encounter",
+      "url": "https://www.dailymail.com/news/article-16395271/Sandringham-Georgina-Sperling-royal-protocol-leapfrogging-Princess-Wales.html",
+      "name": "Daily Mail"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Body language expert analyses royal newbie's Princess Kate encounter",
+      "body": "Google Trends lists “catherine, princess of wales” among trending searches in GB. Daily Mail has a related report. Follow the source link for the full account.\nDaily Mail headlines its report: “Body language expert analyses royal newbie's Princess Kate encounter”.",
+      "summary": "Search interest in catherine, princess of wales is rising in GB."
+    },
+    "bn": {
+      "title": "catherine, princess of wales | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “catherine, princess of wales” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Daily Mail-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nDaily Mail-এর প্রতিবেদনের মূল শিরোনাম “Body language expert analyses royal newbie's Princess Kate encounter”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে catherine, princess of wales নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

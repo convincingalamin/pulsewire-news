@@ -1,0 +1,39 @@
+{
+  "id": "5e12333a70ab027a2796",
+  "status": "published",
+  "category": "Business",
+  "published": "2026-12-31T05:00:00+00:00",
+  "updated": "2026-12-31T06:35:45+00:00",
+  "region": "GB",
+  "trend_topic": "stock market today",
+  "sources": [
+    {
+      "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+      "name": "Bloomberg.com"
+    },
+    {
+      "title": "US stocks slip after Fed minutes hint at further interest rate rises",
+      "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+      "name": "Financial Times"
+    },
+    {
+      "title": "Stocks drop as AI uncertainty mounts",
+      "url": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
+      "name": "Reuters"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+      "body": "Google Trends lists “stock market today” among trending searches in GB. Bloomberg.com has a related report. Follow the source link for the full account.\nBloomberg.com headlines its report: “Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap”.",
+      "summary": "Search interest in stock market today is rising in GB."
+    },
+    "bn": {
+      "title": "stock market today | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “stock market today” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Bloomberg.com-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBloomberg.com-এর প্রতিবেদনের মূল শিরোনাম “Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে stock market today নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
