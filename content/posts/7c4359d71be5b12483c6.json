@@ -1,0 +1,39 @@
+{
+  "id": "7c4359d71be5b12483c6",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-31T21:20:00+00:00",
+  "updated": "2026-12-31T23:41:17+00:00",
+  "region": "IN",
+  "trend_topic": "photos",
+  "sources": [
+    {
+      "title": "The top photos of the week by AP photojournalists",
+      "url": "https://apnews.com/photo-gallery/top-photos-week-ap-photojournalists-caa22a04479a44a495ac11a63b3a1cfa",
+      "name": "AP News"
+    },
+    {
+      "title": "The top photos of the day by AP’s photojournalists",
+      "url": "https://wtop.com/national/2026/12/the-top-photos-of-the-day-by-aps-photojournalists-120/",
+      "name": "WTOP News"
+    },
+    {
+      "title": "The top photos of the day by AP's photojournalists",
+      "url": "https://www.newsbreak.com/marietta-daily-journal-561232/5099562838637-the-top-photos-of-the-day-by-ap-s-photojournalists",
+      "name": "NewsBreak: Local News & Alerts"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "The top photos of the week by AP photojournalists",
+      "body": "Google Trends lists “photos” among trending searches in IN. AP News has a related report. Follow the source link for the full account.\nAP News headlines its report: “The top photos of the week by AP photojournalists”.",
+      "summary": "Search interest in photos is rising in IN."
+    },
+    "bn": {
+      "title": "photos | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “photos” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে AP News-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nAP News-এর প্রতিবেদনের মূল শিরোনাম “The top photos of the week by AP photojournalists”।",
+      "summary": "ভারত অঞ্চলে photos নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

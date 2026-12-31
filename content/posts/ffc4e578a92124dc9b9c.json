@@ -1,0 +1,29 @@
+{
+  "id": "ffc4e578a92124dc9b9c",
+  "status": "published",
+  "category": "World",
+  "published": "2026-12-31T23:20:00+00:00",
+  "updated": "2026-12-31T23:41:17+00:00",
+  "region": "GB",
+  "trend_topic": "iplayer",
+  "sources": [
+    {
+      "title": "EastEnders airs surprise return on iPlayer as pregnant woman in Max's bed is finally revealed",
+      "url": "https://www.digitalspy.com/soaps/eastenders/a74822325/eastenders-pregnant-woman-max-revealed/",
+      "name": "Digital Spy"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "EastEnders airs surprise return on iPlayer as pregnant woman in Max's bed is finally revealed",
+      "body": "Google Trends lists “iplayer” among trending searches in GB. Digital Spy has a related report. Follow the source link for the full account.\nDigital Spy headlines its report: “EastEnders airs surprise return on iPlayer as pregnant woman in Max's bed is finally revealed”.",
+      "summary": "Search interest in iplayer is rising in GB."
+    },
+    "bn": {
+      "title": "iplayer | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “iplayer” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Digital Spy-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nDigital Spy-এর প্রতিবেদনের মূল শিরোনাম “EastEnders airs surprise return on iPlayer as pregnant woman in Max's bed is finally revealed”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে iplayer নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

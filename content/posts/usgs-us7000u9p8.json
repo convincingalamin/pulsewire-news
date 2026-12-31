@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u9p8",
+  "status": "published",
+  "category": "Science",
+  "published": "2026-12-31T22:47:42+00:00",
+  "updated": "2026-12-31T23:41:16+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 4.8 earthquake 92 km SSE of Lakatoro, Vanuatu",
+      "summary": "USGS reports a magnitude 4.8 earthquake 92 km SSE of Lakatoro, Vanuatu. The reported depth is 72.812 km. The event time was 2026-12-31T22:47:42+00:00.",
+      "body": "USGS reports a magnitude 4.8 earthquake 92 km SSE of Lakatoro, Vanuatu. The reported depth is 72.812 km. The event time was 2026-12-31T22:47:42+00:00."
+    },
+    "bn": {
+      "title": "92 km SSE of Lakatoro, Vanuatu এলাকায় 4.8 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 92 km SSE of Lakatoro, Vanuatu এলাকায় 4.8 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 72.812 কিলোমিটার। ঘটনাটির সময় 2026-12-31T22:47:42+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 92 km SSE of Lakatoro, Vanuatu এলাকায় 4.8 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 72.812 কিলোমিটার। ঘটনাটির সময় 2026-12-31T22:47:42+00:00।"
+    }
+  }
+}
