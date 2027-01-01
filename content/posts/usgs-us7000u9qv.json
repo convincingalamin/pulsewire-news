@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u9qv",
+  "status": "published",
+  "category": "Science",
+  "published": "2027-01-01T07:57:01+00:00",
+  "updated": "2027-01-01T17:30:55+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qv",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 4.5 earthquake 297 km ESE of Katobu, Indonesia",
+      "summary": "USGS reports a magnitude 4.5 earthquake 297 km ESE of Katobu, Indonesia. The reported depth is 9.654 km. The event time was 2027-01-01T07:57:01+00:00.",
+      "body": "USGS reports a magnitude 4.5 earthquake 297 km ESE of Katobu, Indonesia. The reported depth is 9.654 km. The event time was 2027-01-01T07:57:01+00:00."
+    },
+    "bn": {
+      "title": "297 km ESE of Katobu, Indonesia এলাকায় 4.5 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 297 km ESE of Katobu, Indonesia এলাকায় 4.5 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 9.654 কিলোমিটার। ঘটনাটির সময় 2027-01-01T07:57:01+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 297 km ESE of Katobu, Indonesia এলাকায় 4.5 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 9.654 কিলোমিটার। ঘটনাটির সময় 2027-01-01T07:57:01+00:00।"
+    }
+  }
+}

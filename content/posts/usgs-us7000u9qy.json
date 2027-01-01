@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u9qy",
+  "status": "published",
+  "category": "Science",
+  "published": "2027-01-01T08:21:52+00:00",
+  "updated": "2027-01-01T17:30:55+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 4.6 earthquake 257 km WNW of Houma, Tonga",
+      "summary": "USGS reports a magnitude 4.6 earthquake 257 km WNW of Houma, Tonga. The reported depth is 483.218 km. The event time was 2027-01-01T08:21:52+00:00.",
+      "body": "USGS reports a magnitude 4.6 earthquake 257 km WNW of Houma, Tonga. The reported depth is 483.218 km. The event time was 2027-01-01T08:21:52+00:00."
+    },
+    "bn": {
+      "title": "257 km WNW of Houma, Tonga এলাকায় 4.6 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 257 km WNW of Houma, Tonga এলাকায় 4.6 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 483.218 কিলোমিটার। ঘটনাটির সময় 2027-01-01T08:21:52+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 257 km WNW of Houma, Tonga এলাকায় 4.6 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 483.218 কিলোমিটার। ঘটনাটির সময় 2027-01-01T08:21:52+00:00।"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "bb151ec5faddc00760f1",
+  "status": "published",
+  "category": "World",
+  "published": "2027-01-01T17:00:00+00:00",
+  "updated": "2027-01-01T17:30:55+00:00",
+  "region": "IN",
+  "trend_topic": "2026 gold silver price trends",
+  "sources": [
+    {
+      "title": "Gold and Silver Suffer Worst Years on Record",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/gold-and-silver-suffer-worst-years-on-record-oPjOkU9Dqhe1KTux2PSl",
+      "name": "WSJ"
+    },
+    {
+      "title": "World Gold Council Expects Gold Prices to Hold Steady in 2027. Here's How Investors Can Own Gold in an IRA",
+      "url": "https://fortune.com/article/gold-forecast-and-gold-iras/",
+      "name": "Fortune"
+    },
+    {
+      "title": "In 2026, gold prices rose from Rs 1.38 lakh to Rs 1.83 lakh per 10g, then fell over 30% from peak and end",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/in-2026-gold-prices-rose-from-rs-1-38-lakh-to-rs-1-83-lakh-per-10g-then-fell-over-30-from-peak-and-ended-the-year-at-rs-1-28-lakh-down-7-76-silver-surged-from-rs-2-37-lakh-to-rs-4-04-lakh-per-kg-before-closing-at-rs-1-51-lakh-down-36-4-for-the-year/articleshow/137218433.cms",
+      "name": "The Times of India"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Gold and Silver Suffer Worst Years on Record",
+      "body": "Google Trends lists “2026 gold silver price trends” among trending searches in IN. WSJ has a related report. Follow the source link for the full account.\nWSJ headlines its report: “Gold and Silver Suffer Worst Years on Record”.",
+      "summary": "Search interest in 2026 gold silver price trends is rising in IN."
+    },
+    "bn": {
+      "title": "2026 gold silver price trends | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “2026 gold silver price trends” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে WSJ-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nWSJ-এর প্রতিবেদনের মূল শিরোনাম “Gold and Silver Suffer Worst Years on Record”।",
+      "summary": "ভারত অঞ্চলে 2026 gold silver price trends নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

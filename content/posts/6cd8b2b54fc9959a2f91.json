@@ -1,0 +1,39 @@
+{
+  "id": "6cd8b2b54fc9959a2f91",
+  "status": "published",
+  "category": "Bangladesh",
+  "published": "2027-01-01T17:20:00+00:00",
+  "updated": "2027-01-01T17:30:55+00:00",
+  "region": "BD",
+  "trend_topic": "grok 5 beta",
+  "sources": [
+    {
+      "title": "Introducing Grok 5 | SpaceX Super Intelligence",
+      "url": "https://spacexsi.com/news/grok-5",
+      "name": "spacexsi.com"
+    },
+    {
+      "title": "Grok 5 beta launches with faster replies in Grok Bot",
+      "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+      "name": "9to5Mac"
+    },
+    {
+      "title": "Elon Musk Confirms Grok 4.8 Testing at Tesla and SpaceX as AI Agent Push Gathers Steam",
+      "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64481580/elon-musk-grok-4-8-testing",
+      "name": "Benzinga"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Introducing Grok 5 | SpaceX Super Intelligence",
+      "body": "Google Trends lists “grok 5 beta” among trending searches in BD. spacexsi.com has a related report. Follow the source link for the full account.\nspacexsi.com headlines its report: “Introducing Grok 5 | SpaceX Super Intelligence”.",
+      "summary": "Search interest in grok 5 beta is rising in BD."
+    },
+    "bn": {
+      "title": "grok 5 beta | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় বাংলাদেশ অঞ্চলে “grok 5 beta” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে spacexsi.com-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nspacexsi.com-এর প্রতিবেদনের মূল শিরোনাম “Introducing Grok 5 | SpaceX Super Intelligence”।",
+      "summary": "বাংলাদেশ অঞ্চলে grok 5 beta নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
