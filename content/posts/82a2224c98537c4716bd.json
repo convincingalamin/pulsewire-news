@@ -1,0 +1,29 @@
+{
+  "id": "82a2224c98537c4716bd",
+  "status": "published",
+  "category": "Bangladesh",
+  "published": "2027-01-01T06:00:00+00:00",
+  "updated": "2027-01-01T07:03:41+00:00",
+  "region": "BD",
+  "trend_topic": "fmc",
+  "sources": [
+    {
+      "title": "FMC Stops the Dividend and Keeps the Quarter",
+      "url": "https://www.quantisnow.com/desk/sanjay-kulkarni/sanjay-fmc-stops-the-dividend-and-keeps-the-quarter-2026-12-31",
+      "name": "Quantisnow"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "FMC Stops the Dividend and Keeps the Quarter",
+      "body": "Google Trends lists “fmc” among trending searches in BD. Quantisnow has a related report. Follow the source link for the full account.\nQuantisnow headlines its report: “FMC Stops the Dividend and Keeps the Quarter”.",
+      "summary": "Search interest in fmc is rising in BD."
+    },
+    "bn": {
+      "title": "fmc | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় বাংলাদেশ অঞ্চলে “fmc” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Quantisnow-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nQuantisnow-এর প্রতিবেদনের মূল শিরোনাম “FMC Stops the Dividend and Keeps the Quarter”।",
+      "summary": "বাংলাদেশ অঞ্চলে fmc নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

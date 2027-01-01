@@ -1,0 +1,34 @@
+{
+  "id": "4c5be2bea7348810c0e3",
+  "status": "published",
+  "category": "World",
+  "published": "2027-01-01T06:20:00+00:00",
+  "updated": "2027-01-01T07:03:41+00:00",
+  "region": "GB",
+  "trend_topic": "manchester united f.c.",
+  "sources": [
+    {
+      "title": "Pochettino: Man United still need signings despite easing relegation fears",
+      "url": "https://www.espn.co.uk/football/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
+      "name": "ESPN"
+    },
+    {
+      "title": "Manchester United's January transfer window: Budget, needs and potential exits",
+      "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
+      "name": "ESPN"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Pochettino: Man United still need signings despite easing relegation fears",
+      "body": "Google Trends lists “manchester united f.c.” among trending searches in GB. ESPN has a related report. Follow the source link for the full account.\nESPN headlines its report: “Pochettino: Man United still need signings despite easing relegation fears”.",
+      "summary": "Search interest in manchester united f.c. is rising in GB."
+    },
+    "bn": {
+      "title": "manchester united f.c. | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “manchester united f.c.” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে ESPN-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nESPN-এর প্রতিবেদনের মূল শিরোনাম “Pochettino: Man United still need signings despite easing relegation fears”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে manchester united f.c. নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

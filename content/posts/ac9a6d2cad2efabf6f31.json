@@ -1,0 +1,39 @@
+{
+  "id": "ac9a6d2cad2efabf6f31",
+  "status": "published",
+  "category": "World",
+  "published": "2027-01-01T06:10:00+00:00",
+  "updated": "2027-01-01T07:03:41+00:00",
+  "region": "GB",
+  "trend_topic": "bristol weather",
+  "sources": [
+    {
+      "title": "Bristol weather today: 95% chance of heavy rain, strong winds and temperatures of 3°C to 6°C",
+      "url": "https://timesofindia.indiatimes.com/weather/uk/bristol-weather-today-95-chance-of-heavy-rain-strong-winds-and-temperatures-of-3c-to-6c/articleshow/137216102.cms",
+      "name": "The Times of India"
+    },
+    {
+      "title": "Bristol Forecast Brings Showers and Strong Winds on December 31",
+      "url": "https://cwibc.co.id/en/bristol-weather-december-31",
+      "name": "cwibc.co.id"
+    },
+    {
+      "title": "Bristol Forecast Shows Rain Through Early January",
+      "url": "https://beritajejaring.co.id/en/bristol-early-january-weather",
+      "name": "BeritaJejaring.co.id"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Bristol weather today: 95% chance of heavy rain, strong winds and temperatures of 3°C to 6°C",
+      "body": "Google Trends lists “bristol weather” among trending searches in GB. The Times of India has a related report. Follow the source link for the full account.\nThe Times of India headlines its report: “Bristol weather today: 95% chance of heavy rain, strong winds and temperatures of 3°C to 6°C”.",
+      "summary": "Search interest in bristol weather is rising in GB."
+    },
+    "bn": {
+      "title": "bristol weather | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “bristol weather” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে The Times of India-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nThe Times of India-এর প্রতিবেদনের মূল শিরোনাম “Bristol weather today: 95% chance of heavy rain, strong winds and temperatures of 3°C to 6°C”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে bristol weather নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

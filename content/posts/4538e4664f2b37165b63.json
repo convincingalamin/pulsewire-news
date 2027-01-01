@@ -1,0 +1,39 @@
+{
+  "id": "4538e4664f2b37165b63",
+  "status": "published",
+  "category": "World",
+  "published": "2027-01-01T06:50:00+00:00",
+  "updated": "2027-01-01T07:03:41+00:00",
+  "region": "IN",
+  "trend_topic": "court",
+  "sources": [
+    {
+      "title": "Centre Notifies Appointment Of Chief Justices At Five High Courts",
+      "url": "https://www.livelaw.in/top-stories/centre-notifies-appointments-of-chief-justices-at-five-high-courts-564493",
+      "name": "Live Law"
+    },
+    {
+      "title": "Justice Tapabrata Chakraborty appointed as Chief Justice of Telangana High Court",
+      "url": "https://www.thehindu.com/news/national/telangana/justice-tapabrata-chakraborty-appointed-as-chief-justice-of-telangana-high-court/article71877281.ece",
+      "name": "The Hindu"
+    },
+    {
+      "title": "Justice Vivek Singh Thakur appointed Chief Justice of Tripura High Court",
+      "url": "https://www.barandbench.com/news/justice-vivek-singh-thakur-appointed-chief-justice-of-tripura-high-court",
+      "name": "Bar and Bench"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Centre Notifies Appointment Of Chief Justices At Five High Courts",
+      "body": "Google Trends lists “court” among trending searches in IN. Live Law has a related report. Follow the source link for the full account.\nLive Law headlines its report: “Centre Notifies Appointment Of Chief Justices At Five High Courts”.",
+      "summary": "Search interest in court is rising in IN."
+    },
+    "bn": {
+      "title": "court | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় ভারত অঞ্চলে “court” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Live Law-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nLive Law-এর প্রতিবেদনের মূল শিরোনাম “Centre Notifies Appointment Of Chief Justices At Five High Courts”।",
+      "summary": "ভারত অঞ্চলে court নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

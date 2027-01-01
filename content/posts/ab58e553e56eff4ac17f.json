@@ -1,0 +1,34 @@
+{
+  "id": "ab58e553e56eff4ac17f",
+  "status": "published",
+  "category": "World",
+  "published": "2027-01-01T06:30:00+00:00",
+  "updated": "2027-01-01T07:03:41+00:00",
+  "region": "US",
+  "trend_topic": "dog daycare",
+  "sources": [
+    {
+      "title": "Grief-stricken owners mourn dog killed after escaping Brooklyn doggy daycare",
+      "url": "https://abc7ny.com/story/missing-dog-found-williamsburg-brooklyn-pawffice-daycare-loses-6/20204596/",
+      "name": "ABC7 New York"
+    },
+    {
+      "title": "Owner Recounts the Harrowing Moments She Learned Dog Escaped Brooklyn Daycare After 2 Other Dogs Died (Exclusive)",
+      "url": "https://people.com/owner-recounts-harrowing-moments-she-learned-dog-escaped-brooklyn-daycare-after-2-other-dogs-died-exclusive-12429109",
+      "name": "People.com"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Grief-stricken owners mourn dog killed after escaping Brooklyn doggy daycare",
+      "body": "Google Trends lists “dog daycare” among trending searches in US. ABC7 New York has a related report. Follow the source link for the full account.\nABC7 New York headlines its report: “Grief-stricken owners mourn dog killed after escaping Brooklyn doggy daycare”.",
+      "summary": "Search interest in dog daycare is rising in US."
+    },
+    "bn": {
+      "title": "dog daycare | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “dog daycare” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে ABC7 New York-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nABC7 New York-এর প্রতিবেদনের মূল শিরোনাম “Grief-stricken owners mourn dog killed after escaping Brooklyn doggy daycare”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে dog daycare নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

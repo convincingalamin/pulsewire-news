@@ -1,0 +1,29 @@
+{
+  "id": "9e263fb3c3b3e02fa43f",
+  "status": "published",
+  "category": "Bangladesh",
+  "published": "2027-01-01T04:20:00+00:00",
+  "updated": "2027-01-01T07:03:41+00:00",
+  "region": "BD",
+  "trend_topic": "10",
+  "sources": [
+    {
+      "title": "From Newlands to Lord’s and Dharamshala, all via Essex’s finest. My 10 favourite cricket grounds",
+      "url": "https://www.nytimes.com/athletic/7898233/2027/01/01/cricket-beautiful-grounds-newlands-lords-dharamshala/",
+      "name": "The New York Times"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "From Newlands to Lord’s and Dharamshala, all via Essex’s finest. My 10 favourite cricket grounds",
+      "body": "Google Trends lists “10” among trending searches in BD. The New York Times has a related report. Follow the source link for the full account.\nThe New York Times headlines its report: “From Newlands to Lord’s and Dharamshala, all via Essex’s finest. My 10 favourite cricket grounds”.",
+      "summary": "Search interest in 10 is rising in BD."
+    },
+    "bn": {
+      "title": "10 | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় বাংলাদেশ অঞ্চলে “10” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে The New York Times-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nThe New York Times-এর প্রতিবেদনের মূল শিরোনাম “From Newlands to Lord’s and Dharamshala, all via Essex’s finest. My 10 favourite cricket grounds”।",
+      "summary": "বাংলাদেশ অঞ্চলে 10 নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "bdd88b2bda66822785f0",
+  "status": "published",
+  "category": "World",
+  "published": "2027-01-01T06:40:00+00:00",
+  "updated": "2027-01-01T07:03:41+00:00",
+  "region": "US",
+  "trend_topic": "stranger things",
+  "sources": [
+    {
+      "title": "‘Stranger Things’ Officially Returns to Netflix in 2028 With New Release",
+      "url": "https://collider.com/netflix-stranger-things-return-2028-other-worlds-spin-off/",
+      "name": "Collider"
+    },
+    {
+      "title": "Stranger Things’ New 2028 Prequel Series Takes Big Step Forward In New Production Report",
+      "url": "https://screenrant.com/other-worlds-a-stranger-things-adventure-prequel-series-production-report/",
+      "name": "ScreenRant"
+    },
+    {
+      "title": "Stranger Things: Other Worlds – Release Date, Cast, Story and Everything We Know",
+      "url": "https://geekvibesnation.com/stranger-things-other-worlds-release-date-cast-story/",
+      "name": "Geek Vibes Nation"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "‘Stranger Things’ Officially Returns to Netflix in 2028 With New Release",
+      "body": "Google Trends lists “stranger things” among trending searches in US. Collider has a related report. Follow the source link for the full account.\nCollider headlines its report: “‘Stranger Things’ Officially Returns to Netflix in 2028 With New Release”.",
+      "summary": "Search interest in stranger things is rising in US."
+    },
+    "bn": {
+      "title": "stranger things | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “stranger things” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Collider-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nCollider-এর প্রতিবেদনের মূল শিরোনাম “‘Stranger Things’ Officially Returns to Netflix in 2028 With New Release”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে stranger things নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

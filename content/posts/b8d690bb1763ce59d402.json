@@ -1,0 +1,39 @@
+{
+  "id": "b8d690bb1763ce59d402",
+  "status": "published",
+  "category": "Science",
+  "published": "2027-01-01T06:50:00+00:00",
+  "updated": "2027-01-01T07:03:41+00:00",
+  "region": "US",
+  "trend_topic": "space needle fireworks",
+  "sources": [
+    {
+      "title": "Seattle prepares to ring in 2027 with fireworks, lasers and heightened security",
+      "url": "https://www.king5.com/article/news/local/seattle/seattle-prepares-to-ring-in-2027-with-fireworks-lasers-and-heightened-security/281-53cdf0f0-d9cb-404e-842a-7634495c5ea7",
+      "name": "KING5.com"
+    },
+    {
+      "title": "The Space Needle and beyond: Plenty of events to ring in the New Year",
+      "url": "https://www.seattletimes.com/entertainment/events/new-years-eve-fireworks-and-events-around-seattle-to-ring-in-2027/",
+      "name": "The Seattle Times"
+    },
+    {
+      "title": "How to watch 'New Year's at the Needle' fireworks show",
+      "url": "https://www.kgw.com/article/entertainment/events/how-to-watch-new-years-at-the-needle-fireworks-show/283-18203f52-a070-4980-9b38-83bc4b6cccf7",
+      "name": "KGW"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Seattle prepares to ring in 2027 with fireworks, lasers and heightened security",
+      "body": "Google Trends lists “space needle fireworks” among trending searches in US. KING5.com has a related report. Follow the source link for the full account.\nKING5.com headlines its report: “Seattle prepares to ring in 2027 with fireworks, lasers and heightened security”.",
+      "summary": "Search interest in space needle fireworks is rising in US."
+    },
+    "bn": {
+      "title": "space needle fireworks | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “space needle fireworks” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে KING5.com-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nKING5.com-এর প্রতিবেদনের মূল শিরোনাম “Seattle prepares to ring in 2027 with fireworks, lasers and heightened security”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে space needle fireworks নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
