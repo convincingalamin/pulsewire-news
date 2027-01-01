@@ -1,0 +1,34 @@
+{
+  "id": "8853be7fa4e5607c381a",
+  "status": "published",
+  "category": "World",
+  "published": "2027-01-01T23:30:00+00:00",
+  "updated": "2027-01-01T23:47:08+00:00",
+  "region": "GB",
+  "trend_topic": "sky news",
+  "sources": [
+    {
+      "title": "‘The Scottish song’: Sky News presenter sparks fury over Auld Lang Syne comments",
+      "url": "https://www.thenational.scot/news/26859455.sky-news-presenter-sparks-fury-auld-lang-syne-comments/",
+      "name": "The National Scot"
+    },
+    {
+      "title": "‘The Scottish song’: Sky News presenter sparks fury over Auld Lang Syne comments",
+      "url": "https://www.inkl.com/news/that-scottish-song-sky-news-presenter-sparks-fury-over-auld-lang-syne-comments",
+      "name": "inkl"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "‘The Scottish song’: Sky News presenter sparks fury over Auld Lang Syne comments",
+      "body": "Google Trends lists “sky news” among trending searches in GB. The National Scot has a related report. Follow the source link for the full account.\nThe National Scot headlines its report: “‘The Scottish song’: Sky News presenter sparks fury over Auld Lang Syne comments”.",
+      "summary": "Search interest in sky news is rising in GB."
+    },
+    "bn": {
+      "title": "sky news | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “sky news” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে The National Scot-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nThe National Scot-এর প্রতিবেদনের মূল শিরোনাম “‘The Scottish song’: Sky News presenter sparks fury over Auld Lang Syne comments”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে sky news নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

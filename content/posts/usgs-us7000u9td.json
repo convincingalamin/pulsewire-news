@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u9td",
+  "status": "published",
+  "category": "Science",
+  "published": "2027-01-01T21:47:52+00:00",
+  "updated": "2027-01-01T23:47:07+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 4.9 earthquake 202 km NW of Oula Xiuma, China",
+      "summary": "USGS reports a magnitude 4.9 earthquake 202 km NW of Oula Xiuma, China. The reported depth is 10 km. The event time was 2027-01-01T21:47:52+00:00.",
+      "body": "USGS reports a magnitude 4.9 earthquake 202 km NW of Oula Xiuma, China. The reported depth is 10 km. The event time was 2027-01-01T21:47:52+00:00."
+    },
+    "bn": {
+      "title": "202 km NW of Oula Xiuma, China এলাকায় 4.9 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 202 km NW of Oula Xiuma, China এলাকায় 4.9 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 10 কিলোমিটার। ঘটনাটির সময় 2027-01-01T21:47:52+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 202 km NW of Oula Xiuma, China এলাকায় 4.9 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 10 কিলোমিটার। ঘটনাটির সময় 2027-01-01T21:47:52+00:00।"
+    }
+  }
+}

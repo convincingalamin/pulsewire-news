@@ -1,0 +1,34 @@
+{
+  "id": "5890c0c9c6ec7734f46f",
+  "status": "published",
+  "category": "Culture",
+  "published": "2027-01-01T23:20:00+00:00",
+  "updated": "2027-01-01T23:47:08+00:00",
+  "region": "US",
+  "trend_topic": "best movies to stream right now",
+  "sources": [
+    {
+      "title": "Best Movies Streaming in January 2027: Primetime, Fjord, Buddy",
+      "url": "https://variety.com/lists/best-movies-streaming-january-2027/",
+      "name": "Variety"
+    },
+    {
+      "title": "Hollywood Minute: January movies bring action, drama and more",
+      "url": "https://www.cnn.com/2027/01/01/entertainment/video/entertainment-showbiz-hollywood-minute-january-movies-artificial-children-blood-beekeeper-lords-war-tangles-iron-boy-air-bud",
+      "name": "CNN"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Best Movies Streaming in January 2027: Primetime, Fjord, Buddy",
+      "body": "Google Trends lists “best movies to stream right now” among trending searches in US. Variety has a related report. Follow the source link for the full account.\nVariety headlines its report: “Best Movies Streaming in January 2027: Primetime, Fjord, Buddy”.",
+      "summary": "Search interest in best movies to stream right now is rising in US."
+    },
+    "bn": {
+      "title": "best movies to stream right now | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “best movies to stream right now” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Variety-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nVariety-এর প্রতিবেদনের মূল শিরোনাম “Best Movies Streaming in January 2027: Primetime, Fjord, Buddy”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে best movies to stream right now নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

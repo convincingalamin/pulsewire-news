@@ -1,0 +1,39 @@
+{
+  "id": "d155af4f62bb8e2ebff0",
+  "status": "published",
+  "category": "World",
+  "published": "2027-01-01T23:20:00+00:00",
+  "updated": "2027-01-01T23:47:08+00:00",
+  "region": "US",
+  "trend_topic": "pittsburgh penguins",
+  "sources": [
+    {
+      "title": "Penguins' Evgeni Malkin won't dress vs. Wild after missed meeting",
+      "url": "https://www.espn.com/nhl/story/_/id/50940498/evgeni-malkin-dress-vs-wild-missed-meeting",
+      "name": "ESPN"
+    },
+    {
+      "title": "Penguins forward Evgeni Malkin scheduled to be scratched for missing team meeting",
+      "url": "https://triblive.com/sports/penguins-forward-evgeni-malkin-scheduled-to-be-scratched-for-missing-team-meeting/",
+      "name": "TribLIVE.com"
+    },
+    {
+      "title": "Evgeni Malkin Suspended by Penguins After Missing Team Meeting, Won't Play vs. Wild",
+      "url": "https://bleacherreport.com/articles/25551875-evgeni-malkin-suspended-penguins-after-missing-team-meeting-wont-play-vs-wild",
+      "name": "Bleacher Report"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Penguins' Evgeni Malkin won't dress vs. Wild after missed meeting",
+      "body": "Google Trends lists “pittsburgh penguins” among trending searches in US. ESPN has a related report. Follow the source link for the full account.\nESPN headlines its report: “Penguins' Evgeni Malkin won't dress vs. Wild after missed meeting”.",
+      "summary": "Search interest in pittsburgh penguins is rising in US."
+    },
+    "bn": {
+      "title": "pittsburgh penguins | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “pittsburgh penguins” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে ESPN-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nESPN-এর প্রতিবেদনের মূল শিরোনাম “Penguins' Evgeni Malkin won't dress vs. Wild after missed meeting”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে pittsburgh penguins নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

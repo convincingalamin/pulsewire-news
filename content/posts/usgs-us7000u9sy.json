@@ -1,0 +1,28 @@
+{
+  "id": "usgs-us7000u9sy",
+  "status": "published",
+  "category": "Science",
+  "published": "2027-01-01T19:55:14+00:00",
+  "updated": "2027-01-01T23:47:07+00:00",
+  "region": "global",
+  "ai_assisted": false,
+  "sources": [
+    {
+      "name": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sy",
+      "title": "Earthquake event data"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "Magnitude 4.5 earthquake 9 km N of Coihueco, Chile",
+      "summary": "USGS reports a magnitude 4.5 earthquake 9 km N of Coihueco, Chile. The reported depth is 82.156 km. The event time was 2027-01-01T19:55:14+00:00.",
+      "body": "USGS reports a magnitude 4.5 earthquake 9 km N of Coihueco, Chile. The reported depth is 82.156 km. The event time was 2027-01-01T19:55:14+00:00."
+    },
+    "bn": {
+      "title": "9 km N of Coihueco, Chile এলাকায় 4.5 মাত্রার ভূমিকম্প",
+      "summary": "USGS-এর তথ্য অনুযায়ী, 9 km N of Coihueco, Chile এলাকায় 4.5 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 82.156 কিলোমিটার। ঘটনাটির সময় 2027-01-01T19:55:14+00:00।",
+      "body": "USGS-এর তথ্য অনুযায়ী, 9 km N of Coihueco, Chile এলাকায় 4.5 মাত্রার ভূমিকম্প রেকর্ড করা হয়েছে। প্রতিবেদিত গভীরতা 82.156 কিলোমিটার। ঘটনাটির সময় 2027-01-01T19:55:14+00:00।"
+    }
+  }
+}

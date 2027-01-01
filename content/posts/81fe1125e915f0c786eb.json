@@ -1,0 +1,39 @@
+{
+  "id": "81fe1125e915f0c786eb",
+  "status": "published",
+  "category": "Culture",
+  "published": "2027-01-01T23:30:00+00:00",
+  "updated": "2027-01-01T23:47:08+00:00",
+  "region": "US",
+  "trend_topic": "new movies to stream",
+  "sources": [
+    {
+      "title": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+      "url": "https://www.forbes.com/sites/erikkain/2027/01/01/what-to-watch-this-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
+      "name": "Forbes"
+    },
+    {
+      "title": "New shows & movies to watch this weekend: ‘The Twin’ on Netflix and more",
+      "url": "https://decider.com/2027/01/01/best-new-movies-shows-weekend-netflix-hulu-amazon-prime-hbo-january-1-2027/",
+      "name": "Decider"
+    },
+    {
+      "title": "What's new to streaming this week? (Jan. 1, 2027)",
+      "url": "https://mashable.com/entertainment/new-to-streaming-jan-1-2027",
+      "name": "Mashable"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+      "body": "Google Trends lists “new movies to stream” among trending searches in US. Forbes has a related report. Follow the source link for the full account.\nForbes headlines its report: “What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More”.",
+      "summary": "Search interest in new movies to stream is rising in US."
+    },
+    "bn": {
+      "title": "new movies to stream | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “new movies to stream” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Forbes-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nForbes-এর প্রতিবেদনের মূল শিরোনাম “What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে new movies to stream নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

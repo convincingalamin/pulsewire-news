@@ -1,0 +1,34 @@
+{
+  "id": "f36847296b63519628f3",
+  "status": "published",
+  "category": "Bangladesh",
+  "published": "2027-01-01T19:10:00+00:00",
+  "updated": "2027-01-01T23:47:08+00:00",
+  "region": "BD",
+  "trend_topic": "leeds vs everton",
+  "sources": [
+    {
+      "title": "Premier League: Leeds flying as Calvert-Lewin adds third against Everton",
+      "url": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt",
+      "name": "BBC"
+    },
+    {
+      "title": "Leeds 3-1 Everton: Dominic Calvert-Lewin shines and Jordan Pickford has difficult night as Daniel Farke's side move fourth",
+      "url": "https://www.skysports.com/football/news/13626788/leeds-3-1-everton-dominic-calvert-lewin-shines-and-jordan-pickford-has-difficult-night-as-daniel-farkes-move-fourth",
+      "name": "Sky Sports"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Premier League: Leeds flying as Calvert-Lewin adds third against Everton",
+      "body": "Google Trends lists “leeds vs everton” among trending searches in BD. BBC has a related report. Follow the source link for the full account.\nBBC headlines its report: “Premier League: Leeds flying as Calvert-Lewin adds third against Everton”.",
+      "summary": "Search interest in leeds vs everton is rising in BD."
+    },
+    "bn": {
+      "title": "leeds vs everton | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় বাংলাদেশ অঞ্চলে “leeds vs everton” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে BBC-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nBBC-এর প্রতিবেদনের মূল শিরোনাম “Premier League: Leeds flying as Calvert-Lewin adds third against Everton”।",
+      "summary": "বাংলাদেশ অঞ্চলে leeds vs everton নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
