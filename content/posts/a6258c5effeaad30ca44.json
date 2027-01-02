@@ -1,0 +1,39 @@
+{
+  "id": "a6258c5effeaad30ca44",
+  "status": "published",
+  "category": "World",
+  "published": "2027-01-02T02:50:00+00:00",
+  "updated": "2027-01-02T06:34:59+00:00",
+  "region": "GB",
+  "trend_topic": "qatar",
+  "sources": [
+    {
+      "title": "Qatar Says It Intercepted Aerial Attacks",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/qatar-says-it-intercepted-aerial-attacks-36tfABKqcqhBsPl7bRaQ",
+      "name": "WSJ"
+    },
+    {
+      "title": "Qatar Airways issues statement to passengers",
+      "url": "https://thepeninsulaqatar.com/article/02/01/2027/qatar-airways-issues-statement-to-passengers",
+      "name": "The Peninsula Qatar"
+    },
+    {
+      "title": "Qatar: the interior ministry says there are no casualties and no damage after attacks were successfully intercepted",
+      "url": "https://www.marketscreener.com/news/qatar-the-interior-ministry-says-there-are-no-casualties-and-no-damage-after-attacks-were-successfu-ce7959d9df8ef02d",
+      "name": "marketscreener.com"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Qatar Says It Intercepted Aerial Attacks",
+      "body": "Google Trends lists “qatar” among trending searches in GB. WSJ has a related report. Follow the source link for the full account.\nWSJ headlines its report: “Qatar Says It Intercepted Aerial Attacks”.",
+      "summary": "Search interest in qatar is rising in GB."
+    },
+    "bn": {
+      "title": "qatar | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “qatar” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে WSJ-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nWSJ-এর প্রতিবেদনের মূল শিরোনাম “Qatar Says It Intercepted Aerial Attacks”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে qatar নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2486f202ea9db140110f",
+  "status": "published",
+  "category": "World",
+  "published": "2027-01-02T02:30:00+00:00",
+  "updated": "2027-01-02T06:34:59+00:00",
+  "region": "GB",
+  "trend_topic": "reese witherspoon",
+  "sources": [
+    {
+      "title": "Reese Witherspoon Reveals Her Once-a-Year Anti-Aging Skincare Secret",
+      "url": "https://www.purewow.com/news/reese-witherspoon-anti-aging-skincare-secret",
+      "name": "PureWow"
+    },
+    {
+      "title": "Reese Witherspoon Shares Her Minimal Skincare Routine",
+      "url": "https://cwibc.co.id/en/reese-witherspoon-skincare-routine",
+      "name": "cwibc.co.id"
+    },
+    {
+      "title": "Reese Witherspoon Reveals Her Once-a-Year Anti-Aging Skincare Secret",
+      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/reese-witherspoon-reveals-her-once-150000907.html",
+      "name": "Yahoo"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Reese Witherspoon Reveals Her Once-a-Year Anti-Aging Skincare Secret",
+      "body": "Google Trends lists “reese witherspoon” among trending searches in GB. PureWow has a related report. Follow the source link for the full account.\nPureWow headlines its report: “Reese Witherspoon Reveals Her Once-a-Year Anti-Aging Skincare Secret”.",
+      "summary": "Search interest in reese witherspoon is rising in GB."
+    },
+    "bn": {
+      "title": "reese witherspoon | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “reese witherspoon” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে PureWow-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nPureWow-এর প্রতিবেদনের মূল শিরোনাম “Reese Witherspoon Reveals Her Once-a-Year Anti-Aging Skincare Secret”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে reese witherspoon নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

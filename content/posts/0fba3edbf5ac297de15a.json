@@ -1,0 +1,34 @@
+{
+  "id": "0fba3edbf5ac297de15a",
+  "status": "published",
+  "category": "World",
+  "published": "2027-01-02T04:50:00+00:00",
+  "updated": "2027-01-02T06:34:59+00:00",
+  "region": "GB",
+  "trend_topic": "uae missiles",
+  "sources": [
+    {
+      "title": "Jordan Says It Intercepted Missiles in Its Airspace",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/jordan-says-it-intercepted-missiles-in-its-airspace-7O2XHMrsIlTYha549Jo5",
+      "name": "WSJ"
+    },
+    {
+      "title": "Jordan says it shot down seven ballistic missiles fired by Iran",
+      "url": "https://www.timesofisrael.com/liveblog_entry/jordan-says-it-shot-down-seven-ballistic-missiles-fired-by-iran/",
+      "name": "The Times of Israel"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Jordan Says It Intercepted Missiles in Its Airspace",
+      "body": "Google Trends lists “uae missiles” among trending searches in GB. WSJ has a related report. Follow the source link for the full account.\nWSJ headlines its report: “Jordan Says It Intercepted Missiles in Its Airspace”.",
+      "summary": "Search interest in uae missiles is rising in GB."
+    },
+    "bn": {
+      "title": "uae missiles | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাজ্য অঞ্চলে “uae missiles” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে WSJ-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nWSJ-এর প্রতিবেদনের মূল শিরোনাম “Jordan Says It Intercepted Missiles in Its Airspace”।",
+      "summary": "যুক্তরাজ্য অঞ্চলে uae missiles নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}

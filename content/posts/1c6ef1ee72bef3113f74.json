@@ -1,0 +1,29 @@
+{
+  "id": "1c6ef1ee72bef3113f74",
+  "status": "published",
+  "category": "World",
+  "published": "2027-01-02T05:30:00+00:00",
+  "updated": "2027-01-02T06:34:59+00:00",
+  "region": "US",
+  "trend_topic": "superbad",
+  "sources": [
+    {
+      "title": "Hilary Duff is joined by none other than McLovin from ‘Superbad’ for New Year’s Eve performance",
+      "url": "https://ew.com/hilary-duff-joined-by-superbad-star-mclovin-for-new-years-performance-12438275",
+      "name": "Entertainment Weekly"
+    }
+  ],
+  "ai_assisted": false,
+  "translations": {
+    "en": {
+      "title": "Hilary Duff is joined by none other than McLovin from ‘Superbad’ for New Year’s Eve performance",
+      "body": "Google Trends lists “superbad” among trending searches in US. Entertainment Weekly has a related report. Follow the source link for the full account.\nEntertainment Weekly headlines its report: “Hilary Duff is joined by none other than McLovin from ‘Superbad’ for New Year’s Eve performance”.",
+      "summary": "Search interest in superbad is rising in US."
+    },
+    "bn": {
+      "title": "superbad | ট্রেন্ডিং সংক্ষিপ্ত সংবাদ",
+      "body": "Google Trends-এর তালিকায় যুক্তরাষ্ট্র অঞ্চলে “superbad” বিষয়টি ট্রেন্ড করছে। এ বিষয়ে Entertainment Weekly-এর একটি প্রতিবেদন রয়েছে। বিস্তারিত জানতে মূল সূত্র দেখুন।\nEntertainment Weekly-এর প্রতিবেদনের মূল শিরোনাম “Hilary Duff is joined by none other than McLovin from ‘Superbad’ for New Year’s Eve performance”।",
+      "summary": "যুক্তরাষ্ট্র অঞ্চলে superbad নিয়ে অনুসন্ধান বেড়েছে।"
+    }
+  }
+}
